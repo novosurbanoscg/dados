@@ -30,8 +30,8 @@
     }
   ],
   "source": {
-    "origin": "-- INSERIR AQUI A FONTE ORIGINAL DOS DADOS --",
-    "notes": " -- INSERIR METODO DE COLETA. Ex.: Coletados manualmente via secretaria"
+    "origin": "Secretaria Municipal de Educação de Campina Grande (https://campinagrande.pb.gov.br/secretarias/secretaria-de-educacao/)",
+    "notes": "Após obtidos os dados pela Secretaria, foi realizado o georreferenciamento das unidades através do QGIS com cruzamento de dados do OSM e Google Maps"
   },
   "methods": "Tratamento: normalização de nomes de bairros.",
   "contact": {
