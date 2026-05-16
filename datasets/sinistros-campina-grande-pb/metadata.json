@@ -1,0 +1,24 @@
+{
+  "title": "Sinistros de trânsito coletados pela STTP no período de julho de 2021 a outubro de 2025",
+  "description": "A Superintendência de Trânsito e Transporte Público de Campina Grande (STTP) possui o NEAT (Núcleo de Estudos de Acidentes de Trânsito). Esse núcleo é composto pelos órgãos STTP, SAMU, CPTran, Corpo de Bombeiros, Hospital de Trauma de Campina Grande, NUMOL e PRF, e tem como base os princípios do PNATRANS (Plano Nacional de Redução de Mortes e Lesões no Trânsito). Entre as ações de combate aos sinistros de trânsito podemos destacar o REST (Registro de Sinistros de Trânsito) aplicativo de coleta de dados desenvolvido pela própria instituição para estudos estatísticos, os dados coletados estão disponiveis no site da STTP numa ferramenta de análise descritiva BI (Business Intelligence) interna.",
+  "version": "1.0",
+  "date_published": "2026-05-16",
+  "authors": [
+    {
+      "name": "Coletivo Novos Urbanos",
+      "affiliation": "Coletivo Novos Urbanos"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "keywords": ["Registro de Sinistros de Trânsito", "Campina Grande", "segurança viária"],
+  "data_files": [],
+  "source": {
+    "origin": "Superintendência de Trânsito e Transporte Público de Campina Grande (https://sttp.campinagrande.pb.gov.br/)",
+    "notes": "Dados obtidos através de Pedido de Acesso à Informação (ver docs/oficio.md) protocolado na STTP pelo Coletivo Novos Urbanos"
+  },
+  "methods": "Limpeza por remoção de caracteres estranhos, padronização textual e tratamento de nulos. Normalização por explosão das entidades múltiplas e criação das tabelas relacionais. Validação por checagem de duplicidade, validação de tipos e validação temporal",
+  "contact": {
+    "name": "Novos Urbanos",
+    "email": "novosurbanoscg@gmail.com"
+  }
+}
