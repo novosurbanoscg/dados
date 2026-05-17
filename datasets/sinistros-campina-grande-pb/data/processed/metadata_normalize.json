@@ -1,0 +1,75 @@
+{
+    "dataset": "sinistros-campina-grande-pb",
+    "gerado_em": "2026-05-17T01:01:48.426756+00:00",
+    "tabelas": {
+        "sinistros": {
+            "linhas": 1980,
+            "colunas": 18,
+            "campos": [
+                "sinistro_id",
+                "data_sinistro",
+                "hora_sinistro",
+                "dia",
+                "mes",
+                "ano",
+                "dia_semana",
+                "tipo_acidente",
+                "causa_provavel",
+                "pavimento",
+                "corredor",
+                "localizacao",
+                "referencia_local",
+                "bairro",
+                "cruzamento",
+                "primeiro_atendimento_local",
+                "sinais_embriaguez",
+                "houve_obito"
+            ]
+        },
+        "veiculos": {
+            "linhas": 2648,
+            "colunas": 4,
+            "campos": [
+                "veiculo_id",
+                "sinistro_id",
+                "ordem_veiculo",
+                "tipo_veiculo"
+            ]
+        },
+        "vitimas": {
+            "linhas": 4796,
+            "colunas": 7,
+            "campos": [
+                "vitima_id",
+                "sinistro_id",
+                "ordem_vitima",
+                "idade",
+                "sexo",
+                "condicao",
+                "atendimento"
+            ]
+        },
+        "condutores": {
+            "linhas": 1608,
+            "colunas": 5,
+            "campos": [
+                "condutor_id",
+                "sinistro_id",
+                "ordem_condutor",
+                "idade",
+                "sexo"
+            ]
+        },
+        "atendimentos": {
+            "linhas": 1773,
+            "colunas": 5,
+            "campos": [
+                "atendimento_id",
+                "sinistro_id",
+                "ordem_vitima",
+                "tipo_atendimento",
+                "primeiro_atendimento_local"
+            ]
+        }
+    }
+}

@@ -1,0 +1,10 @@
+VALIDATION LOG
+
+🔍 Validando tabela: sinistros
+🔍 Validando tabela: veiculos
+🔍 Validando tabela: vitimas
+🔍 Validando tabela: condutores
+🔍 Validando tabela: atendimentos
+
+📝 Relatório salvo: quality_report.json
+📄 Sumário salvo: quality_summary.csv

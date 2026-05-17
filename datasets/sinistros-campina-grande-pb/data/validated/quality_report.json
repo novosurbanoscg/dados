@@ -1,0 +1,164 @@
+{
+    "dataset": "sinistros-campina-grande-pb",
+    "generated_at": "2026-05-17T01:01:56.300936+00:00",
+    "tables": {
+        "sinistros": {
+            "rows": 1980,
+            "columns": 18,
+            "missing_values": {
+                "sinistro_id": 0,
+                "data_sinistro": 0,
+                "hora_sinistro": 0,
+                "dia": 0,
+                "mes": 0,
+                "ano": 0,
+                "dia_semana": 1,
+                "tipo_acidente": 2,
+                "causa_provavel": 399,
+                "pavimento": 0,
+                "corredor": 0,
+                "localizacao": 91,
+                "referencia_local": 55,
+                "bairro": 0,
+                "cruzamento": 0,
+                "primeiro_atendimento_local": 238,
+                "sinais_embriaguez": 0,
+                "houve_obito": 0
+            },
+            "duplicate_validation": {
+                "duplicated_rows": 0,
+                "valid": true
+            },
+            "primary_key_validation": {
+                "primary_key": "sinistro_id",
+                "duplicated_keys": 0,
+                "valid": true
+            },
+            "date_validation": {
+                "invalid_dates": 0,
+                "future_dates": 0,
+                "valid": true
+            },
+            "boolean_validation": {
+                "cruzamento": {
+                    "invalid_values": 0,
+                    "valid": true
+                },
+                "sinais_embriaguez": {
+                    "invalid_values": 0,
+                    "valid": true
+                },
+                "houve_obito": {
+                    "invalid_values": 0,
+                    "valid": true
+                }
+            }
+        },
+        "veiculos": {
+            "rows": 2648,
+            "columns": 4,
+            "missing_values": {
+                "veiculo_id": 0,
+                "sinistro_id": 0,
+                "ordem_veiculo": 0,
+                "tipo_veiculo": 0
+            },
+            "duplicate_validation": {
+                "duplicated_rows": 0,
+                "valid": true
+            },
+            "primary_key_validation": {
+                "primary_key": "veiculo_id",
+                "duplicated_keys": 0,
+                "valid": true
+            },
+            "foreign_key_validation": {
+                "foreign_key": "sinistro_id",
+                "invalid_references": 0,
+                "valid": true
+            }
+        },
+        "vitimas": {
+            "rows": 4796,
+            "columns": 7,
+            "missing_values": {
+                "vitima_id": 0,
+                "sinistro_id": 0,
+                "ordem_vitima": 0,
+                "idade": 4792,
+                "sexo": 1311,
+                "condicao": 1734,
+                "atendimento": 3023
+            },
+            "duplicate_validation": {
+                "duplicated_rows": 0,
+                "valid": true
+            },
+            "primary_key_validation": {
+                "primary_key": "vitima_id",
+                "duplicated_keys": 0,
+                "valid": true
+            },
+            "foreign_key_validation": {
+                "foreign_key": "sinistro_id",
+                "invalid_references": 0,
+                "valid": true
+            },
+            "age_validation_idade": {
+                "column": "idade",
+                "invalid_age_count": 0,
+                "valid": true
+            }
+        },
+        "condutores": {
+            "rows": 1608,
+            "columns": 5,
+            "missing_values": {
+                "condutor_id": 0,
+                "sinistro_id": 0,
+                "ordem_condutor": 0,
+                "idade": 1603,
+                "sexo": 1
+            },
+            "duplicate_validation": {
+                "duplicated_rows": 0,
+                "valid": true
+            },
+            "foreign_key_validation": {
+                "foreign_key": "sinistro_id",
+                "invalid_references": 0,
+                "valid": true
+            },
+            "age_validation_idade": {
+                "column": "idade",
+                "invalid_age_count": 0,
+                "valid": true
+            }
+        },
+        "atendimentos": {
+            "rows": 1773,
+            "columns": 5,
+            "missing_values": {
+                "atendimento_id": 0,
+                "sinistro_id": 0,
+                "ordem_vitima": 0,
+                "tipo_atendimento": 0,
+                "primeiro_atendimento_local": 0
+            },
+            "duplicate_validation": {
+                "duplicated_rows": 0,
+                "valid": true
+            },
+            "primary_key_validation": {
+                "primary_key": "atendimento_id",
+                "duplicated_keys": 0,
+                "valid": true
+            },
+            "foreign_key_validation": {
+                "foreign_key": "sinistro_id",
+                "invalid_references": 0,
+                "valid": true
+            }
+        }
+    }
+}
