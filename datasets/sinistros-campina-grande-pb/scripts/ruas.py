@@ -29,9 +29,10 @@ PARTICULAS = {"DE", "DA", "DO", "DAS", "DOS", "E"}
 NUMEROS = {"13": "TREZE", "15": "QUINZE", "7": "SETE"}
 
 
-# Nomes incompletos que parecem ser a mesma via. Não há fonte oficial para
-# confirmar: saem com o método "a_conferir" em docs/correspondencia_ruas.csv.
-A_CONFERIR = {
+# Nomes incompletos ligados ao nome completo. Conferidos um a um pelo Coletivo
+# Novos Urbanos em 29/12/2026: saem com o método "conferida" em
+# docs/correspondencia_ruas.csv.
+CONFERIDAS = {
     "DINAMERICA": "DINAMERICA ALVES CORREIA",
     "DINAMERICA CORREIA": "DINAMERICA ALVES CORREIA",
     "NOUJAIM HABIB": "CONSUL JOSEPH NOUJAIM HABIB NACAD",
@@ -93,7 +94,7 @@ def padronizar(valores):
     """
     Recebe todos os nomes, com repetição. Devolve {original: (padrão, método)}.
     'grafia' = só escrita, título ou abreviação; 'aproximada' = erro de digitação;
-    'a_conferir' = nome incompleto ligado ao nome completo mais provável.
+    'conferida' = nome incompleto ligado ao nome completo, com revisão humana.
     """
     limpos = {v: nome_limpo(v) for v in set(valores)}
     freq = Counter(valores)
@@ -122,8 +123,8 @@ def padronizar(valores):
         nome = max((o for o, q in opcoes.items() if q >= limite),
                    key=lambda o: (len(o.split()), opcoes[o], o))
         metodo = "aproximada" if k in destino else "grafia"
-        if nome in A_CONFERIR:
-            nome, metodo = A_CONFERIR[nome], "a_conferir"
+        if nome in CONFERIDAS:
+            nome, metodo = CONFERIDAS[nome], "conferida"
         saida[v] = (nome, metodo)
     return saida
 
