@@ -1,204 +1,78 @@
 #!/usr/bin/env python3
 """
-01_extract.py
+ETL, etapa 1: extração.
 
-ETL — Etapa 1: Extração
-Dataset: Sinistros de Trânsito — Campina Grande/PB
+Converte cada aba dos XLSX em um CSV, sem interpretar os valores. Acrescenta o
+número da linha no Excel e oculta placas e matrículas. Os originais só são lidos.
 
-Responsabilidades:
-- preservar arquivo bruto
-- converter XLSX para CSV UTF-8
-- gerar metadados
-- registrar integridade do arquivo original
-
-
-Entrada:
-    ├───data/
-        ├───raw/
-        │   └───BCO_STTP_2021_2022_RETIRADOS_DADOS_SENSIVEL.xlsx
-Saída
-    ├───data/
-        └───intermediate/
-            ├───sinistros_extraido.csv
-            └───metadata_extract.json
-
+Entrada: data/raw (ou data/raw_sem_dados_pessoais, se o original não estiver lá)
+Saída:   data/intermediate/extraido/<fonte>.csv e metadata_extract.json
 """
 
-from pathlib import Path
-from datetime import datetime, UTC
-import hashlib
+import csv
 import json
-import pandas as pd
+from datetime import UTC, date, datetime, time
+
+import openpyxl
+
+from comum import (COLUNA_LINHA, COPIA_DIR, EXTRAIDO_DIR, FONTES,
+                   INTERMEDIATE_DIR, RAW_DIR, REMOVIDO, SHA256_ORIGINAIS,
+                   remover_pessoal, sha256)
 
 
-# =========================================================
-# CONFIGURAÇÕES
-# =========================================================
-
-BASE_DIR = Path(__file__).resolve().parent.parent
-
-RAW_DIR = BASE_DIR / "data" / "raw"
-INTERMEDIATE_DIR = BASE_DIR / "data" / "intermediate"
-
-INPUT_FILE = (
-    RAW_DIR / "BCO_STTP_2021_2022_RETIRADOS_DADOS_SENSIVEL.xlsx"
-)
-
-OUTPUT_CSV = INTERMEDIATE_DIR / "sinistros_extraido.csv"
-OUTPUT_METADATA = INTERMEDIATE_DIR / "metadata_extract.json"
+def localizar(nome):
+    original = RAW_DIR / nome
+    if original.exists():
+        if sha256(original) != SHA256_ORIGINAIS[nome]:
+            raise SystemExit(f"{nome} difere do arquivo entregue pela STTP.")
+        return original
+    copia = COPIA_DIR / nome.replace(".xlsx", "_COPIA.xlsx")
+    if copia.exists():
+        return copia
+    raise FileNotFoundError(nome)
 
 
-# =========================================================
-# FUNÇÕES AUXILIARES
-# =========================================================
+def como_texto(v):
+    if v is None:
+        return ""
+    if isinstance(v, (datetime, date, time)):
+        return v.isoformat()
+    if isinstance(v, float) and v.is_integer():
+        return str(int(v))
+    return str(v)
 
-def ensure_directories():
-    """
-    Garante existência dos diretórios necessários.
-    """
-    INTERMEDIATE_DIR.mkdir(parents=True, exist_ok=True)
-
-
-def calculate_sha256(filepath: Path) -> str:
-    """
-    Calcula hash SHA256 do arquivo original.
-    """
-    sha256 = hashlib.sha256()
-
-    with open(filepath, "rb") as f:
-        for block in iter(lambda: f.read(4096), b""):
-            sha256.update(block)
-
-    return sha256.hexdigest()
-
-
-def read_excel_file(filepath: Path) -> pd.DataFrame:
-    """
-    Lê o arquivo XLSX original.
-    """
-    print(f"📥 Lendo arquivo: {filepath.name}")
-
-    df = pd.read_excel(
-        filepath,
-        engine="openpyxl"
-    )
-
-    return df
-
-
-def export_csv(df: pd.DataFrame, output_path: Path):
-    """
-    Exporta CSV em UTF-8.
-    """
-    print(f"💾 Exportando CSV: {output_path.name}")
-
-    df.to_csv(
-        output_path,
-        index=False,
-        encoding="utf-8"
-    )
-
-
-def generate_metadata(
-    df: pd.DataFrame,
-    source_file: Path
-) -> dict:
-    """
-    Gera metadados da extração.
-    """
-
-    metadata = {
-        "dataset": "sinistros-campina-grande-pb",
-        "arquivo_original": source_file.name,
-        "arquivo_csv": OUTPUT_CSV.name,
-        "sha256_arquivo_original": calculate_sha256(source_file),
-        "quantidade_linhas": int(df.shape[0]),
-        "quantidade_colunas": int(df.shape[1]),
-        "colunas": list(df.columns),
-        "encoding_saida": "utf-8",
-        "formato_origem": source_file.suffix,
-        "gerado_em": datetime.now(UTC).isoformat()
-    }
-
-    return metadata
-
-
-def save_metadata(metadata: dict, output_path: Path):
-    """
-    Salva metadados em JSON.
-    """
-    print(f"📝 Salvando metadados: {output_path.name}")
-
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(
-            metadata,
-            f,
-            ensure_ascii=False,
-            indent=4
-        )
-
-
-def validate_input_file(filepath: Path):
-    """
-    Valida existência do arquivo original.
-    """
-    if not filepath.exists():
-        raise FileNotFoundError(
-            f"""
-Arquivo não encontrado:
-
-{filepath}
-
-Verifique se o XLSX foi colocado em:
-data/raw/
-"""
-        )
-
-
-# =========================================================
-# PIPELINE PRINCIPAL
-# =========================================================
 
 def main():
+    EXTRAIDO_DIR.mkdir(parents=True, exist_ok=True)
+    livros, fontes = {}, []
+    for ident, arquivo, aba in FONTES:
+        if arquivo not in livros:
+            caminho = localizar(arquivo)
+            livros[arquivo] = openpyxl.load_workbook(caminho, data_only=True)
+        linhas = list(livros[arquivo][aba].iter_rows(values_only=True))
+        cab, n, ocultadas = linhas[0], 0, 0
+        with open(EXTRAIDO_DIR / f"{ident}.csv", "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, lineterminator="\n")
+            w.writerow([COLUNA_LINHA, *cab])
+            for num, linha in enumerate(linhas[1:], start=2):
+                if all(v is None for v in linha):
+                    continue
+                limpa = [remover_pessoal(c, v) for c, v in zip(cab, linha)]
+                ocultadas += sum(v == REMOVIDO for v in limpa)
+                w.writerow([num, *map(como_texto, limpa)])
+                n += 1
+        fontes.append({
+            "fonte": ident, "arquivo_original": arquivo, "aba": aba,
+            "sha256_arquivo_original": SHA256_ORIGINAIS[arquivo],
+            "linhas": n, "colunas": len(cab),
+            "celulas_ocultadas": ocultadas, "nomes_colunas": list(cab),
+        })
+        print(f"{ident}: {n} linhas, {len(cab)} colunas")
+    with open(INTERMEDIATE_DIR / "metadata_extract.json", "w", encoding="utf-8") as f:
+        json.dump({"dataset": "sinistros-campina-grande-pb", "fontes": fontes,
+                   "gerado_em": datetime.now(UTC).isoformat()},
+                  f, ensure_ascii=False, indent=4)
 
-    print("\n==============================")
-    print("ETL — ETAPA 1: EXTRAÇÃO")
-    print("==============================\n")
-
-    ensure_directories()
-
-    validate_input_file(INPUT_FILE)
-
-    # Extração
-    df = read_excel_file(INPUT_FILE)
-
-    print(f"✅ Linhas encontradas: {df.shape[0]}")
-    print(f"✅ Colunas encontradas: {df.shape[1]}")
-
-    # Exportação
-    export_csv(df, OUTPUT_CSV)
-
-    # Metadados
-    metadata = generate_metadata(df, INPUT_FILE)
-
-    save_metadata(metadata, OUTPUT_METADATA)
-
-    print("\n==============================")
-    print("EXTRAÇÃO FINALIZADA")
-    print("==============================\n")
-
-    print(f"CSV gerado em:")
-    print(f"→ {OUTPUT_CSV}")
-
-    print(f"\nMetadados gerados em:")
-    print(f"→ {OUTPUT_METADATA}")
-
-    print("\n✔ Processo concluído com sucesso.\n")
-
-
-# =========================================================
-# EXECUÇÃO
-# =========================================================
 
 if __name__ == "__main__":
     main()

@@ -1,6 +1,7 @@
 table,rows,columns
-sinistros,1980,18
-veiculos,2648,4
-vitimas,4796,7
-condutores,1608,5
-atendimentos,1773,5
+sinistros,5115,31
+veiculos,5464,7
+vitimas,3343,8
+condutores,1806,5
+atendimentos,2951,5
+veiculos_2023_sem_vinculo,2003,7

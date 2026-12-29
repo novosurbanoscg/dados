@@ -226,3 +226,17 @@ Limitações
 ==========
 
 As limitações conhecidas encontram-se documentadas em [docs/limitations.md](docs/limitations.md).
+
+# Versão 2.0: vários formatos
+
+- **Originais intactos:** a etapa 1 só lê `data/raw` e para se o SHA-256 de um arquivo mudar.
+- **Um leitor por formato:** `02_clean.py` tem uma função para cada formato da STTP, e todas devolvem os mesmos campos.
+- **Rastreabilidade:** cada sinistro indica arquivo, aba e linha do Excel. Os `sinistro_id` de 1 a 1980 são os mesmos da versão 1.0.
+- **Coordenadas:** muitas perderam a vírgula decimal (`-72206233` é `-7.2206233`). A vírgula é recolocada, e só entram pontos na região de Campina Grande.
+- **Ruas:** `ruas.py` compara os nomes sem acento, tipo de via, título e abreviação. Travessas e praças são mantidas separadas das ruas de mesmo nome.
+- **Conferência:** `04_validate.py` refaz as contagens a partir dos dados extraídos e termina com erro se algo não bater.
+- **Cópias sem dados pessoais:** `00_copia_sem_dados_pessoais.py` gera cópias dos arquivos de 2023 e 2025 sem placas, matrículas e uma informação sensível de saúde. O ETL dá o mesmo resultado a partir delas.
+
+## Erros da versão 1.0 corrigidos
+
+Os valores `1.0` do Excel não eram reconhecidos como "sim", e os tipos de pavimento não estavam no mapa. Por isso óbito, cruzamento e embriaguez saíam sempre falsos, e pavimento, sempre `nao_informado`. Zeros de preenchimento criavam vítimas e condutores inexistentes, e 337 horários saíam como fração do dia.

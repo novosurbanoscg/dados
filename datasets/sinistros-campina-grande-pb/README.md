@@ -1,6 +1,6 @@
 # Sinistros de trânsito registrados pela STTP em Campina Grande/PB (2021–2025)
 
-Este repositório reúne dados de sinistros de trânsito registrados pela Superintendência de Trânsito e Transportes Públicos (STTP) de Campina Grande/PB no período entre julho de 2021 e outubro de 2025.
+Este repositório reúne dados de sinistros de trânsito registrados pela Superintendência de Trânsito e Transportes Públicos (STTP) de Campina Grande/PB no período entre 21 de junho de 2021 e 27 de outubro de 2025.
 
 Os dados foram estruturados, limpos, normalizados e documentados através de um pipeline ETL reproduzível desenvolvido em Python pelo Coletivo Novos Urbanos.
 
@@ -82,6 +82,15 @@ A base foi convertida para modelo relacional.
 * `vitimas.csv`
 * `condutores.csv`
 * `atendimentos.csv`
+* `veiculos_2023_sem_vinculo.csv` (veículos de 2023, sem ligação com o sinistro)
+
+## Registros por ano
+
+| 2021 | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- |
+| 634 | 1346 | 1311 | 1273 | 551 |
+
+Os anos têm coberturas diferentes. Leia [docs/limitations.md](docs/limitations.md) antes de comparar.
 
 ---
 
@@ -97,13 +106,14 @@ O projeto inclui:
 
 Limitações conhecidas da base encontram-se documentadas em [docs/limitations.md](docs/limitations.md).
 
-A metodologia completa do pipeline encontra-se em [docs/methodology.md](docs/methodology.md).
+A metodologia completa do pipeline encontra-se em [docs/metodology.md](docs/metodology.md).
 
 # Reprodutibilidade
 
 Todo o pipeline pode ser reexecutado a partir dos dados brutos:
 
 ```bash
+pip install openpyxl
 python scripts/01_extract.py
 python scripts/02_clean.py
 python scripts/03_normalize.py
