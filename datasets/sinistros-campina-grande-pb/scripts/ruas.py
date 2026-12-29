@@ -46,6 +46,38 @@ CONFERIDAS = {
     "PEDRO OTAVIO DE FARIAS": "PEDRO OTAVIO DE FARIAS LEITE",
 }
 
+# Erros de digitação achados pela regra automática e conferidos um a um pelo
+# Coletivo em 29/12/2026. Um par novo, fora desta lista, sai como "aproximada".
+APROXIMADAS_CONFERIDAS = {
+    ("ADHEMAR DE MAIA PAIVA", "CAPITAO ADEMAR DE MAIA PAIVA"),
+    ("AGRIGIO PEREIRA NEPOMUCENO", "APRIGIO PEREIRA NEPOMUCENO"),
+    ("AGUSTO SEVERIANO", "AUGUSTO SEVERIANO"),
+    ("ASSIS CHATEUBRIAND", "JORNALISTA ASSIS CHATEAUBRIAND"),
+    ("CONSUL JOSEPH NOUJAHIM HABIB NACAD", "CONSUL JOSEPH NOUJAIM HABIB NACAD"),
+    ("DEPUTADO ALVARO GALDENCIO", "DEPUTADO ALVARO GAUDENCIO"),
+    ("DOUTOR ACACIO FIGUEREDO", "DOUTOR ACACIO FIGUEIREDO"),
+    ("DOUTOR EUPIDIO DE ALMEIDA", "DOUTOR ELPIDIO DE ALMEIDA"),
+    ("ENGENHEIRO LORIVAL DE ANDRADE", "ENGENHEIRO LOURIVAL DE ANDRADE"),
+    ("FELIX CAROILINO BARBOSA", "FELIX CAROLINO BARBOSA"),
+    ("FERNANDES VIERA", "FERNANDES VIEIRA"),
+    ("GASPARINI BARRETO", "GASPARINO BARRETO"),
+    ("IRINEU JOFILLY", "IRINEU JOFFILY"),
+    ("JAMILA ABRAHAO JORGE", "JAMILA ABRAAO JORGE"),
+    ("JOAO WALIG", "JOAO WALLIG"),
+    ("JOSE GONALVES DE LUCENA", "JOSE GONCALVES DE LUCENA"),
+    ("JOSE SABASTIAO SILVA", "JOSE SEBASTIAO DA SILVA"),
+    ("MONTEVIDEO", "MONTEVIDEU"),
+    ("NADINHA GOES ALBUQUERQUE", "NAZINHA GOES ALBUQUERQUE"),
+    ("OTACILIO NEPONUCENO", "OTACILIO NEPOMUCENO"),
+    ("ROGRIGUES ALVES", "RODRIGUES ALVES"),
+    ("SAGENTO EDSON SALES", "SARGENTO EDSON SALES"),
+    ("SENADOR JOAO CAVALCANTI DE ARRUDA", "SENADOR JOAO CAVALCANTE DE ARRUDA"),
+    ("TAVARES CAVALCANTI", "TAVARES CAVALCANTE"),
+    ("TAVARES CAVALVANTE", "TAVARES CAVALCANTE"),
+    ("TRES IRMAES", "TRES IRMAS"),
+    ("VIGOLVINO VANDERLEY", "VIGOLVINO VANDERLEI"),
+}
+
 
 def nome_limpo(valor):
     """Sem acento, tipo de via, número do imóvel e abreviação."""
@@ -93,8 +125,8 @@ def parecidas(a, b):
 def padronizar(valores):
     """
     Recebe todos os nomes, com repetição. Devolve {original: (padrão, método)}.
-    'grafia' = só escrita, título ou abreviação; 'aproximada' = erro de digitação;
-    'conferida' = nome incompleto ligado ao nome completo, com revisão humana.
+    'grafia' = só escrita, título ou abreviação; 'aproximada' = erro de digitação, sem revisão;
+    'conferida' = nome incompleto ou erro de digitação, com revisão humana.
     """
     limpos = {v: nome_limpo(v) for v in set(valores)}
     freq = Counter(valores)
@@ -123,6 +155,8 @@ def padronizar(valores):
         nome = max((o for o, q in opcoes.items() if q >= limite),
                    key=lambda o: (len(o.split()), opcoes[o], o))
         metodo = "aproximada" if k in destino else "grafia"
+        if (n, nome) in APROXIMADAS_CONFERIDAS:
+            metodo = "conferida"
         if nome in CONFERIDAS:
             nome, metodo = CONFERIDAS[nome], "conferida"
         saida[v] = (nome, metodo)

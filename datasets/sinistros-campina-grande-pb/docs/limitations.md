@@ -184,7 +184,7 @@ Valores ausentes foram preservados sempre que possível.
 | 2025 | Vai até 27/10. Não há dados de condutores que não sejam vítimas. 191 registros usam o ponto -7.23072, -35.8817, tratado como valor padrão do sistema e retirado. |
 
 - **Óbitos não são comparáveis entre os anos.** Só 2021 a 2023 têm coluna própria. Em 2024 e 2025 há apenas o óbito no local, quando registrado no atendimento da vítima.
-- **Ruas:** `corredor_padronizado` une grafias, títulos e abreviações. As junções estão em `correspondencia_ruas.csv`. As marcadas `conferida` ligam um nome incompleto ao nome completo e foram revisadas uma a uma pelo Coletivo Novos Urbanos em 29/12/2026. As marcadas `aproximada` corrigem erros de digitação por regra automática e ainda precisam de revisão humana.
+- **Ruas:** `corredor_padronizado` une grafias, títulos e abreviações. As junções estão em `correspondencia_ruas.csv`. As marcadas `conferida` (nomes incompletos e erros de digitação) foram revisadas uma a uma pelo Coletivo Novos Urbanos em 29/12/2026. Se novos dados trouxerem outros erros de digitação, eles saem como `aproximada` até serem revisados.
 - **Idades:** zero foi tratado como não informado, inclusive para vítimas, o que pode ocultar bebês com menos de 1 ano. Condutores com menos de 5 anos também ficaram sem idade.
 - **Linhas repetidas** na origem foram mantidas e marcadas em `linha_repetida`.
 - **Dados pessoais:** placas, matrículas de agentes e uma informação sensível de saúde são ocultadas já na extração.
