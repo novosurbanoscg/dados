@@ -1,22 +1,22 @@
 Tabela,Campo,Tipo,Descricao,anulável,Exemplo
 sinistros,sinistro_id,integer,Identificador único do sinistro,false,1
 sinistros,data_sinistro,date,Data de ocorrência do sinistro,false,2022-07-15
-sinistros,hora_sinistro,time,Horário do sinistro,false,18:30
+sinistros,hora_sinistro,time,Horário do sinistro,true,18:30:00
 sinistros,dia,integer,Dia do mês,false,15
 sinistros,mes,integer,Mês do sinistro,false,7
 sinistros,ano,integer,Ano do sinistro,false,2022
-sinistros,dia_semana,string,Dia da semana,true,sexta
+sinistros,dia_semana,string,Dia da semana calculado a partir da data,false,sexta
 sinistros,tipo_acidente,string,Classificação do sinistro,true,colisão
-sinistros,causa_provavel,string,Causa provável registrada,true,avanço de preferencial
-sinistros,pavimento,string,Condição do pavimento,false,seco
-sinistros,corredor,string,Corredor viário principal,false,AV. FLORIANO PEIXOTO
-sinistros,localizacao,string,Descrição textual da localização,true,RUA JOÃO SUASSUNA
+sinistros,causa_provavel,string,Causas prováveis; em 2025 reúne os fatores determinantes,true,"FALTA DE ATENCAO, SONO"
+sinistros,pavimento,string,"asfalto, paralelepipedo, nao_pavimentado ou nao_informado",false,asfalto
+sinistros,corredor,string,Via principal como veio da STTP,false,Av. Mal. Floriano Peixoto
+sinistros,localizacao,string,Descrição da localização (só 2021 e 2022),true,"FLORIANO PEIXOTO, JANUNCIO FERREIRA"
 sinistros,referencia_local,string,Ponto de referência textual,true,PRÓXIMO AO AÇUDE VELHO
 sinistros,bairro,string,Bairro do sinistro,false,CENTRO
-sinistros,cruzamento,boolean,Indica ocorrência em cruzamento,false,true
-sinistros,primeiro_atendimento_local,integer,Código administrativo do primeiro atendimento realizado,true,1
-sinistros,sinais_embriaguez,boolean,Indica registro de sinais de embriaguez,false,false
-sinistros,houve_obito,boolean,Indica ocorrência de óbito,false,false
+sinistros,cruzamento,boolean,Ocorrência em cruzamento; vazio em 2024 e 2025 (não informado),true,True
+sinistros,primeiro_atendimento_local,integer,Código administrativo sem legenda (só 2021 e 2022),true,1
+sinistros,sinais_embriaguez,boolean,Registro de sinais de embriaguez (só 2021 e 2022),true,False
+sinistros,houve_obito,boolean,"Óbito registrado; em 2024 e 2025 só há True, e vazio significa não informado",true,False
 veiculos,veiculo_id,integer,Identificador único do veículo,false,1
 veiculos,sinistro_id,integer,Chave estrangeira do sinistro,false,1
 veiculos,ordem_veiculo,integer,Posição do veículo no registro original,false,1
@@ -37,4 +37,28 @@ atendimentos,atendimento_id,integer,Identificador único do atendimento,false,1
 atendimentos,sinistro_id,integer,Chave estrangeira do sinistro,false,1
 atendimentos,ordem_vitima,integer,Posição da vítima relacionada,false,1
 atendimentos,tipo_atendimento,string,Tipo de atendimento realizado,false,SAMU
-atendimentos,primeiro_atendimento_local,integer,Código administrativo do primeiro atendimento,false,1
+atendimentos,primeiro_atendimento_local,integer,Código administrativo do primeiro atendimento,true,1
+sinistros,fatores_contribuintes,string,Fatores contribuintes (só fev. a out. de 2025),true,IMPRUDENCIA
+sinistros,sinalizacao,string,Sinalização da via principal (a partir de jul. de 2024),true,"HORIZONTAL, VERTICAL"
+sinistros,corredor_padronizado,string,Nome padronizado da via principal,true,MARECHAL FLORIANO PEIXOTO
+sinistros,via_2,string,Segunda via como veio da STTP (a partir de 2023),true,rua Montevidéu
+sinistros,via_2_padronizada,string,Nome padronizado da segunda via,true,MONTEVIDEU
+sinistros,bairro_padronizado,string,Bairro com grafias unificadas,true,BODOCONGO
+sinistros,latitude,float,Latitude validada na região de Campina Grande,true,-7.2206233
+sinistros,longitude,float,Longitude validada na região de Campina Grande,true,-35.8861542
+sinistros,situacao_coordenada,string,"original, recuperada, ponto_padrao, invalida ou ausente",false,recuperada
+sinistros,linha_repetida,boolean,Linha idêntica a outra anterior da mesma aba,false,False
+sinistros,fonte_arquivo,string,Arquivo da STTP de onde veio o registro,false,BCO_STTP_2023_RETIRADOS_DADOS_SENSIVEL.xlsx
+sinistros,fonte_aba,string,Aba do arquivo,false,Planilha2
+sinistros,fonte_linha,integer,Número da linha no Excel,false,2
+veiculos,marca,string,Marca informada (jul. de 2024 em diante),true,HONDA
+veiculos,modelo,string,Modelo informado,true,CG 160 FAN
+veiculos,cor,string,Cor informada,true,VERMELHA
+vitimas,codigo_atendimento,integer,"Código 1, 2 ou 3 sem legenda (jan. a jul. de 2024)",true,3
+veiculos_2023_sem_vinculo,id_acidente_origem,integer,Código do acidente na aba de veículos; não existe na aba de sinistros,false,502
+veiculos_2023_sem_vinculo,data_sinistro,date,Data do sinistro,false,2023-01-01
+veiculos_2023_sem_vinculo,tipo_veiculo,string,Tipo do veículo,true,AUTOMOVEL
+veiculos_2023_sem_vinculo,marca,string,Marca informada,true,VOLKSWAGEN
+veiculos_2023_sem_vinculo,modelo,string,Modelo informado,true,GOL
+veiculos_2023_sem_vinculo,cor,string,Cor informada,true,BRANCA
+veiculos_2023_sem_vinculo,fonte_linha,integer,Número da linha no Excel,false,3

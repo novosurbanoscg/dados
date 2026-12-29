@@ -1,452 +1,108 @@
 #!/usr/bin/env python3
 """
-03_normalize.py
+ETL, etapa 3: normalização relacional e padronização de ruas e bairros.
 
-ETL — Etapa 3: Normalização Relacional
-Dataset: Sinistros de Trânsito — Campina Grande/PB
-
-Responsabilidades:
-- carregar dataset limpo
-- separar entidades relacionais
-- criar tabelas normalizadas
-- exportar CSVs processados
-
-Entrada:
-    ├───data/
-        └───intermediate/
-            ├───sinistros_limpo.csv
-
-
-Saída:
-    ├───data/
-        └───processed/
-            ├───sinistros.csv
-            ├───veiculos.csv
-            ├───vitimas.csv
-            ├───condutores.csv
-            ├───atendimentos.csv
-            └───metadata_normalize.json
+Entrada: data/intermediate/sinistros_limpo.jsonl e veiculos_2023_limpo.json
+Saída:   data/processed/*.csv e docs/correspondencia_ruas.csv
 """
 
-from pathlib import Path
-from datetime import datetime, UTC
+import csv
 import json
-import re
+from collections import Counter
+from datetime import UTC, datetime
+
+from comum import DOCS_DIR, INTERMEDIATE_DIR, PROCESSED_DIR
+from ruas import BAIRROS, padronizar
+
+COLUNAS_SINISTROS = [
+    "sinistro_id", "data_sinistro", "hora_sinistro", "dia", "mes", "ano",
+    "dia_semana", "tipo_acidente", "causa_provavel", "fatores_contribuintes",
+    "pavimento", "sinalizacao", "corredor", "corredor_padronizado", "via_2",
+    "via_2_padronizada", "localizacao", "referencia_local", "bairro",
+    "bairro_padronizado", "latitude", "longitude", "situacao_coordenada",
+    "cruzamento", "primeiro_atendimento_local", "sinais_embriaguez",
+    "houve_obito", "linha_repetida", "fonte_arquivo", "fonte_aba", "fonte_linha",
+]
+VEICULO = ["tipo_veiculo", "marca", "modelo", "cor"]
+
+
+def valor(v):
+    if v is None:
+        return ""
+    return int(v) if isinstance(v, float) and v.is_integer() else v
+
+
+def gravar(caminho, colunas, linhas):
+    with open(caminho, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(colunas)
+        w.writerows([valor(x.get(c)) for c in colunas] for x in linhas)
+    return {"linhas": len(linhas), "colunas": len(colunas), "campos": colunas}
+
+
+def filhos(regs, campo, pk, ordem):
+    linhas = []
+    for r in regs:
+        for x in r[campo]:
+            linhas.append({**x, pk: len(linhas) + 1, "sinistro_id": r["sinistro_id"],
+                           ordem: x["ordem"]})
+    return linhas
 
-import pandas as pd
-import numpy as np
-
-
-# =========================================================
-# CONFIGURAÇÕES
-# =========================================================
-
-BASE_DIR = Path(__file__).resolve().parent.parent
-
-INTERMEDIATE_DIR = BASE_DIR / "data" / "intermediate"
-
-PROCESSED_DIR = BASE_DIR / "data" / "processed"
-
-INPUT_FILE = INTERMEDIATE_DIR / "sinistros_limpo.csv"
-
-
-# =========================================================
-# FUNÇÕES AUXILIARES
-# =========================================================
-
-def ensure_directories():
-
-    PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
-
-
-def load_dataset(filepath: Path) -> pd.DataFrame:
-
-    print(f"📥 Carregando dataset limpo: {filepath.name}")
-
-    df = pd.read_csv(
-        filepath,
-        encoding="utf-8"
-    )
-
-    return df
-
-
-def normalize_null(value):
-
-    if pd.isna(value):
-        return np.nan
-
-    value = str(value).strip()
-
-    if value in ["", "0", "nan", "None"]:
-        return np.nan
-
-    return value
-
-
-# =========================================================
-# TABELA PRINCIPAL
-# =========================================================
-
-def build_sinistros_table(df: pd.DataFrame) -> pd.DataFrame:
-
-    print("🚗 Construindo tabela sinistros")
-
-    preferred_columns = [
-        "sinistro_id",
-        "data_sinistro",
-        "hora_sinistro",
-        "dia",
-        "mes",
-        "ano",
-        "dia_semana",
-        "tipo_acidente",
-        "causa_provavel",
-        "pavimento",
-        "corredor",
-        "localizacao",
-        "referencia_local",
-        "bairro",
-        "cruzamento",
-        "primeiro_atendimento_local",
-        "sinais_embriaguez",
-        "houve_obito"
-    ]
-
-    available_columns = [
-        c for c in preferred_columns
-        if c in df.columns
-    ]
-
-    sinistros = df[available_columns].copy()
-
-    return sinistros
-
-
-# =========================================================
-# VEÍCULOS
-# =========================================================
-
-def build_veiculos_table(df: pd.DataFrame) -> pd.DataFrame:
-
-    print("🚙 Construindo tabela veiculos")
-
-    vehicle_patterns = [
-        col for col in df.columns
-        if "veiculos_envolvidos" in col
-    ]
-
-    rows = []
-
-    veiculo_id = 1
-
-    for _, row in df.iterrows():
-
-        sinistro_id = row["sinistro_id"]
-
-        for idx, col in enumerate(vehicle_patterns, start=1):
-
-            value = normalize_null(row[col])
-
-            if pd.isna(value):
-                continue
-
-            rows.append({
-                "veiculo_id": veiculo_id,
-                "sinistro_id": sinistro_id,
-                "ordem_veiculo": idx,
-                "tipo_veiculo": value
-            })
-
-            veiculo_id += 1
-
-    veiculos = pd.DataFrame(rows)
-
-    return veiculos
-
-
-# =========================================================
-# VÍTIMAS
-# =========================================================
-
-def build_vitimas_table(df: pd.DataFrame) -> pd.DataFrame:
-
-    print("🧍 Construindo tabela vitimas")
-
-    rows = []
-
-    vitima_id = 1
-
-    for _, row in df.iterrows():
-
-        sinistro_id = row["sinistro_id"]
-
-        for idx in range(1, 4):
-
-            idade_col = f"idade_vitima_{idx}"
-            sexo_col = f"sexo_vitima_{idx}"
-            cond_col = f"condicoes_da_vitima_{idx}"
-            atendimento_col = f"atendimento_a_vitima_{idx}"
-
-            idade = row.get(idade_col)
-            sexo = row.get(sexo_col)
-            condicao = row.get(cond_col)
-            atendimento = row.get(atendimento_col)
-
-            values = [
-                idade,
-                sexo,
-                condicao,
-                atendimento
-            ]
-
-            if all(pd.isna(v) for v in values):
-                continue
-
-            rows.append({
-                "vitima_id": vitima_id,
-                "sinistro_id": sinistro_id,
-                "ordem_vitima": idx,
-                "idade": idade,
-                "sexo": sexo,
-                "condicao": condicao,
-                "atendimento": atendimento
-            })
-
-            vitima_id += 1
-
-    vitimas = pd.DataFrame(rows)
-
-    return vitimas
-
-
-# =========================================================
-# CONDUTORES
-# =========================================================
-
-def build_condutores_table(df: pd.DataFrame) -> pd.DataFrame:
-
-    print("👨‍✈️ Construindo tabela condutores")
-
-    rows = []
-
-    condutor_id = 1
-
-    for _, row in df.iterrows():
-
-        sinistro_id = row["sinistro_id"]
-
-        for idx in range(1, 4):
-
-            idade_col = f"idade_condutor_{idx}"
-            sexo_col = f"sexo_condutor_{idx}"
-
-            idade = row.get(idade_col)
-            sexo = row.get(sexo_col)
-
-            values = [idade, sexo]
-
-            if all(pd.isna(v) for v in values):
-                continue
-
-            rows.append({
-                "condutor_id": condutor_id,
-                "sinistro_id": sinistro_id,
-                "ordem_condutor": idx,
-                "idade": idade,
-                "sexo": sexo
-            })
-
-            condutor_id += 1
-
-    condutores = pd.DataFrame(rows)
-
-    return condutores
-
-
-# =========================================================
-# ATENDIMENTOS
-# =========================================================
-
-def build_atendimentos_table(df: pd.DataFrame) -> pd.DataFrame:
-
-    print("🚑 Construindo tabela atendimentos")
-
-    rows = []
-
-    atendimento_id = 1
-
-    for _, row in df.iterrows():
-
-        sinistro_id = row["sinistro_id"]
-
-        for idx in range(1, 4):
-
-            atendimento_col = f"atendimento_a_vitima_{idx}"
-
-            atendimento = row.get(atendimento_col)
-
-            if pd.isna(atendimento):
-                continue
-
-            rows.append({
-                "atendimento_id": atendimento_id,
-                "sinistro_id": sinistro_id,
-                "ordem_vitima": idx,
-                "tipo_atendimento": atendimento,
-                "primeiro_atendimento_local":
-                    row.get("primeiro_atendimento_local")
-            })
-
-            atendimento_id += 1
-
-    atendimentos = pd.DataFrame(rows)
-
-    return atendimentos
-
-
-# =========================================================
-# EXPORTAÇÃO
-# =========================================================
-
-def export_table(df: pd.DataFrame, filename: str):
-
-    output_path = PROCESSED_DIR / filename
-
-    print(f"💾 Exportando: {filename}")
-
-    df.to_csv(
-        output_path,
-        index=False,
-        encoding="utf-8"
-    )
-
-
-def generate_metadata(tables: dict) -> dict:
-
-    metadata = {
-        "dataset": "sinistros-campina-grande-pb",
-        "gerado_em": datetime.now(UTC).isoformat(),
-        "tabelas": {}
-    }
-
-    for name, table in tables.items():
-
-        metadata["tabelas"][name] = {
-            "linhas": int(table.shape[0]),
-            "colunas": int(table.shape[1]),
-            "campos": list(table.columns)
-        }
-
-    return metadata
-
-
-def save_metadata(metadata: dict):
-
-    output_path = PROCESSED_DIR / "metadata_normalize.json"
-
-    print("📝 Salvando metadados")
-
-    with open(output_path, "w", encoding="utf-8") as f:
-
-        json.dump(
-            metadata,
-            f,
-            ensure_ascii=False,
-            indent=4
-        )
-
-
-# =========================================================
-# VALIDAÇÕES
-# =========================================================
-
-def validate_tables(tables: dict):
-
-    print("🔍 Validando tabelas")
-
-    for name, table in tables.items():
-
-        print(
-            f"→ {name}: "
-            f"{table.shape[0]} linhas / "
-            f"{table.shape[1]} colunas"
-        )
-
-        duplicated = table.duplicated().sum()
-
-        if duplicated > 0:
-            print(f"⚠ Duplicados em {name}: {duplicated}")
-
-
-# =========================================================
-# PIPELINE PRINCIPAL
-# =========================================================
 
 def main():
+    PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
+    with open(INTERMEDIATE_DIR / "sinistros_limpo.jsonl", encoding="utf-8") as f:
+        regs = [json.loads(l) for l in f]
 
-    print("\n==============================")
-    print("ETL — ETAPA 3: NORMALIZAÇÃO")
-    print("==============================\n")
+    nomes = [r[c] for r in regs for c in ("corredor", "via_2") if r[c]]
+    mapa = padronizar(nomes)
+    for r in regs:
+        r["corredor_padronizado"] = mapa.get(r["corredor"], (None,))[0]
+        r["via_2_padronizada"] = mapa.get(r["via_2"], (None,))[0]
+        r["bairro_padronizado"] = BAIRROS.get(r["bairro"], r["bairro"])
 
-    ensure_directories()
+    vitimas = filhos(regs, "vitimas", "vitima_id", "ordem_vitima")
+    primeiro = {r["sinistro_id"]: r["primeiro_atendimento_local"] for r in regs}
+    atendimentos = [
+        {"atendimento_id": i, "sinistro_id": v["sinistro_id"],
+         "ordem_vitima": v["ordem_vitima"], "tipo_atendimento": v["atendimento"],
+         "primeiro_atendimento_local": primeiro[v["sinistro_id"]]}
+        for i, v in enumerate((v for v in vitimas if v["atendimento"]), 1)]
+    with open(INTERMEDIATE_DIR / "veiculos_2023_limpo.json", encoding="utf-8") as f:
+        v2023 = json.load(f)
 
-    # carregar
-    df = load_dataset(INPUT_FILE)
-
-    print(f"✅ Dataset carregado: {df.shape[0]} linhas")
-
-    # construir tabelas
-    sinistros = build_sinistros_table(df)
-
-    veiculos = build_veiculos_table(df)
-
-    vitimas = build_vitimas_table(df)
-
-    condutores = build_condutores_table(df)
-
-    atendimentos = build_atendimentos_table(df)
-
-    tables = {
-        "sinistros": sinistros,
-        "veiculos": veiculos,
-        "vitimas": vitimas,
-        "condutores": condutores,
-        "atendimentos": atendimentos
+    P = PROCESSED_DIR
+    tabelas = {
+        "sinistros": gravar(P / "sinistros.csv", COLUNAS_SINISTROS, regs),
+        "veiculos": gravar(P / "veiculos.csv",
+                           ["veiculo_id", "sinistro_id", "ordem_veiculo", *VEICULO],
+                           filhos(regs, "veiculos", "veiculo_id", "ordem_veiculo")),
+        "vitimas": gravar(P / "vitimas.csv",
+                          ["vitima_id", "sinistro_id", "ordem_vitima", "idade", "sexo",
+                           "condicao", "atendimento", "codigo_atendimento"], vitimas),
+        "condutores": gravar(P / "condutores.csv",
+                             ["condutor_id", "sinistro_id", "ordem_condutor", "idade", "sexo"],
+                             filhos(regs, "condutores", "condutor_id", "ordem_condutor")),
+        "atendimentos": gravar(P / "atendimentos.csv",
+                               ["atendimento_id", "sinistro_id", "ordem_vitima",
+                                "tipo_atendimento", "primeiro_atendimento_local"], atendimentos),
+        "veiculos_2023_sem_vinculo": gravar(
+            P / "veiculos_2023_sem_vinculo.csv",
+            ["id_acidente_origem", "data_sinistro", *VEICULO, "fonte_linha"], v2023),
     }
+    freq = Counter(nomes)
+    gravar(DOCS_DIR / "correspondencia_ruas.csv",
+           ["nome_original", "nome_padronizado", "metodo", "ocorrencias"],
+           [{"nome_original": o, "nome_padronizado": p, "metodo": m, "ocorrencias": freq[o]}
+            for o, (p, m) in sorted(mapa.items(), key=lambda x: (x[1][0], x[0]))])
+    with open(P / "metadata_normalize.json", "w", encoding="utf-8") as f:
+        json.dump({"dataset": "sinistros-campina-grande-pb", "tabelas": tabelas,
+                   "gerado_em": datetime.now(UTC).isoformat()},
+                  f, ensure_ascii=False, indent=4)
+    for n, t in tabelas.items():
+        print(f"{n}: {t['linhas']} linhas")
+    print("nomes de rua:", len(mapa), "->", len({p for p, _ in mapa.values()}))
 
-    # validações
-    validate_tables(tables)
-
-    # exportação
-    export_table(sinistros, "sinistros.csv")
-
-    export_table(veiculos, "veiculos.csv")
-
-    export_table(vitimas, "vitimas.csv")
-
-    export_table(condutores, "condutores.csv")
-
-    export_table(atendimentos, "atendimentos.csv")
-
-    # metadata
-    metadata = generate_metadata(tables)
-
-    save_metadata(metadata)
-
-    print("\n==============================")
-    print("NORMALIZAÇÃO FINALIZADA")
-    print("==============================\n")
-
-    print(f"📁 Arquivos exportados em:")
-    print(f"→ {PROCESSED_DIR}")
-
-    print("\n✔ Processo concluído com sucesso.\n")
-
-
-# =========================================================
-# EXECUÇÃO
-# =========================================================
 
 if __name__ == "__main__":
     main()

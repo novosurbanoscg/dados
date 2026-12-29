@@ -83,12 +83,10 @@ Exemplo: `primeiro_atendimento_local`
 
 Sem documentação oficial, determinadas interpretações permanecem inferenciais.
 
-## 5. Ausência de identificadores espaciais oficiais
+## 5. Localização espacial parcial
 
-O dataset não possui:
+Há coordenadas aproveitáveis só em parte de 2023, de agosto a dezembro de 2024 e em parte de 2025. O dataset não possui:
 
-- latitude
-- longitude
 - geocódigos
 - identificadores territoriais padronizados
 
@@ -174,3 +172,19 @@ Todas as transformações aplicadas ao dataset encontram-se documentadas e repro
 Nenhum dado foi artificialmente imputado.
 
 Valores ausentes foram preservados sempre que possível.
+
+# Diferenças entre os anos (versão 2.0)
+
+| Fonte | O que falta ou exige cuidado |
+| --- | --- |
+| 2021 e 2022 | Sem coordenadas. Cruzamento, embriaguez e óbito só têm marcação positiva; vazio foi lido como "não". |
+| 2023 | Sem dados de vítimas e condutores. A aba de veículos usa um código que não existe na aba de sinistros, por isso os veículos ficam em `veiculos_2023_sem_vinculo.csv`. |
+| 2024, janeiro a julho | A coluna de longitude repete a latitude: nenhum ponto é utilizável. Parte dos atendimentos vem como código 1, 2 ou 3, sem legenda. |
+| 2024, agosto a dezembro | Só 28 registros em agosto. A queda pode ser de registro, não de sinistros. |
+| 2025 | Vai até 27/10. Não há dados de condutores que não sejam vítimas. 191 registros usam o ponto -7.23072, -35.8817, tratado como valor padrão do sistema e retirado. |
+
+- **Óbitos não são comparáveis entre os anos.** Só 2021 a 2023 têm coluna própria. Em 2024 e 2025 há apenas o óbito no local, quando registrado no atendimento da vítima.
+- **Ruas:** `corredor_padronizado` une grafias, títulos e abreviações. As junções estão em `correspondencia_ruas.csv`. As marcadas `conferida` (nomes incompletos e erros de digitação) foram revisadas uma a uma pelo Coletivo Novos Urbanos em 29/12/2026. Se novos dados trouxerem outros erros de digitação, eles saem como `aproximada` até serem revisados.
+- **Idades:** zero foi tratado como não informado, inclusive para vítimas, o que pode ocultar bebês com menos de 1 ano. Condutores com menos de 5 anos também ficaram sem idade.
+- **Linhas repetidas** na origem foram mantidas e marcadas em `linha_repetida`.
+- **Dados pessoais:** placas, matrículas de agentes e uma informação sensível de saúde são ocultadas já na extração.

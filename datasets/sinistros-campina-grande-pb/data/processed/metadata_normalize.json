@@ -1,10 +1,9 @@
 {
     "dataset": "sinistros-campina-grande-pb",
-    "gerado_em": "2026-05-17T01:01:48.426756+00:00",
     "tabelas": {
         "sinistros": {
-            "linhas": 1980,
-            "colunas": 18,
+            "linhas": 5115,
+            "colunas": 31,
             "campos": [
                 "sinistro_id",
                 "data_sinistro",
@@ -15,30 +14,46 @@
                 "dia_semana",
                 "tipo_acidente",
                 "causa_provavel",
+                "fatores_contribuintes",
                 "pavimento",
+                "sinalizacao",
                 "corredor",
+                "corredor_padronizado",
+                "via_2",
+                "via_2_padronizada",
                 "localizacao",
                 "referencia_local",
                 "bairro",
+                "bairro_padronizado",
+                "latitude",
+                "longitude",
+                "situacao_coordenada",
                 "cruzamento",
                 "primeiro_atendimento_local",
                 "sinais_embriaguez",
-                "houve_obito"
+                "houve_obito",
+                "linha_repetida",
+                "fonte_arquivo",
+                "fonte_aba",
+                "fonte_linha"
             ]
         },
         "veiculos": {
-            "linhas": 2648,
-            "colunas": 4,
+            "linhas": 5464,
+            "colunas": 7,
             "campos": [
                 "veiculo_id",
                 "sinistro_id",
                 "ordem_veiculo",
-                "tipo_veiculo"
+                "tipo_veiculo",
+                "marca",
+                "modelo",
+                "cor"
             ]
         },
         "vitimas": {
-            "linhas": 4796,
-            "colunas": 7,
+            "linhas": 3343,
+            "colunas": 8,
             "campos": [
                 "vitima_id",
                 "sinistro_id",
@@ -46,11 +61,12 @@
                 "idade",
                 "sexo",
                 "condicao",
-                "atendimento"
+                "atendimento",
+                "codigo_atendimento"
             ]
         },
         "condutores": {
-            "linhas": 1608,
+            "linhas": 1806,
             "colunas": 5,
             "campos": [
                 "condutor_id",
@@ -61,7 +77,7 @@
             ]
         },
         "atendimentos": {
-            "linhas": 1773,
+            "linhas": 2951,
             "colunas": 5,
             "campos": [
                 "atendimento_id",
@@ -70,6 +86,20 @@
                 "tipo_atendimento",
                 "primeiro_atendimento_local"
             ]
+        },
+        "veiculos_2023_sem_vinculo": {
+            "linhas": 2003,
+            "colunas": 7,
+            "campos": [
+                "id_acidente_origem",
+                "data_sinistro",
+                "tipo_veiculo",
+                "marca",
+                "modelo",
+                "cor",
+                "fonte_linha"
+            ]
         }
-    }
+    },
+    "gerado_em": "2026-12-29T19:45:27.621494+00:00"
 }
