@@ -1,0 +1,40 @@
+Tabela,Campo,Tipo,Descricao,anulável,Exemplo
+sinistros,sinistro_id,integer,Identificador único do sinistro,false,1
+sinistros,data_sinistro,date,Data de ocorrência do sinistro,false,2022-07-15
+sinistros,hora_sinistro,time,Horário do sinistro,false,18:30
+sinistros,dia,integer,Dia do mês,false,15
+sinistros,mes,integer,Mês do sinistro,false,7
+sinistros,ano,integer,Ano do sinistro,false,2022
+sinistros,dia_semana,string,Dia da semana,true,sexta
+sinistros,tipo_acidente,string,Classificação do sinistro,true,colisão
+sinistros,causa_provavel,string,Causa provável registrada,true,avanço de preferencial
+sinistros,pavimento,string,Condição do pavimento,false,seco
+sinistros,corredor,string,Corredor viário principal,false,AV. FLORIANO PEIXOTO
+sinistros,localizacao,string,Descrição textual da localização,true,RUA JOÃO SUASSUNA
+sinistros,referencia_local,string,Ponto de referência textual,true,PRÓXIMO AO AÇUDE VELHO
+sinistros,bairro,string,Bairro do sinistro,false,CENTRO
+sinistros,cruzamento,boolean,Indica ocorrência em cruzamento,false,true
+sinistros,primeiro_atendimento_local,integer,Código administrativo do primeiro atendimento realizado,true,1
+sinistros,sinais_embriaguez,boolean,Indica registro de sinais de embriaguez,false,false
+sinistros,houve_obito,boolean,Indica ocorrência de óbito,false,false
+veiculos,veiculo_id,integer,Identificador único do veículo,false,1
+veiculos,sinistro_id,integer,Chave estrangeira do sinistro,false,1
+veiculos,ordem_veiculo,integer,Posição do veículo no registro original,false,1
+veiculos,tipo_veiculo,string,Tipo do veículo envolvido,false,motocicleta
+vitimas,vitima_id,integer,Identificador único da vítima,false,1
+vitimas,sinistro_id,integer,Chave estrangeira do sinistro,false,1
+vitimas,ordem_vitima,integer,Posição da vítima no registro original,false,1
+vitimas,idade,integer,Idade da vítima,true,30
+vitimas,sexo,string,Sexo da vítima,true,masculino
+vitimas,condicao,string,Condição da vítima,true,ferido
+vitimas,atendimento,string,Tipo de atendimento recebido,true,SAMU
+condutores,condutor_id,integer,Identificador único do condutor,false,1
+condutores,sinistro_id,integer,Chave estrangeira do sinistro,false,1
+condutores,ordem_condutor,integer,Posição do condutor no registro original,false,1
+condutores,idade,integer,Idade do condutor,true,37
+condutores,sexo,string,Sexo do condutor,true,masculino
+atendimentos,atendimento_id,integer,Identificador único do atendimento,false,1
+atendimentos,sinistro_id,integer,Chave estrangeira do sinistro,false,1
+atendimentos,ordem_vitima,integer,Posição da vítima relacionada,false,1
+atendimentos,tipo_atendimento,string,Tipo de atendimento realizado,false,SAMU
+atendimentos,primeiro_atendimento_local,integer,Código administrativo do primeiro atendimento,false,1
