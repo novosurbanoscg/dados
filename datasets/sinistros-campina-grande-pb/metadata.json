@@ -1,7 +1,7 @@
 {
-  "title": "Sinistros de trânsito coletados pela STTP no período de julho de 2021 a outubro de 2025",
+  "title": "Sinistros de trânsito registrados pela STTP em Campina Grande/PB (2021–2025)",
   "description": "A Superintendência de Trânsito e Transporte Público de Campina Grande (STTP) possui o NEAT (Núcleo de Estudos de Acidentes de Trânsito). Esse núcleo é composto pelos órgãos STTP, SAMU, CPTran, Corpo de Bombeiros, Hospital de Trauma de Campina Grande, NUMOL e PRF, e tem como base os princípios do PNATRANS (Plano Nacional de Redução de Mortes e Lesões no Trânsito). Entre as ações de combate aos sinistros de trânsito podemos destacar o REST (Registro de Sinistros de Trânsito) aplicativo de coleta de dados desenvolvido pela própria instituição para estudos estatísticos, os dados coletados estão disponiveis no site da STTP numa ferramenta de análise descritiva BI (Business Intelligence) interna.",
-  "version": "2.0",
+  "version": "2.1",
   "date_published": "2026-12-29",
   "authors": [
     {
@@ -10,8 +10,163 @@
     }
   ],
   "license": "CC-BY-SA-4.0",
-  "keywords": ["Registro de Sinistros de Trânsito", "Campina Grande", "segurança viária"],
-  "data_files": [],
+  "language": "pt-BR",
+  "temporal_coverage": {
+    "start": "2021-06-21",
+    "end": "2025-10-27"
+  },
+  "spatial_coverage": "Campina Grande, Paraíba, Brasil",
+  "keywords": [
+    "Registro de Sinistros de Trânsito",
+    "Campina Grande",
+    "segurança viária"
+  ],
+  "data_files": [
+    {
+      "path": "data/processed/sinistros.csv",
+      "format": "CSV",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "description": "Tabela principal: um registro por sinistro",
+      "records": 5115,
+      "primary_key": "sinistro_id",
+      "schema": [
+        { "name": "sinistro_id", "type": "integer", "nullable": false, "description": "Identificador único do sinistro" },
+        { "name": "data_sinistro", "type": "date", "nullable": false, "description": "Data de ocorrência do sinistro" },
+        { "name": "hora_sinistro", "type": "time", "nullable": true, "description": "Horário do sinistro" },
+        { "name": "dia", "type": "integer", "nullable": false, "description": "Dia do mês" },
+        { "name": "mes", "type": "integer", "nullable": false, "description": "Mês do sinistro" },
+        { "name": "ano", "type": "integer", "nullable": false, "description": "Ano do sinistro" },
+        { "name": "dia_semana", "type": "string", "nullable": false, "description": "Dia da semana calculado a partir da data" },
+        { "name": "tipo_acidente", "type": "string", "nullable": true, "description": "Classificação do sinistro" },
+        { "name": "causa_provavel", "type": "string", "nullable": true, "description": "Causas prováveis; em 2025 reúne os fatores determinantes" },
+        { "name": "fatores_contribuintes", "type": "string", "nullable": true, "description": "Fatores contribuintes (só fev. a out. de 2025)" },
+        { "name": "pavimento", "type": "string", "nullable": false, "description": "asfalto, paralelepipedo, nao_pavimentado ou nao_informado" },
+        { "name": "sinalizacao", "type": "string", "nullable": true, "description": "Sinalização da via principal (a partir de jul. de 2024)" },
+        { "name": "corredor", "type": "string", "nullable": false, "description": "Via principal como veio da STTP" },
+        { "name": "corredor_padronizado", "type": "string", "nullable": true, "description": "Nome padronizado da via principal" },
+        { "name": "via_2", "type": "string", "nullable": true, "description": "Segunda via como veio da STTP (a partir de 2023)" },
+        { "name": "via_2_padronizada", "type": "string", "nullable": true, "description": "Nome padronizado da segunda via" },
+        { "name": "localizacao", "type": "string", "nullable": true, "description": "Descrição da localização (só 2021 e 2022)" },
+        { "name": "referencia_local", "type": "string", "nullable": true, "description": "Ponto de referência textual" },
+        { "name": "bairro", "type": "string", "nullable": false, "description": "Bairro do sinistro" },
+        { "name": "bairro_padronizado", "type": "string", "nullable": true, "description": "Bairro com grafias unificadas" },
+        { "name": "latitude", "type": "float", "nullable": true, "description": "Latitude validada na região de Campina Grande" },
+        { "name": "longitude", "type": "float", "nullable": true, "description": "Longitude validada na região de Campina Grande" },
+        { "name": "situacao_coordenada", "type": "string", "nullable": false, "description": "original, recuperada, ponto_padrao, invalida ou ausente" },
+        { "name": "cruzamento", "type": "boolean", "nullable": true, "description": "Ocorrência em cruzamento; vazio significa não informado (todo 2024 e 2025, parte de 2023 e 2 registros de 2022)" },
+        { "name": "primeiro_atendimento_local", "type": "integer", "nullable": true, "description": "Código administrativo sem legenda (só 2021 e 2022)" },
+        { "name": "sinais_embriaguez", "type": "boolean", "nullable": true, "description": "Registro de sinais de embriaguez (só 2021 e 2022)" },
+        { "name": "houve_obito", "type": "boolean", "nullable": true, "description": "Óbito registrado; vazio significa não informado (39 registros de 2023). Em 2024 e 2025 só há True ou vazio" },
+        { "name": "linha_repetida", "type": "boolean", "nullable": false, "description": "Linha idêntica a outra anterior da mesma aba" },
+        { "name": "fonte_arquivo", "type": "string", "nullable": false, "description": "Nome do arquivo entregue pela STTP. Para 2021 a 2023 e 2025, a cópia pública está em data/raw_sem_dados_pessoais, com o final _COPIA" },
+        { "name": "fonte_aba", "type": "string", "nullable": false, "description": "Aba do arquivo" },
+        { "name": "fonte_linha", "type": "integer", "nullable": false, "description": "Número da linha no Excel" }
+      ]
+    },
+    {
+      "path": "data/processed/veiculos.csv",
+      "format": "CSV",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "description": "Veículos envolvidos em cada sinistro, exceto os de 2023",
+      "records": 5464,
+      "primary_key": "veiculo_id",
+      "foreign_key": {
+        "field": "sinistro_id",
+        "references": "data/processed/sinistros.csv#sinistro_id"
+      },
+      "schema": [
+        { "name": "veiculo_id", "type": "integer", "nullable": false, "description": "Identificador único do veículo" },
+        { "name": "sinistro_id", "type": "integer", "nullable": false, "description": "Chave estrangeira do sinistro" },
+        { "name": "ordem_veiculo", "type": "integer", "nullable": false, "description": "Posição do veículo no registro original" },
+        { "name": "tipo_veiculo", "type": "string", "nullable": false, "description": "Tipo do veículo envolvido" },
+        { "name": "marca", "type": "string", "nullable": true, "description": "Marca informada (jul. de 2024 em diante)" },
+        { "name": "modelo", "type": "string", "nullable": true, "description": "Modelo informado" },
+        { "name": "cor", "type": "string", "nullable": true, "description": "Cor informada" }
+      ]
+    },
+    {
+      "path": "data/processed/vitimas.csv",
+      "format": "CSV",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "description": "Vítimas de cada sinistro (sem dados de 2023)",
+      "records": 3343,
+      "primary_key": "vitima_id",
+      "foreign_key": {
+        "field": "sinistro_id",
+        "references": "data/processed/sinistros.csv#sinistro_id"
+      },
+      "schema": [
+        { "name": "vitima_id", "type": "integer", "nullable": false, "description": "Identificador único da vítima" },
+        { "name": "sinistro_id", "type": "integer", "nullable": false, "description": "Chave estrangeira do sinistro" },
+        { "name": "ordem_vitima", "type": "integer", "nullable": false, "description": "Posição da vítima no registro original" },
+        { "name": "idade", "type": "integer", "nullable": true, "description": "Idade da vítima" },
+        { "name": "sexo", "type": "string", "nullable": true, "description": "Sexo da vítima" },
+        { "name": "condicao", "type": "string", "nullable": true, "description": "Condição da vítima" },
+        { "name": "atendimento", "type": "string", "nullable": true, "description": "Tipo de atendimento recebido" },
+        { "name": "codigo_atendimento", "type": "integer", "nullable": true, "description": "Código 1, 2 ou 3 sem legenda (jan. a jul. de 2024)" }
+      ]
+    },
+    {
+      "path": "data/processed/condutores.csv",
+      "format": "CSV",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "description": "Condutores envolvidos (sem dados de 2023; em 2025, só os que também são vítimas)",
+      "records": 1806,
+      "primary_key": "condutor_id",
+      "foreign_key": {
+        "field": "sinistro_id",
+        "references": "data/processed/sinistros.csv#sinistro_id"
+      },
+      "schema": [
+        { "name": "condutor_id", "type": "integer", "nullable": false, "description": "Identificador único do condutor" },
+        { "name": "sinistro_id", "type": "integer", "nullable": false, "description": "Chave estrangeira do sinistro" },
+        { "name": "ordem_condutor", "type": "integer", "nullable": false, "description": "Posição do condutor no registro original" },
+        { "name": "idade", "type": "integer", "nullable": true, "description": "Idade do condutor" },
+        { "name": "sexo", "type": "string", "nullable": true, "description": "Sexo do condutor" }
+      ]
+    },
+    {
+      "path": "data/processed/atendimentos.csv",
+      "format": "CSV",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "description": "Atendimento prestado às vítimas",
+      "records": 2951,
+      "primary_key": "atendimento_id",
+      "foreign_key": {
+        "field": "sinistro_id",
+        "references": "data/processed/sinistros.csv#sinistro_id"
+      },
+      "schema": [
+        { "name": "atendimento_id", "type": "integer", "nullable": false, "description": "Identificador único do atendimento" },
+        { "name": "sinistro_id", "type": "integer", "nullable": false, "description": "Chave estrangeira do sinistro" },
+        { "name": "ordem_vitima", "type": "integer", "nullable": false, "description": "Posição da vítima relacionada" },
+        { "name": "tipo_atendimento", "type": "string", "nullable": false, "description": "Tipo de atendimento realizado" },
+        { "name": "primeiro_atendimento_local", "type": "integer", "nullable": true, "description": "Código administrativo do primeiro atendimento" }
+      ]
+    },
+    {
+      "path": "data/processed/veiculos_2023_sem_vinculo.csv",
+      "format": "CSV",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "description": "Veículos de 2023, sem ligação com a tabela de sinistros",
+      "records": 2003,
+      "schema": [
+        { "name": "id_acidente_origem", "type": "integer", "nullable": false, "description": "Código do acidente na aba de veículos; não existe na aba de sinistros" },
+        { "name": "data_sinistro", "type": "date", "nullable": false, "description": "Data do sinistro" },
+        { "name": "tipo_veiculo", "type": "string", "nullable": true, "description": "Tipo do veículo" },
+        { "name": "marca", "type": "string", "nullable": true, "description": "Marca informada" },
+        { "name": "modelo", "type": "string", "nullable": true, "description": "Modelo informado" },
+        { "name": "cor", "type": "string", "nullable": true, "description": "Cor informada" },
+        { "name": "fonte_linha", "type": "integer", "nullable": false, "description": "Número da linha no Excel" }
+      ]
+    }
+  ],
   "source": {
     "origin": "Superintendência de Trânsito e Transporte Público de Campina Grande (https://sttp.campinagrande.pb.gov.br/)",
     "notes": "Dados obtidos através de Pedido de Acesso à Informação (ver docs/oficio.md) protocolado na STTP pelo Coletivo Novos Urbanos"
@@ -20,5 +175,11 @@
   "contact": {
     "name": "Novos Urbanos",
     "email": "novosurbanoscg@gmail.com"
+  },
+  "documentation": {
+    "data_dictionary": "docs/data_dictionary.csv",
+    "version_history": "docs/version_history.csv",
+    "methodology": "docs/metodology.md",
+    "limitations": "docs/limitations.md"
   }
 }

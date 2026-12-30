@@ -1,11 +1,11 @@
-Campo;Tipo;Descrição;Exemplo
-ordem; integer; Número sequencial; 1
-tipologia; string; Tipologia da escola; CM
-unidade; integer; Nome da escola; CM CELIA MARCIA SANTOS CIRNE
-endereco; date; Endereço da escola; RUA TOME DE SOUZA S/N
-bairro; date; Data da contagem; JOSE PINHEIRO
-cep; date; Data da contagem; 58407300
-localizacao; date; Localização em latitude e longitude agrupada; -7.221393026, -35.86940292
-numero_alunos; integer; Quantidade total de alunos nesta unidade; 196
-latitude; float; Latitude; -7.221393026
-longitude; float; Longitude; -35.86940292
+Campo,Tipo,Descrição,Anulável,Exemplo
+ordem,integer,Número sequencial,false,1
+tipologia,string,"Sigla do tipo de unidade: CM, EMEF, EMEIF, CE ou CC",false,CM
+unidade,string,Nome da escola,false,CM CELIA MARCIA SANTOS CIRNE
+endereco,string,Endereço da escola,false,RUA TOME DE SOUZA S/N
+bairro,string,Bairro ou distrito da escola,true,JOSE PINHEIRO
+cep,string,"CEP da escola, com 8 dígitos e sem hífen",false,58407300
+localizacao,string,"Latitude e longitude em graus decimais, separadas por vírgula",true,"-7.221393025658753, -35.86940292014735"
+número de alunos,integer,Quantidade total de alunos na unidade,false,196
+latitude,float,Latitude em graus decimais,true,-7.221393026
+longitude,float,Longitude em graus decimais,true,-35.86940292

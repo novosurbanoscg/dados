@@ -51,6 +51,10 @@ PLACA = re.compile(r"^\s*[A-Za-z]{3}-?\d[A-Za-z0-9]\d{2}\s*$")
 
 # Informação de saúde ligada a data e local.
 SENSIVEL = re.compile(r"SUIC[IÍ]DIO", re.IGNORECASE)
+# Células com relato sensível, identificadas só pelo hash para não repetir o texto.
+SHA256_CELULAS_SENSIVEIS = {
+    "ba1e7d8e422b64f2b2d9847ff2a3df734f7d51e430ed1eaf2f7fdfe27c5c7f62",
+}
 
 
 def sha256(caminho: Path) -> str:
@@ -63,7 +67,9 @@ def remover_pessoal(coluna, valor):
         return valor
     if coluna in COLUNAS_PESSOAIS:
         return REMOVIDO
-    if isinstance(valor, str) and (PLACA.match(valor) or SENSIVEL.search(valor)):
+    if isinstance(valor, str) and (
+            PLACA.match(valor) or SENSIVEL.search(valor)
+            or hashlib.sha256(valor.encode()).hexdigest() in SHA256_CELULAS_SENSIVEIS):
         return REMOVIDO
     return valor
 

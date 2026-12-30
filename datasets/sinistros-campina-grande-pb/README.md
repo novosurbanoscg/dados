@@ -46,6 +46,7 @@ datasets/
 └───sinistros-campina-grande-pb/
     ├───data/
     │   ├───raw/
+    │   ├───raw_sem_dados_pessoais/
     │   ├───intermediate/
     │   ├───processed/
     │   └───validated/

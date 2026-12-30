@@ -1,29 +1,11 @@
 {
     "dataset": "sinistros-campina-grande-pb",
-    "gerado_em": "2026-12-29T19:45:28.213993+00:00",
+    "gerado_em": "2026-12-30T01:31:51.778590+00:00",
     "conferencias": [
-        {
-            "conferencia": "original intacto: BCO_STTP_2021_2022_RETIRADOS_DADOS_SENSIVEL.xlsx",
-            "obtido": "ba1046467d21a56cdb31b4a1df493783ee560b761881f1f8b07a2f3cbd325ae5",
-            "esperado": "ba1046467d21a56cdb31b4a1df493783ee560b761881f1f8b07a2f3cbd325ae5",
-            "ok": true
-        },
-        {
-            "conferencia": "original intacto: BCO_STTP_2023_RETIRADOS_DADOS_SENSIVEL.xlsx",
-            "obtido": "4bf563478ea15f9611412268310b066137e6194d66d857013c312e094ddcae12",
-            "esperado": "4bf563478ea15f9611412268310b066137e6194d66d857013c312e094ddcae12",
-            "ok": true
-        },
         {
             "conferencia": "original intacto: BCO_STTP_2024_RETIRADO_DADOS_SENSIVEL.xlsx",
             "obtido": "12cf684672016cff1311f916920701814f613916d268a6797ce3af89d3ecf1df",
             "esperado": "12cf684672016cff1311f916920701814f613916d268a6797ce3af89d3ecf1df",
-            "ok": true
-        },
-        {
-            "conferencia": "original intacto: BCO_STTP_2025_RETIRADOS_DADOS_SENSIVEL.xlsx",
-            "obtido": "24d912bf48c642af79ba283b1f564d880a50da47ac3dbc8da6da6ac697677561",
-            "esperado": "24d912bf48c642af79ba283b1f564d880a50da47ac3dbc8da6da6ac697677561",
             "ok": true
         },
         {
@@ -274,7 +256,7 @@
             "ano": 0,
             "dia_semana": 0,
             "tipo_acidente": 2,
-            "causa_provavel": 555,
+            "causa_provavel": 556,
             "fatores_contribuintes": 4820,
             "pavimento": 0,
             "sinalizacao": 4239,

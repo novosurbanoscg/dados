@@ -105,11 +105,7 @@ Exemplo:
 
 ### Normalização numérica
 
-Campos administrativos numéricos foram convertidos com:
-
-```python
-pd.to_numeric(errors="coerce")
-```
+Campos administrativos numéricos foram convertidos pelas funções `numero` e `idade`, em `scripts/comum.py`. O que não é número fica vazio.
 
 ## Etapa 3 — Normalização
 
@@ -219,13 +215,12 @@ Princípios Adotados
 
 ## Ferramentas Utilizadas
 *  Python
-*  Pandas
 *  OpenPyXL
 
 Limitações
 ==========
 
-As limitações conhecidas encontram-se documentadas em [docs/limitations.md](docs/limitations.md).
+As limitações conhecidas encontram-se documentadas em [limitations.md](limitations.md).
 
 # Versão 2.0: vários formatos
 
@@ -235,7 +230,7 @@ As limitações conhecidas encontram-se documentadas em [docs/limitations.md](do
 - **Coordenadas:** muitas perderam a vírgula decimal (`-72206233` é `-7.2206233`). A vírgula é recolocada, e só entram pontos na região de Campina Grande.
 - **Ruas:** `ruas.py` compara os nomes sem acento, tipo de via, título e abreviação. Travessas e praças são mantidas separadas das ruas de mesmo nome.
 - **Conferência:** `04_validate.py` refaz as contagens a partir dos dados extraídos e termina com erro se algo não bater.
-- **Cópias sem dados pessoais:** `00_copia_sem_dados_pessoais.py` gera cópias dos arquivos de 2023 e 2025 sem placas, matrículas e uma informação sensível de saúde. O ETL dá o mesmo resultado a partir delas.
+- **Cópias sem dados pessoais:** `00_copia_sem_dados_pessoais.py` gera cópias dos arquivos de 2021 e 2022, 2023 e 2025 sem placas, matrículas e informações sensíveis de saúde. O ETL dá o mesmo resultado a partir delas.
 
 ## Erros da versão 1.0 corrigidos
 

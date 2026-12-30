@@ -1,7 +1,4 @@
-OK    original intacto: BCO_STTP_2021_2022_RETIRADOS_DADOS_SENSIVEL.xlsx: ba1046467d21a56cdb31b4a1df493783ee560b761881f1f8b07a2f3cbd325ae5 (esperado ba1046467d21a56cdb31b4a1df493783ee560b761881f1f8b07a2f3cbd325ae5)
-OK    original intacto: BCO_STTP_2023_RETIRADOS_DADOS_SENSIVEL.xlsx: 4bf563478ea15f9611412268310b066137e6194d66d857013c312e094ddcae12 (esperado 4bf563478ea15f9611412268310b066137e6194d66d857013c312e094ddcae12)
 OK    original intacto: BCO_STTP_2024_RETIRADO_DADOS_SENSIVEL.xlsx: 12cf684672016cff1311f916920701814f613916d268a6797ce3af89d3ecf1df (esperado 12cf684672016cff1311f916920701814f613916d268a6797ce3af89d3ecf1df)
-OK    original intacto: BCO_STTP_2025_RETIRADOS_DADOS_SENSIVEL.xlsx: 24d912bf48c642af79ba283b1f564d880a50da47ac3dbc8da6da6ac697677561 (esperado 24d912bf48c642af79ba283b1f564d880a50da47ac3dbc8da6da6ac697677561)
 OK    sinistros: chaves repetidas: 0 (esperado 0)
 OK    veiculos: chaves repetidas: 0 (esperado 0)
 OK    veiculos: sem sinistro correspondente: 0 (esperado 0)
@@ -36,4 +33,4 @@ OK    2025_jan_fev: veiculos: 53 (esperado 53)
 OK    2025_jan_fev: vitimas: 40 (esperado 40)
 OK    2025_fev_out: veiculos: 834 (esperado 834)
 OK    2025_fev_out: vitimas: 613 (esperado 613)
-38 conferências, 0 falhas
+35 conferências, 0 falhas

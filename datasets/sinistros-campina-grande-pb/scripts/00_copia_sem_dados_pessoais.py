@@ -2,8 +2,9 @@
 """
 ETL, etapa 0 (opcional): cópias dos originais sem placas, matrículas e dado sensível de saúde.
 
-Só lê data/raw. Troca os textos direto no XML do XLSX, para que todo o resto do
-arquivo fique igual, e confere o resultado célula a célula.
+Só lê data/raw e pula os originais que não estiverem lá. Troca os textos direto no
+XML do XLSX, para que todo o resto do arquivo fique igual, e confere o resultado
+célula a célula.
 """
 
 import re
@@ -11,7 +12,7 @@ import zipfile
 
 import openpyxl
 
-from comum import (A23, A25, COPIA_DIR, RAW_DIR, REMOVIDO, SHA256_ORIGINAIS,
+from comum import (A21, A23, A25, COPIA_DIR, RAW_DIR, REMOVIDO, SHA256_ORIGINAIS,
                    remover_pessoal, sha256)
 
 TEXTOS = "xl/sharedStrings.xml"
@@ -25,8 +26,11 @@ def ler(caminho):
 
 def main():
     COPIA_DIR.mkdir(parents=True, exist_ok=True)
-    for nome in (A23, A25):
+    for nome in (A21, A23, A25):
         origem = RAW_DIR / nome
+        if not origem.exists():
+            print(f"{nome}: original ausente em data/raw, cópia mantida")
+            continue
         if sha256(origem) != SHA256_ORIGINAIS[nome]:
             raise SystemExit(f"O original {nome} foi alterado.")
         antes = ler(origem)
