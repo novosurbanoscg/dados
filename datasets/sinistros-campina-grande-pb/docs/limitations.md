@@ -187,4 +187,5 @@ Valores ausentes foram preservados sempre que possível.
 - **Ruas:** `corredor_padronizado` une grafias, títulos e abreviações. As junções estão em `correspondencia_ruas.csv`. As marcadas `conferida` (nomes incompletos e erros de digitação) foram revisadas uma a uma pelo Coletivo Novos Urbanos em 29/12/2026. Se novos dados trouxerem outros erros de digitação, eles saem como `aproximada` até serem revisados.
 - **Idades:** zero foi tratado como não informado, inclusive para vítimas, o que pode ocultar bebês com menos de 1 ano. Condutores com menos de 5 anos também ficaram sem idade.
 - **Linhas repetidas** na origem foram mantidas e marcadas em `linha_repetida`.
-- **Dados pessoais:** placas, matrículas de agentes e uma informação sensível de saúde são ocultadas já na extração.
+- **Dados pessoais:** placas, matrículas de agentes e informações sensíveis de saúde são ocultadas já na extração.
+- **Textos fora do lugar:** em 2 registros de 2023, `referencia_local` traz a linha inteira da origem. Em alguns registros, `tipo_acidente` traz uma frase no lugar da categoria.
