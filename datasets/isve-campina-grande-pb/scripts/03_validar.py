@@ -14,7 +14,7 @@ import math
 import sys
 
 from isve import (AUXILIARES, BASE, DECISOES, EDICOES, ESCOLAS_CSV, PESOS, SINISTROS_CSV,
-                  edicoes, faixa, ler)
+                  VIAS, VIAS_CORRIGIDAS, edicoes, faixa, ler, vias_do_mapa)
 
 
 def main():
@@ -42,6 +42,12 @@ def main():
         sum(int(v) for c, v in x.items() if c.startswith("sinistros_")) != int(x["sinistros"]) for x in S), 0)
     ruas = {v["rua_id"] for v in V}
     conferir("ligações para rua inexistente", sum(bool(x["rua_id"]) and x["rua_id"] not in ruas for x in L), 0)
+    # As correções do mapa só redistribuem trechos: nenhuma via some e nenhum metro muda.
+    originais, atuais = vias_do_mapa((VIAS,)), vias_do_mapa()
+    conferir("vias do mapa original que sumiram", len({v["via_id"] for v in originais} - {v["via_id"] for v in atuais}), 0)
+    conferir("metros de rua do mapa corrigido", round(sum(v["geom"].length for v in atuais)),
+             round(sum(v["geom"].length for v in originais)))
+    conferir("vias na tabela", len(V), len(atuais))
     decididos = {d["nome_de_origem"] for d in ler(DECISOES) if d["tipo"] == "sinistro"}
     conferir("decisões com nome que não existe nos sinistros",
              len(decididos - {s["corredor_padronizado"] for s in ler(SINISTROS_CSV)}), 0)

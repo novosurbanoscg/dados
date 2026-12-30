@@ -1,30 +1,30 @@
 tipo,nome_de_origem,via_do_mapa,decisao,motivo
-sinistro,APRIGIO VELOSO,Travessa Aprigio Veloso,aceita,Avenida aparece no mapa como travessa; coordenadas dos sinistros caem nela
-sinistro,APRIGIO VELOSO DA SILVEIRA,Travessa Aprigio Veloso,a_conferir,Nome completo da mesma avenida
+sinistro,APRIGIO VELOSO,Rua Aprígio Veloso,aceita,Mapa corrigido: a avenida estava dividida entre a travessa e a Rua Rodrigues Alves
+sinistro,APRIGIO VELOSO DA SILVEIRA,Rua Aprígio Veloso,a_conferir,Nome completo da mesma avenida
 sinistro,VINTE E SETE DE JULHO,Avenida 27 de Julho,aceita,Número por extenso
-sinistro,SILVA BARBOSA,Travessa Silva Barbosa,aceita,Coordenadas dos sinistros caem na via do mapa
-sinistro,PEDRO DA COSTA AGRA,Rua Pedro da Costa Cunha,a_conferir,"3 de 3 coordenadas caem nela; Rua Doutor Agra fica a 2,9 km"
-sinistro,DOUTOR FRANCISCO PINTO,Avenida Doutor Francisco Pinto Oliveira,a_conferir,"2 de 4 coordenadas caem nela; Rua Francisco Pereira Pinto fica a 5,4 km"
+sinistro,SILVA BARBOSA,Rua Silva Barbosa,aceita,"O mapa juntava a rua e a travessa de mesmo nome; foram separadas, e o sinistro fica com a rua"
+sinistro,PEDRO DA COSTA AGRA,Rua Pedro da Costa Cunha,aceita,O OpenStreetMap de dezembro de 2026 já chama a mesma rua de Pedro da Costa Agra
+sinistro,DOUTOR FRANCISCO PINTO,Avenida Doutor Francisco Pinto Oliveira,aceita,"2 de 4 coordenadas caem nela; Rua Francisco Pereira Pinto fica a 5,4 km; confirmada na revisão do coletivo"
 sinistro,BENJAMIN CONSTANT,Rua Benjamim Constant,aceita,Grafia
 sinistro,DASUMBURANAS,Rua das Umburanas,aceita,Grafia
-sinistro,SEBASTIANA PEREIRA BRANDAO,Travessa Sebastiana Pereira Brandão,a_conferir,Só a travessa está no mapa
-sinistro,OSWALDO CRUZ,Travessa Oswaldo Cruz,a_conferir,Só a travessa está no mapa
-sinistro,OSVALDO CRUZ,Travessa Oswaldo Cruz,a_conferir,Só a travessa está no mapa
+sinistro,SEBASTIANA PEREIRA BRANDAO,Rua Sebastiana Pereira Brandão,aceita,"O mapa juntava a rua e a travessa de mesmo nome; foram separadas, e o sinistro fica com a rua"
+sinistro,OSWALDO CRUZ,Rua Oswaldo Cruz,aceita,"O mapa juntava a rua e a travessa de mesmo nome; foram separadas, e o sinistro fica com a rua"
+sinistro,OSVALDO CRUZ,Rua Oswaldo Cruz,aceita,"O mapa juntava a rua e a travessa de mesmo nome; foram separadas, e o sinistro fica com a rua"
 sinistro,FELIX CAROLINO BARBOSA,Rua Félix Caroilino Barbosa,aceita,Grafia
 sinistro,POETA AUGUSTO DOS ANJOS,Rua Augusto dos Anjos,aceita,Título
-sinistro,PREFEITO FRANCISCO CAMILO,Travessa Prefeito Francisco Camilo,a_conferir,Só a travessa está no mapa
+sinistro,PREFEITO FRANCISCO CAMILO,Rua Prefeito Francisco Camilo,aceita,"O mapa juntava a rua e a travessa de mesmo nome; foram separadas, e o sinistro fica com a rua"
 sinistro,ALCIDES CARNEIRO,Avenida Ministro Alcides Carneiro,aceita,Título
 sinistro,MIN ALCIDES CARNEIRO,Avenida Ministro Alcides Carneiro,aceita,Título
-sinistro,VENEZUELA,Travessa Venezuela,aceita,Coordenadas dos sinistros caem na via do mapa
+sinistro,VENEZUELA,Rua Venezuela,aceita,"O mapa juntava a rua e a travessa de mesmo nome; foram separadas, e o sinistro fica com a rua"
 sinistro,BACHAREL AFONSO HENRIQUE CALCANTE,Rua Bacharel Afonso Henrique Cavalcante,aceita,Grafia
 sinistro,AFONSO HENRIQUE CAVALCANTE,Rua Bacharel Afonso Henrique Cavalcante,aceita,Título
 sinistro,ENFERMEIRA MARIA DE LURDES SILVA,Rua Enfermeira Maria de Lourdes Silva,aceita,Grafia
 sinistro,ISABEL BARBOSA DE ARAUJO,Rua Isabel P Araujo,a_conferir,Sobrenome do meio diferente
-sinistro,JOAO ALVES DE ALMEIDA,Travessa João Alves de Almeida,a_conferir,Só a travessa está no mapa
+sinistro,JOAO ALVES DE ALMEIDA,Rua Subtenente João Alves de Almeida,aceita,"A Rua Santiago da Nóbrega Mota, citada em um cruzamento, encontra esta rua, não a travessa de mesmo nome"
 sinistro,HUMBERTO BATISTA LIMA,Rua Humberto Batista,a_conferir,"A coordenada cai nela; Rua Humberto fica a 1,6 km"
 sinistro,CAPITAO DOMINGOS CARIRIS,Rua Capitão Domingos Cariri,aceita,Grafia
 sinistro,LUZINALDA EDITE DE ARAUJO LEITE,Rua Luzinaldo Edite de Araújo Leite,aceita,Grafia
-sinistro,DO JUA,Travessa do Jua,a_conferir,Só a travessa está no mapa
+sinistro,DO JUA,Rua do Jua,aceita,"O mapa juntava a rua e a travessa de mesmo nome; foram separadas, e o sinistro fica com a rua"
 sinistro,DEPUTADO ALVARO GAUDENCIO,Rua Alvaro Gaudêncio de Sousa,a_conferir,Nome incompleto
 sinistro,LENIEL SUCUPIRA M DEAJMEIRA,Rua Leniel Sucupira,aceita,Grafia
 sinistro,SEVERINA MONTEIRO VIANA,Rua Severino Monteiro Viana,aceita,Grafia
@@ -35,7 +35,7 @@ sinistro,EULALIA QUINTANS MEIRA,Rua Eulalia Quitans Meira,aceita,Grafia
 sinistro,FABRICIO DE ANDRADE QUEIROZ,Rua Fabricio Andrade de Queirós,aceita,Grafia
 sinistro,RITA LIMA DE QUEIROZ,Rua Rita Lima de Queiros,aceita,Grafia
 sinistro,SEVERINO HERCULANO DE MELO,Rua Herculano de Melo,a_conferir,Nome incompleto
-sinistro,SEVERINO VERONICA,Travessa Severino Verônica,a_conferir,Só a travessa está no mapa
+sinistro,SEVERINO VERONICA,Rua Severino Verônica,aceita,"O mapa juntava a rua e a travessa de mesmo nome; foram separadas, e o sinistro fica com a rua"
 sinistro,TRAVESSA ALDERICO PESSOA DE OLIVEIRA,Rua Alderico Pessoa de Oliveira,a_conferir,Só a rua está no mapa
 sinistro,AUDERICO PESSOA DE OLIVEIRA,Rua Alderico Pessoa de Oliveira,aceita,Grafia
 sinistro,JOSE CARLOS TEJO,Rua Doutor José Carlos Ramos Tejó,aceita,Nome incompleto
@@ -49,7 +49,7 @@ sinistro,CEU DO NASCIMENTO BARBOREMA,Rua Céu do Nascimento Borborema,aceita,Gra
 sinistro,LUIZ MOTTA,Rua Luiz Mota,aceita,Grafia
 sinistro,LUIS MOTA,Rua Luiz Mota,aceita,Grafia
 sinistro,GUILHERMINO BARBOSA,Rua Pedro Guilhermino Barbosa,a_conferir,Nome incompleto
-sinistro,JOAO GONCALVES LUCENA,Rua João Lucena,a_conferir,Nome incompleto
+sinistro,JOAO GONCALVES LUCENA,,rejeitada,A mais parecida é Rua João Lucena; tratada como outra rua na revisão do coletivo
 sinistro,MANUEL BATISTA,Rua Manoel Batista,aceita,Grafia
 sinistro,MARINALDO VITORINO BATISTA FILHO,Rua Marinaldo Batista Filho,aceita,Nome incompleto
 sinistro,JOAO BASILIO SILVA FILHO,Rua João Basilio Siva Filho,aceita,Grafia
@@ -69,14 +69,14 @@ sinistro,ARCO METROPOLITANO,Arco Metropolitano de Campina Grande,aceita,Nome inc
 sinistro,SANTA TERESINHA,Travessa Santa Teresinha,a_conferir,Só a travessa está no mapa
 sinistro,QUINTINO LEONCIO DE CASTRO,Rua Quirino Leôncio de Castro,aceita,Grafia
 sinistro,CASEMIRO DE ABREU,Rua Cassemiro de Abreu,aceita,Grafia
-sinistro,PROFESSORA LUIZA CASTRO,Travessa Professora Luiza Cabral de Castro,a_conferir,Só a travessa está no mapa
-sinistro,PROFESSORA LUISA CASTRO,Travessa Professora Luiza Cabral de Castro,a_conferir,Só a travessa está no mapa
+sinistro,PROFESSORA LUIZA CASTRO,,rejeitada,"A mais parecida é Travessa Professora Luiza Cabral de Castro, a cerca de 10 km do bairro do registro"
+sinistro,PROFESSORA LUISA CASTRO,,rejeitada,"A mais parecida é Travessa Professora Luiza Cabral de Castro, a cerca de 10 km do bairro do registro"
 sinistro,POETA MANOEL CAMILO DOS SANTOS,Rua Camilo dos Santos,aceita,Nome incompleto
 sinistro,POE MANOEL CAMILO DOS SANTOS,Rua Camilo dos Santos,aceita,A coordenada cai nela
 sinistro,CAVALCANTE ARRUDA,Rua Senador João Cavalcante Arruda,aceita,Nome incompleto
 sinistro,FELIZARDO SEZEFREDO DE ALMEIDA,Rua Felizardo Almeida,aceita,Nome incompleto
 sinistro,DEPUTADO JOSE GALDENCIO,Rua Deputado José Gaudencio,aceita,Grafia
-sinistro,SAO PEDRO,Travessa São Pedro,a_conferir,Só a travessa está no mapa
+sinistro,SAO PEDRO,Rua São Pedro,aceita,"O mapa juntava a rua e a travessa de mesmo nome; foram separadas, e o sinistro fica com a rua"
 sinistro,ANTONIETA CAVALCANTE,Rua Antonela Cavalcante,aceita,A coordenada cai nela
 sinistro,ANTONIETA CAVALCANTI,Rua Antonela Cavalcante,aceita,Mesma rua do registro anterior
 sinistro,DOUTOR JOAO HONORIO DE MELO,Rua Honório de Melo,aceita,A coordenada cai nela
@@ -94,7 +94,7 @@ sinistro,OLGA AZEVEDO DE OLIVEIRA,Rua OlgaAzevedo de Oliveira,aceita,Grafia
 sinistro,OLGAA AZEVEDO DE OLIVEIRA,Rua OlgaAzevedo de Oliveira,aceita,Grafia
 sinistro,DOUTOR SEVERINO RIBEIRO CRUZ,Rua Doutor Severino Cruz,a_conferir,Nome completo
 sinistro,PRUDENTE DE MORAES,Rua Prudente de Morais,aceita,Grafia
-sinistro,FRANCISCO AFONSO DE ALBUQUERQUE,Travessa Francisco Afonso Albuquerque,a_conferir,2 de 3 coordenadas caem nela
+sinistro,FRANCISCO AFONSO DE ALBUQUERQUE,Rua Francisco Afonso Albuquerque,aceita,"O mapa juntava a rua e a travessa de mesmo nome; foram separadas, e o sinistro fica com a rua"
 sinistro,VIGOLVINO VANDERLEI,Avenida Vigolvino Wanderley,aceita,Grafia
 sinistro,JOAQUIM AMORIM JR,Rua Joaquim Amorim Júnior,aceita,Abreviação
 sinistro,JO OAQU8M AMORIM JUNIOR,Rua Joaquim Amorim Júnior,aceita,Grafia
@@ -136,7 +136,7 @@ sinistro,INDIO FELIPE CAMARAO,Rua Felipe Camarão,aceita,Título
 sinistro,BRG EDUARDO GOMES,Rua Brigadeiro Eduardo Gomes,aceita,Abreviação
 sinistro,HENRIQUE SALES MONTEIRO,Rua Henrique de S Monteiro,aceita,Abreviação
 sinistro,HERIMAR CASTRO OLIVEIRA,Rua Henrimar Castro de Oliveira,aceita,Grafia
-sinistro,BRASILINA GERVASIA,Rua Brasiliana Gervasio Castro,a_conferir,Nome incompleto
+sinistro,BRASILINA GERVASIA,Rua Brasiliana Gervasio Castro,aceita,Nome incompleto; confirmada na revisão do coletivo
 sinistro,CONSUL JOSEPH NOUJUAIN HABIB NACAD,Avenida Conselheiro Joseph Noujaim Habib Mouacad,aceita,Grafia
 sinistro,CORONEL ANTONIO RODEMBUCER,Rua Coronel Antônio Rodembuche,aceita,Grafia
 sinistro,ELIZABETE ARRUDA,Rua Elizabeth Arruda,aceita,Grafia
@@ -152,8 +152,8 @@ sinistro,ABSALAO EMERENCIANO,Rua Absalão Emerecindo,a_conferir,Grafia
 sinistro,ALMEIDA BARRETO RUA DA REPUBLICA,Avenida Professor Almeida Barreto,aceita,Primeira rua citada
 sinistro,SIQUEIRA CAMPUS,Rua Siqueira Campos,aceita,Grafia
 sinistro,DOS CUMARUS,Rua dos Cumurus,aceita,Grafia
-sinistro,JOANA DARC ARRUDA,Rua Joana D'Arc Ferreira Arruda,a_conferir,Nome incompleto
-sinistro,JOANA D'ARC ARRUDA,Rua Joana D'Arc Ferreira Arruda,a_conferir,Nome incompleto
+sinistro,JOANA DARC ARRUDA,Rua Joana D'Arc Ferreira Arruda,aceita,Nome incompleto; confirmada na revisão do coletivo
+sinistro,JOANA D'ARC ARRUDA,Rua Joana D'Arc Ferreira Arruda,aceita,Nome incompleto; confirmada na revisão do coletivo
 sinistro,DA CONCEICAO,,rejeitada,"Rua Antônio Maria da Conceição fica a 7,8 km da coordenada"
 sinistro,CARLOS ALBERTO DE SOUSA,,rejeitada,"A mais parecida é Rua Sousa, sem relação além do sobrenome"
 sinistro,SEMEAO LEAL,,rejeitada,A mais parecida é Rua Senador Leal; não está claro se é a mesma pessoa
@@ -181,7 +181,7 @@ mapa,Rua da Independecia,Rua da Independência,aceita,"Duas grafias da mesma rua
 mapa,Rua das Jaboticabeira,Rua das Jaboticabeiras,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
 mapa,Rua dos Xique Xiques,Rua Xique Xique,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
 mapa,Rua Edgard Vilarim Meira,Rua Edgar Vilarim Meira,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
-mapa,Avenida Industrial Ademar Veloso Silveira,Rua Ademar Veloso Silveira,a_conferir,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Avenida Industrial Ademar Veloso Silveira,Rua Ademar Veloso Silveira,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos; confirmada na revisão do coletivo"
 mapa,Rua Jamila Abraão Borges,Rua Jamila Abraão Jorge,a_conferir,"Duas grafias da mesma rua no mapa, com traçados próximos"
 mapa,Rua João Arruda,Rua Senador João Cavalcante Arruda,a_conferir,"Duas grafias da mesma rua no mapa, com traçados próximos"
 mapa,Rua João Viana Guedes,Rua João Viana Amorim Guedes,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"

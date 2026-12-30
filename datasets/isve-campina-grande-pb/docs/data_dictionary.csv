@@ -8,15 +8,15 @@ isve_escolas,latitude,float,Latitude em graus decimais,true,-7.221393026
 isve_escolas,longitude,float,Longitude em graus decimais,true,-35.86940292
 isve_escolas,alunos,integer,Número de alunos,false,196
 isve_escolas,situacao,string,"com_nota, sem_rua_no_mapa ou sem_coordenada",false,com_nota
-isve_escolas,isve,float,"Nota de 0 a 100; quanto maior, mais seguro. Vazio quando não há nota",true,34.1
+isve_escolas,isve,float,"Nota de 0 a 100; quanto maior, mais seguro. Vazio quando não há nota",true,33.9
 isve_escolas,faixa,string,"Faixa da nota, de 20 em 20 pontos; o limite pertence à faixa de cima",true,20 a 40
 isve_escolas,posicao,integer,"Posição na edição, da menor nota para a maior",true,33
-isve_escolas,prioridade,float,"Prioridade de intervenção, de 0 a 100; junta o risco e o número de alunos",true,57.4
-isve_escolas,sinistros,integer,"Sinistros registrados nas ruas a até 150 m, contando cada rua inteira",true,46
-isve_escolas,ruas,integer,Vias do mapa a até 150 m,true,10
+isve_escolas,prioridade,float,"Prioridade de intervenção, de 0 a 100; junta o risco e o número de alunos",true,57.6
+isve_escolas,sinistros,integer,"Sinistros registrados nas ruas a até 150 m, contando cada rua inteira",true,47
+isve_escolas,ruas,integer,Vias do mapa a até 150 m,true,11
 isve_escolas,metros_de_rua,float,Metros de rua dentro do círculo de 150 m,true,1596.5
 isve_escolas,classe_maxima,integer,"Maior classe de rua a até 150 m, de 0 a 5",true,3
-isve_escolas,parcela_sinistros,float,"Sinistros em escala logarítmica, de 0 a 1; peso 0,60",true,0.656615
+isve_escolas,parcela_sinistros,float,"Sinistros em escala logarítmica, de 0 a 1; peso 0,60",true,0.660205
 isve_escolas,parcela_hierarquia,float,"Classe máxima dividida por 6; peso 0,25",true,0.5
 isve_escolas,parcela_extensao,float,"Metros de rua em escala logarítmica, de 0 a 1; peso 0,15",true,0.932787
 isve_escolas,parcela_alunos,float,"Alunos em escala logarítmica, de 0 a 1; só entra na prioridade",true,0.741977
@@ -40,7 +40,7 @@ ligacao_ruas,rua_id,integer,Rua do mapa; vazio quando não há ligação,true,85
 ligacao_ruas,nome_da_rua,string,Nome da rua no mapa,true,Avenida Marechal Floriano Peixoto
 ligacao_ruas,metodo,string,"nome_igual, decisao (veja decisoes_ruas.csv) ou sem_rua_no_mapa",false,nome_igual
 ligacao_ruas,conferencia,string,"automatica, aceita ou a_conferir; vazio quando não há ligação",true,automatica
-ligacao_ruas,motivo,string,Motivo da decisão,true,Avenida aparece no mapa como travessa; coordenadas dos sinistros caem nela
+ligacao_ruas,motivo,string,Motivo da decisão,true,Mapa corrigido: a avenida estava dividida entre a travessa e a Rua Rodrigues Alves
 vias,via_id,integer,Identificador da via,false,0
 vias,nome,string,Nome da via no mapa,false,Rua 1
 vias,rua_id,integer,Via que representa a rua; junta grafias diferentes da mesma rua,false,0
@@ -55,6 +55,6 @@ vias,referencia,string,Código da rodovia,true,PB-095
 vias,metros,float,Extensão da via em metros,false,74.4
 decisoes_ruas,tipo,string,sinistro: liga um nome dos sinistros ao mapa; mapa: junta duas grafias dentro do mapa,false,sinistro
 decisoes_ruas,nome_de_origem,string,Nome a ligar,false,APRIGIO VELOSO
-decisoes_ruas,via_do_mapa,string,Via de destino; vazio quando a ligação foi rejeitada,true,Travessa Aprigio Veloso
+decisoes_ruas,via_do_mapa,string,Via de destino; vazio quando a ligação foi rejeitada,true,Rua Aprígio Veloso
 decisoes_ruas,decisao,string,"aceita, a_conferir ou rejeitada",false,aceita
-decisoes_ruas,motivo,string,Motivo da decisão,false,Avenida aparece no mapa como travessa; coordenadas dos sinistros caem nela
+decisoes_ruas,motivo,string,Motivo da decisão,false,Mapa corrigido: a avenida estava dividida entre a travessa e a Rua Rodrigues Alves

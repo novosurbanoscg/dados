@@ -21,6 +21,7 @@ ESCOLAS_CSV = (DATASETS / "escolas-municipais-campina-grande-pb" / "data"
 SINISTROS_CSV = (DATASETS / "sinistros-campina-grande-pb" / "data" / "processed"
                  / "sinistros.csv")
 VIAS = RAW / "vias.geojson"
+VIAS_CORRIGIDAS = AUXILIARES / "vias_corrigidas.geojson"
 DECISOES = AUXILIARES / "decisoes_ruas.csv"
 
 # A padronização dos nomes de rua é a mesma do dataset de sinistros.
@@ -63,11 +64,14 @@ def edicoes():
     return json.loads((BASE / "edicoes.json").read_text(encoding="utf-8"))
 
 
-def vias_do_mapa():
-    """Ruas do mapa, com o traçado em metros."""
-    dados = json.loads(VIAS.read_text(encoding="utf-8"))
+def vias_do_mapa(caminhos=(VIAS, VIAS_CORRIGIDAS)):
+    """Ruas do mapa, com o traçado em metros. As corrigidas substituem as originais de mesmo via_id."""
+    vias = {}
+    for caminho in caminhos:
+        for f in json.loads(caminho.read_text(encoding="utf-8"))["features"]:
+            vias[f["properties"]["via_id"]] = f
     return [{**f["properties"], "geom": transform(shape(f["geometry"]), PARA_METROS.transform, interleaved=False)}
-            for f in dados["features"]]
+            for f in vias.values()]
 
 
 def entorno(ponto, vias):
