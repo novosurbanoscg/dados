@@ -25,4 +25,4 @@ Todo o conteúdo está licenciado sob [CC BY-SA 4.0](https://creativecommons.org
 Veja `docs/CONTRIBUTING.md` para diretrizes de contribuição e atualização de datasets.
 
 ## Versionamento
-Cada dataset mantém seu próprio histórico em `docs/version_history.md`.
+Cada dataset mantém seu próprio histórico em `docs/version_history.csv`.

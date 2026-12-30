@@ -1,8 +1,8 @@
 {
   "title": "Escolas da Rede Municipal de Campina Grande, Paraíba",
   "description": "Geolocalização das escolas da rede municipal de Campina Grande (PB), tratados e consolidados pelo Coletivo Novos Urbanos.",
-  "version": "1.1",
-  "date_published": "2026-12-29",
+  "version": "1.2",
+  "date_published": "2026-12-30",
   "authors": [
     {
       "name": "Coletivo Novos Urbanos",
@@ -40,7 +40,7 @@
   ],
   "source": {
     "origin": "Secretaria Municipal de Educação de Campina Grande (https://campinagrande.pb.gov.br/secretarias/secretaria-de-educacao/)",
-    "notes": "Após obtidos os dados pela Secretaria, foi realizado o georreferenciamento das unidades através do QGIS com cruzamento de dados do OSM e Google Maps. Contém dados do OpenStreetMap, © colaboradores do OpenStreetMap, sob a licença ODbL (https://www.openstreetmap.org/copyright). A origem de cada coordenada e a compatibilidade com a licença deste dataset ainda precisam ser confirmadas."
+    "notes": "Após obtidos os dados pela Secretaria, foi realizado o georreferenciamento das unidades através do QGIS com cruzamento de dados do OSM e Google Maps. Contém dados do OpenStreetMap, © colaboradores do OpenStreetMap, sob a licença ODbL (https://www.openstreetmap.org/copyright). Não foi registrado qual dos mapas serviu de base para cada coordenada; por isso, a compatibilidade de cada ponto com a licença deste dataset não está confirmada. Veja a seção Origem das coordenadas no README."
   },
   "methods": "Tratamento: normalização de nomes de bairros.",
   "contact": {

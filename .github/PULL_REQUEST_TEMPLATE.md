@@ -33,6 +33,11 @@ Verifique se o dataset inclui os seguintes arquivos obrigatórios:
 - [ ] Arquivo(s) de dados em `data/`  
 - [ ] Licença (`LICENSE`) específica se aplicável  
 
+Confirme também:
+
+- [ ] Os arquivos, inclusive os brutos, não têm dados pessoais (veja `docs/CONTRIBUTING.md`)  
+- [ ] A origem dos dados e a licença de cada fonte estão descritas  
+
 ---
 
 ## Autoria e Contato
