@@ -83,6 +83,6 @@ Os detalhes estão em [limitações](limitations.md).
 
 Você pode usar, compartilhar e adaptar os dados, inclusive em reportagens e trabalhos escolares, com duas condições: citar a fonte e manter a mesma licença ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br)) no que for derivado deles. Sugestão de citação:
 
-> Coletivo Novos Urbanos. Sinistros de trânsito registrados pela STTP em Campina Grande/PB (2021–2025), versão 2.0. Dados originais: STTP. Disponível em: https://github.com/novosurbanoscg/dados
+> Coletivo Novos Urbanos. Sinistros de trânsito registrados pela STTP em Campina Grande/PB (2021–2025), versão 2.1. Dados originais: STTP. Disponível em: https://github.com/novosurbanoscg/dados
 
 Encontrou um erro ou ficou com dúvida? Escreva para novosurbanoscg@gmail.com.
