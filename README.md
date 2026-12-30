@@ -9,6 +9,9 @@ Cada dataset está contido em sua própria pasta dentro de `/datasets`, com:
 - **metadata.json**: metadados estruturados para uso por máquinas.
 - **README.md**: informações gerais sobre o dataset.
 
+## Primeira vez aqui?
+Para baixar e abrir os dados de sinistros de trânsito sem saber programar, siga o [guia de acesso](datasets/sinistros-campina-grande-pb/docs/guia_de_acesso.md).
+
 ## Como citar
 Se utilizar os dados, cite conforme instruções do arquivo `CITATION.cff`.
 

@@ -2,6 +2,8 @@
 
 Este repositório reúne dados de sinistros de trânsito registrados pela Superintendência de Trânsito e Transportes Públicos (STTP) de Campina Grande/PB no período entre 21 de junho de 2021 e 27 de outubro de 2025.
 
+**Primeira vez aqui?** Veja o [guia de acesso](docs/guia_de_acesso.md): como baixar, abrir e entender os dados sem saber programar.
+
 Os dados foram estruturados, limpos, normalizados e documentados através de um pipeline ETL reproduzível desenvolvido em Python pelo Coletivo Novos Urbanos.
 
 ---
