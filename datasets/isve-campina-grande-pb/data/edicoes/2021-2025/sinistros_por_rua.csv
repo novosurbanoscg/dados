@@ -1,0 +1,605 @@
+rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinistros_2024,sinistros_2025
+851,Avenida Marechal Floriano Peixoto,350,40,82,101,90,37
+319,Avenida Assis Chateaubriand,210,35,54,46,56,19
+110,Avenida Almirante Barroso,144,23,31,34,44,12
+107,Avenida Professor Almeida Barreto,141,11,43,40,34,13
+723,Rua Doutor Elpídio de Almeida,107,14,28,27,23,15
+2747,Rua Vigário Calixto,103,7,21,27,36,12
+895,Rua Francisco Lopes,100,13,27,21,31,8
+625,Avenida Dinamérica,89,9,26,18,27,9
+1285,Avenida João Wallig,87,10,19,22,26,10
+1818,Avenida Manoel Tavares,73,8,12,17,23,13
+1606,Avenida Juscelino Kubitschek,70,4,16,18,27,5
+1583,Avenida Conselheiro Joseph Noujaim Habib Mouacad,60,11,16,13,8,12
+279,Travessa Aprigio Veloso,55,5,11,15,15,9
+655,Rua Dom Pedro I,52,8,13,21,4,6
+2199,Rua Pedro Leal,51,6,9,15,14,7
+2682,Rua Três Irmãs,51,5,17,13,8,8
+1660,Rua Engenheiro Lourival de Andrade,48,8,22,11,7,0
+2545,Avenida Prefeito Severino Bezerra Cabral,46,6,8,12,11,9
+2294,Rua Quinze de Novembro,45,6,13,10,10,6
+1272,Avenida João Suassuna,44,11,11,10,10,2
+2080,Rua Odon Bezerra,44,8,13,14,4,5
+1261,Rua João Quirino,42,4,15,8,9,6
+2613,Rua Siqueira Campos,42,7,17,7,6,5
+171,Rua Antenor Navarro,41,5,19,7,7,3
+749,Rua Presidente Epitácio Pessoa,39,5,11,7,11,5
+2120,Rua Otacílio Nepomuceno,38,0,7,8,18,5
+2501,Rua Sebastião Donato,38,2,6,7,18,5
+2448,Rua Santo Antônio,37,8,14,10,3,2
+656,Avenida Dom Pedro II,36,7,16,0,9,4
+2763,Avenida 27 de Julho,36,2,14,8,9,3
+278,Rua Aprígio Pereira Nepomuceno,35,2,5,12,11,5
+2061,Rua Nilo Peçanha,35,4,4,10,15,2
+543,Rua Presidente Costa e Silva,34,2,12,8,9,3
+2372,Rua Rodrigues Alves,33,3,11,7,7,5
+643,Rua do Sol,31,5,13,4,8,1
+2599,Rua Silva Jardim,30,5,8,7,7,3
+986,Rua Giló Guedes,29,3,5,5,10,6
+579,Rua Damasco,28,2,6,6,6,8
+2726,Rua Vereador Arrojado Lisboa,28,1,9,10,7,1
+1996,Rua Miguel Couto,27,3,5,9,6,4
+400,Rua Campos Sales,26,4,6,5,6,5
+856,Rua Florípedes Coutinho,25,2,9,9,3,2
+2231,Rua Plinio Lemos,25,5,10,5,3,2
+2553,Rua Doutor Severino Cruz,25,4,5,10,4,2
+1445,Rua José Gonçalves Lucena,24,3,7,6,6,2
+833,Rua Fernandes Vieira,23,4,6,5,5,3
+941,Rua Gasparino Barreto,23,0,6,7,6,4
+1210,Rua João da Mata,23,8,9,3,1,2
+2582,Rua Severino Pimentel,23,0,5,7,10,1
+1217,Rua João Florentino de Carvalho,22,3,4,6,4,5
+2207,Rua Pedro Otávio de Fárias Leite,22,5,4,6,4,3
+76,Rua Alagoas,21,1,6,7,5,2
+2170,Rua Paulo Frontin,21,4,7,3,4,3
+2716,Rua Doutor Vasconcelos,21,3,7,9,2,0
+2285,Rua Prudente de Morais,20,3,5,5,4,3
+284,Avenida Senador Argemiro de Figueiredo,19,3,6,2,5,3
+1257,Rua Presidente João Pessoa,19,0,9,5,4,1
+1609,Avenida Juvencio Arruda,19,3,5,1,7,3
+978,Avenida Presidente Getúlio Vargas,18,2,0,7,9,0
+1801,Rua Manoel Mota,18,4,6,4,2,2
+1470,Rua José Lins do Rego,17,1,3,6,4,3
+1990,Rua Melo Leitão,17,5,2,6,2,2
+2306,Rua Raimundo Alves Silva,17,2,4,1,7,3
+2522,Rua Sergipe,17,3,2,5,4,3
+873,Rua Francisco Antônio do Nascimento,16,1,7,2,5,1
+1247,Rua Doutor João Moura,16,2,0,11,2,1
+1287,Rua Joaquim Amorim Júnior,16,1,1,4,7,3
+1922,Rua Maria Guia Muniz Albuquerque,16,1,5,6,2,2
+2314,Rua Raimundo Nonato de Araújo,16,1,3,7,3,2
+2598,Travessa Silva Barbosa,16,2,4,5,5,0
+2755,Rua Vila Nova da Rainha,16,5,3,4,3,1
+604,Rua das Umburanas,15,3,5,5,1,1
+1146,Rua Jamila Abraão Jorge,15,6,2,4,2,1
+1150,Avenida Janúncio Ferreira,15,3,3,1,7,1
+1205,Rua Senador João Cavalcante Arruda,15,2,7,4,0,2
+2125,Rua Otávio Batista Cabral,15,1,8,5,1,0
+2150,Avenida Paris,15,6,4,3,1,1
+348,Rua Basílio Araújo,14,2,2,4,4,2
+977,Rua Getúlio Cavalcante,14,2,6,3,2,1
+52,Avenida Aeroclube,13,2,3,4,2,2
+1002,Rua Gonçalves Dias,13,2,3,2,5,1
+1781,Rua Manoel Gonçalves Guimaraes,13,2,1,5,2,3
+2140,Rua Papa João Vinte e Três,13,1,3,7,2,0
+2683,Rua Treze de Maio,13,3,3,2,5,0
+387,Rua Brigadeiro Eduardo Gomes,12,1,3,3,5,0
+698,Avenida Eduardo Magalhães,12,0,5,4,2,1
+1104,Rua Irineu Jofili,12,1,1,6,3,1
+1267,Rua João Sérgio de Almeida,12,1,6,3,2,0
+2117,Travessa Oswaldo Cruz,12,0,5,2,5,0
+2190,Rua Pedro da Costa Cunha,12,0,6,4,0,2
+2288,Rua Quebra Quilos,12,0,0,4,6,2
+2291,Rua Quintino Bocaiuva,12,1,4,3,2,2
+2729,Rua Vereador Benedito Mota,12,0,3,3,6,0
+60,Rua Agamenon Magalhães,11,1,1,3,4,2
+155,Rua Ana de Azevedo,11,1,2,0,5,3
+466,Rua Chile,11,2,2,0,4,3
+772,Rua Estelita Cruz,11,1,4,4,2,0
+910,Rua Doutor Francisco Pinto de Oliveira,11,0,4,2,2,3
+1212,Rua João da Silva Pimentel,11,1,2,5,1,2
+1379,Rua Engenheiro José Celino Filho,11,1,4,1,3,2
+1393,Rua José de Alencar,11,1,2,2,3,3
+2026,Rua Montevidéu,11,0,3,4,1,3
+2089,Rua Olegário Maciel,11,4,0,2,5,0
+2741,Rua Vicente Gomes Almeida,11,1,4,4,2,0
+2745,Rua Vidal de Negreiros,11,3,2,3,1,2
+420,Rua Capitão João Alves de Lira,10,1,3,2,3,1
+699,Rua Eduardo Oliveira Lobo,10,0,2,2,5,1
+1166,Rua Joana D'Arc Ferreira Arruda,10,2,2,3,3,0
+1274,Rua Doutor João Tavares,10,2,0,2,4,2
+1493,Rua José Moisés de Medeiros Neto,10,0,2,4,4,0
+2355,Rua Rio de Janeiro,10,0,3,4,2,1
+55,Rua Afonso Campos,9,3,0,3,3,0
+433,Rua Professor Carlos Francisco Medeiros de Almeida,9,0,2,3,4,0
+1085,Rua Índios Cariris,9,0,5,2,1,1
+1788,Rua Manoel Joaquim Ribeiro,9,2,1,3,2,1
+2416,Rua Salvino de Oliveira Neto,9,1,1,5,0,2
+2637,Rua Tavares Cavalcante,9,1,3,3,1,1
+373,Rua Benjamim Constant,8,1,3,2,1,1
+1636,Alça Leste,8,1,2,4,1,0
+1927,Rua Maria José Bezerra de Carvalho,8,1,2,2,2,1
+1970,Rua Marquês do Herval,8,0,4,1,1,2
+2004,Avenida Ministro Alcides Carneiro,8,0,4,2,2,0
+2224,Rua Petrópolis,8,3,2,2,1,0
+2239,Avenida Portugal,8,0,3,4,1,0
+2354,Avenida Rio Branco,8,0,0,4,4,0
+2426,Avenida Santa Clara,8,1,2,5,0,0
+2486,Rua Sargento Edson Sales,8,0,1,5,1,1
+2489,Rua Satumino de Brito,8,0,2,1,2,3
+2507,Rua Sebastião Martins Oliveira,8,2,1,4,1,0
+2761,Rua Vinte e Quatro de Maio,8,1,2,1,3,1
+26,Rua Doutor Acácio Figueiredo,7,2,1,2,0,2
+133,Rua Amaro Coutinho,7,2,0,1,4,0
+394,Rua Caicó,7,0,3,2,2,0
+618,Rua Desembargador Trindade,7,3,2,1,1,0
+768,Rua Espírito Santo,7,2,1,2,2,0
+1234,Rua João Loureiro Porto,7,3,3,1,0,0
+1652,Rua Lino Gomes da Silva,7,0,0,3,1,3
+1714,Rua Maciel Pinheiro,7,2,1,0,3,1
+2382,Avenida Ronaldo José da Cunha Lima,7,0,4,3,0,0
+2717,Rua Venâncio Neiva,7,1,2,0,3,1
+2734,Rua Vereador Manoel Uchoa,7,0,2,2,1,2
+179,Avenida Antônio Alves de Lima,6,1,1,2,1,1
+237,Rua António José Santiago,6,1,1,2,2,0
+345,Rua Barão do Abiaí,6,0,3,2,0,1
+402,Avenida Canal,6,0,3,0,1,2
+425,Rua Cardoso Vieira,6,0,2,2,0,2
+597,Rua das Juremas,6,0,0,5,0,1
+826,Rua Félix Araújo,6,3,1,1,0,1
+887,Rua Francisco Ernesto do Rego,6,0,2,2,1,1
+1122,Rua Isolda Barros Torquato,6,1,2,1,2,0
+1590,Rua Josino Agra,6,0,3,0,2,1
+1694,Rua Professor Luiz Gil,6,0,3,2,1,0
+1697,Rua Luiz Mota,6,3,0,2,1,0
+1764,Rua Manoel Elias de Castro,6,0,1,2,2,1
+1816,Rua Manoel Sérgio de Oliveira,6,0,0,0,6,0
+1992,Rua Men de Sa,6,1,1,1,3,0
+2091,Rua OlgaAzevedo de Oliveira,6,0,1,3,1,1
+2217,Rua Peregrino de Carvalho,6,0,2,1,2,1
+2437,Rua Santa Rita,6,0,4,1,1,0
+233,Rua Antônio Joaquim de Carvalho,5,0,1,1,2,1
+287,Rua Padre Aristides Ferreira da Cruz,5,2,0,2,0,1
+325,Rua Augusto dos Anjos,5,0,1,0,4,0
+340,Rua Professor Balbino,5,1,1,1,1,1
+415,Rua Capitão Ademar Maia Paiva,5,0,2,2,1,0
+437,Rua Carmelita Silva Araújo,5,1,2,1,0,1
+645,Praça do Trabalho,5,0,2,0,2,1
+827,Rua Félix Caroilino Barbosa,5,0,2,2,0,1
+921,Rua Franklin Araújo,5,1,0,2,1,1
+1108,Rua Irmã Zuleide Porto,5,1,2,0,2,0
+1238,Rua João Machado,5,1,0,1,3,0
+1334,Rua José Alves do Nascimento,5,0,1,1,3,0
+1412,Rua José Elpídio da Costa Monteiro,5,0,1,0,2,2
+1459,Rua José Hildon Boaventura,5,0,0,0,3,2
+1509,Rua José Paulino da Rocha,5,1,2,0,2,0
+1637,Rua Levi Ferreira de Castro,5,0,1,2,2,0
+1690,Rua Deputado Luiz de Barros,5,0,0,2,2,1
+1731,Rua Mamede Moisés Raia,5,1,0,0,3,1
+1737,Rua Manoel Alves de Oliveira,5,1,1,0,2,1
+1794,Rua Manoel Leonardo Gomes,5,0,1,2,2,0
+1873,Rua Maria da Penha Castro da Silva,5,0,3,2,0,0
+1894,Rua Enfermeira Maria de Lourdes Silva,5,0,0,2,2,1
+1961,Rua Marinheira Agra,5,0,0,2,2,1
+1983,Rua Professor Mauro Luna,5,0,0,1,3,1
+2167,Rua Doutor Paulo Acácio Galvão,5,1,1,0,3,0
+2494,Travessa Sebastiana Pereira Brandão,5,1,0,0,4,0
+2514,Rua Sebastião Vieira da Silva,5,0,1,3,0,1
+22,Rua Abel Costa,4,0,2,2,0,0
+255,Rua Antônio Pereira Frutuoso,4,0,0,1,2,1
+273,Rua Antônio Vieira Rocha,4,0,1,1,1,1
+308,Rua Arruda Câmara,4,0,1,2,1,0
+322,Rua Augusto Borborema,4,2,1,0,0,1
+426,Rua Doutor Carlos Agra,4,2,0,1,0,1
+450,Rua Cazuza Barreto,4,0,0,1,3,0
+518,Rua Cônego Pequeno,4,1,1,1,0,1
+572,Rua da Independência,4,0,0,1,2,1
+575,Rua da República,4,1,1,0,2,0
+596,Rua das Jaboticabeiras,4,1,1,0,0,2
+613,Rua Marechal Deodoro da Fonseca,4,0,2,1,1,0
+615,Rua Desembargador Azevedo,4,0,2,0,2,0
+683,Rua Duque de Caxias,4,0,0,1,3,0
+850,Rua Doutor Floriano Mendes Freire,4,1,1,2,0,0
+868,Rua Francisco Alves,4,0,1,2,0,1
+881,Travessa Prefeito Francisco Camilo,4,0,0,1,3,0
+931,Rua Freira Francisca Gusmão,4,1,0,0,0,3
+1028,Rua Henrique Dias,4,2,1,1,0,0
+1325,Rua José Adelino de Melo,4,0,1,1,2,0
+1408,Rua José do Patrocínio,4,0,0,2,2,0
+1538,Rua José Sebastião da Silva,4,2,1,1,0,0
+1631,Rua Leonardo Costa Vasconcelos,4,0,0,2,2,0
+1681,Rua Luís Sodré Filho,4,0,2,2,0,0
+1831,Rua Marcelino Pereira da Rocha,4,0,1,2,1,0
+1890,Rua Maria de Lourdes Crispim de Lima,4,0,0,1,3,0
+1940,Rua Maria Minervina de Figueiredo,4,0,0,2,2,0
+2665,Rua Tibério Graco Pereira de Sá,4,1,1,0,2,0
+125,Rua Alzira Figueiredo,3,0,0,2,1,0
+135,Rua Amaury Araújo de Vasconcelos,3,0,3,0,0,0
+137,Avenida Amazonas,3,0,0,0,3,0
+208,Rua Prefeito Antônio Carvalho de Souza,3,0,0,1,2,0
+276,Rua Apolônia Amorim,3,1,1,0,0,1
+337,Rua Bacharel Afonso Henrique Cavalcante,3,0,0,2,1,0
+346,Rua Baraúnas,3,0,1,1,1,0
+362,Rua Beltrano Farias de Castro,3,1,0,0,2,0
+427,Rua Carlos Alberto de Souza,3,0,0,1,2,0
+530,Rua Coronel Eufrasio Camara,3,0,1,0,2,0
+564,Praça da Bandeira,3,0,0,0,2,1
+600,Avenida das Nações,3,1,2,0,0,0
+748,Rua Epaminondas Macaxeira,3,0,2,1,0,0
+769,Rua Estácio de Sá,3,0,2,1,0,0
+865,Travessa Francisco Afonso Albuquerque,3,0,0,3,0,0
+1058,Rua Hugo Andrade Amorim,3,0,0,1,0,2
+1082,Rua Inalda Meira Gayoso,3,0,0,2,1,0
+1084,Rua Índio Piragibe,3,0,0,3,0,0
+1178,Rua João Alves de Oliveira,3,0,0,1,2,0
+1263,Rua Professor João Rodrigues,3,1,0,0,2,0
+1278,Rua João Viana Amorim Guedes,3,0,3,0,0,0
+1328,Rua José Agostinho do Nascimento,3,0,0,3,0,0
+1352,Rua José Augusto Trindade,3,0,1,2,0,0
+1362,Rua José Branco Ribeiro,3,0,0,0,0,3
+1458,Rua José Hildon Boa Ventura,3,1,2,0,0,0
+1541,Rua José Silvestre Soares,3,1,0,0,2,0
+1562,Rua Josef Schafer,3,0,1,0,2,0
+1611,Rua Juvino Nepomuceno,3,0,1,1,1,0
+1626,Rua Lenier Sucupira Meira de Almeida,3,0,0,0,3,0
+1705,Rua Luiza Bezerra Motta,3,0,0,1,2,0
+1744,Rua Manoel Batista,3,1,1,0,1,0
+1749,Rua Manoel Cardoso Palhano,3,0,0,1,2,0
+1775,Rua Manoel Francisco Mendes,3,0,0,2,1,0
+1832,Rua Marcílio Dias,3,0,1,2,0,0
+2003,Rua Minas Gerais,3,0,2,1,0,0
+2042,Rua Nazinha Goes de Albuquerque,3,1,1,0,1,0
+2118,Rua Otacílio Albuquerque,3,0,1,0,2,0
+2134,Rua Padeiro Antonio Alves de Melo,3,0,2,1,0,0
+2149,Rua Paraná,3,0,0,0,3,0
+2249,Rua Probo Câmara,3,0,0,2,1,0
+2312,Rua Doutor Raimundo Maia de Oliveira,3,0,0,1,1,1
+2389,Rua Rosa Gonzaga de Luna,3,0,1,0,2,0
+2405,Rua Rui Barbosa,3,0,0,1,0,2
+2424,Rua Santa Catarina,3,0,2,1,0,0
+2428,Rua Santa Filomena,3,0,1,2,0,0
+2464,Rua São João,3,0,0,1,2,0
+2471,Rua São Lucas,3,1,1,1,0,0
+2581,Rua Severino Pereira Rodrigues,3,0,2,1,0,0
+2592,Rua Severino Trindade,3,1,1,1,0,0
+2675,Rua Tomé de Souza,3,1,1,0,1,0
+2721,Travessa Venezuela,3,1,0,1,1,0
+2749,Avenida Vigolvino Wanderley,3,1,0,0,1,1
+30,Rua Acre,2,1,1,0,0,0
+41,Rua Ademar Veloso Silveira,2,0,0,2,0,0
+44,Rua Aderaldo Vasconcelos Diniz,2,0,0,1,1,0
+69,Rua Agripino Diniz,2,0,0,0,2,0
+89,Rua Alcides Avelino de Medeiros,2,0,0,0,2,0
+92,Rua Alderico Pessoa de Oliveira,2,0,1,1,0,0
+100,Rua Alice Araújo Cruz,2,0,0,0,2,0
+111,Rua Almirante Tamandaré,2,1,0,1,0,0
+120,Rua Alvaro Gaudêncio de Sousa,2,0,1,1,0,0
+163,Rua Ana Vilar,2,2,0,0,0,0
+165,Rua Analia Ribeiro Dias,2,0,1,0,0,1
+173,Rua Antonela Cavalcante,2,0,1,1,0,0
+203,Rua Antônio Campos,2,0,0,1,1,0
+267,Rua Doutor Antônio Telha,2,0,1,0,0,1
+270,Rua Doutor Antônio Ventura Filho,2,0,0,0,2,0
+274,Rua Antônio Vilarim,2,2,0,0,0,0
+280,Rua Aratuba,2,0,2,0,0,0
+283,Rua Argemiro Carneiro da Silva,2,0,1,0,0,1
+374,Rua Bento Viana,2,0,0,0,2,0
+379,Avenida Bodocongo,2,0,2,0,0,0
+383,Avenida Brasil,2,0,0,0,2,0
+397,Rua Camilo dos Santos,2,0,1,0,0,1
+418,Rua Capitão Aldano,2,1,1,0,0,0
+419,Rua Capitão Domingos Cariri,2,0,0,2,0,0
+479,Rua Claudino Cesar de Castro,2,0,0,0,2,0
+493,Rua Clementino Siqueira,2,1,0,1,0,0
+509,Rua Compositor Noel Rosa,2,0,0,0,2,0
+514,Rua Conde de Monte Cristo,2,0,0,2,0,0
+515,Rua Conde Deu,2,1,0,0,0,1
+580,Rua Damião José Rodrigues,2,1,0,0,0,1
+614,Rua Desembargador Arquimedes Souto Maior,2,0,1,1,0,0
+639,Travessa do Jua,2,0,0,1,1,0
+668,Rua dos Jabuticabeiras,2,0,1,1,0,0
+706,Rua Edvirges Pereira de Araujo,2,1,1,0,0,0
+708,Rua Elias Afora,2,0,0,0,1,1
+737,Rua Emiliano Rosendo Silva,2,0,0,0,2,0
+759,Rua Prefeito Ernane Lauritzen,2,0,0,1,0,1
+804,Rua Evaristo Pereira Costa,2,0,0,2,0,0
+824,Rua Felipe Camarão,2,0,0,0,2,0
+878,Rua Doutor Francisco Brasileiro,2,0,2,0,0,0
+898,Rua Francisco Maria de Oliveira,2,0,0,0,2,0
+922,Rua Frei Caneca,2,0,1,0,0,1
+980,Rua Gilberto Pereira,2,0,1,1,0,0
+1006,Rua Governador Flavio Ribeiro Coutinho,2,1,1,0,0,0
+1030,Rua Henrique Martins de Oliveira,2,0,0,0,2,0
+1060,Rua Humberto Batista,2,0,0,2,0,0
+1110,Rua Isabel Alexandre Bernadino,2,2,0,0,0,0
+1113,Rua Isabel P Araujo,2,0,2,0,0,0
+1142,Rua Jaime Rodrigues de Melo,2,0,0,0,2,0
+1177,Travessa João Alves de Almeida,2,0,1,1,0,0
+1182,Rua João Amorim Guedes,2,0,1,0,1,0
+1189,Rua João Basilio Siva Filho,2,0,2,0,0,0
+1351,Rua José Augusto Ribeiro,2,0,0,0,0,2
+1364,Rua José Brito Lira,2,1,1,0,0,0
+1425,Rua Prefeito José Ferreira da Silva,2,0,0,0,2,0
+1428,Rua José Firmino da Silva,2,0,0,1,1,0
+1498,Rua José Mota,2,0,2,0,0,0
+1531,Rua José Roberto de Souza,2,0,1,1,0,0
+1594,Rua Juarez Macedo da Silva,2,0,0,0,2,0
+1597,Rua Juiz Orlando Tejó,2,0,1,0,1,0
+1625,Rua Leniel Sucupira,2,0,0,1,0,1
+1680,Rua Luís Soares,2,0,0,1,1,0
+1708,Rua Luzia Gonçalves Pereira,2,0,1,1,0,0
+1709,Rua Luzinaldo Edite de Araújo Leite,2,0,1,1,0,0
+1724,Rua Major Belmiro,2,0,2,0,0,0
+1736,Rua Manoel Alexandrino de Araujo,2,0,1,0,1,0
+1746,Rua Manoel Belo,2,0,0,2,0,0
+1754,Rua Manoel David de Arruda,2,0,1,0,1,0
+1804,Rua Manoel Palú,2,0,1,0,0,1
+1814,Rua Manoel Sales,2,0,1,0,0,1
+1893,Rua Maria de Lourdes Pereira Pinto,2,0,1,1,0,0
+1897,Rua Maria do Carmo de Oliveira,2,0,1,0,1,0
+1919,Rua Maria Gomes Carneiro,2,0,0,1,0,1
+1947,Rua Maria Porto de Farias,2,1,1,0,0,0
+1951,Rua Maria Socorro Farias,2,0,0,0,2,0
+1953,Rua Maria Souza Ribeiro,2,0,0,1,0,1
+1967,Rua Marisa Pereira Fernandes,2,0,1,1,0,0
+1975,Rua Martins Junior,2,0,1,1,0,0
+1987,Rua Maximiano Machado,2,2,0,0,0,0
+2023,Rua Monsenhor Inácio,2,0,1,0,1,0
+2065,Rua Noberto Leal,2,0,0,0,2,0
+2088,Rua Olegario Azevedo,2,0,1,0,1,0
+2136,Rua Palestina,2,0,0,0,2,0
+2169,Rua Conselheiro Paulo Araújo Soares,2,0,1,0,1,0
+2181,Rua Pedro Américo,2,0,2,0,0,0
+2206,Rua Pedro Marreco,2,0,0,0,2,0
+2264,Travessa Professora Luiza Cabral de Castro,2,0,0,1,0,1
+2348,Rua Riachuelo,2,0,0,0,2,0
+2350,Rua Ricardo Cavalcante Albuquerque,2,0,0,2,0,0
+2357,Rua Rio Grande do Sul,2,1,0,1,0,0
+2381,Rua Ronaldo Cunha Lima,2,0,1,1,0,0
+2418,Rua Samuel Araujo Diniz,2,0,0,0,1,1
+2425,Rua Santa Cecília,2,0,1,0,0,1
+2438,Rua Santa Rosa,2,0,2,0,0,0
+2477,Rua São Malaquias,2,0,0,2,0,0
+2482,Rua São Rafael,2,0,1,1,0,0
+2577,Rua Severino Monteiro Viana,2,0,0,0,2,0
+2604,Rua Simão Bolivar,2,0,2,0,0,0
+2620,Rua Solón de Lucena,2,0,0,1,1,0
+2691,Rua Umbuzeiro,2,0,0,0,2,0
+2731,Rua Vereador José Targino,2,0,2,0,0,0
+2744,Rua Vicosa,2,0,0,2,0,0
+2787,Rua Xique Xique,2,1,0,1,0,0
+11,Rua 24 de Maio,1,0,1,0,0,0
+17,Rua Abdias da Silva Campos,1,0,0,0,1,0
+21,Rua Abdon Nappy,1,0,0,0,1,0
+24,Rua Absalão Emerecindo,1,1,0,0,0,0
+37,Rua Adauto Travassos de Moura,1,1,0,0,0,0
+46,Rua Adiel Valdivino,1,0,0,1,0,0
+77,Rua Alaíde Medeiros,1,1,0,0,0,0
+96,Rua Alfredo Cavalcante Carvalho,1,0,1,0,0,0
+118,Rua Aluzio Silviano de Farias,1,0,0,0,1,0
+126,Rua Alzira Guedes Pinheiro,1,0,0,1,0,0
+147,Rua Americo Carneiro,1,0,0,1,0,0
+152,Rua Ana Almeida de Castro,1,0,1,0,0,0
+158,Rua Ana Lucia Porto da Silva,1,0,0,0,0,1
+175,Rua Antonieta Amorim Souza,1,0,0,1,0,0
+176,Rua Antônieta de Araújo Lucena,1,0,1,0,0,0
+191,Rua Antônio Barbosa Medeiros,1,1,0,0,0,0
+210,Rua Antônio Cavalcante,1,0,1,0,0,0
+212,Rua Antônio Cirilo Gomes,1,0,1,0,0,0
+256,Praça Antônio Pessoa,1,0,0,0,0,1
+258,Rua Antônio Quirino de Melo,1,1,0,0,0,0
+262,Rua Antônio Soares Filho,1,0,1,0,0,0
+271,Rua Antônio Vicente,1,0,0,0,0,1
+281,Arco Metropolitano de Campina Grande,1,0,0,0,1,0
+288,Rua Aristides Lobo,1,0,0,1,0,0
+301,Rua Arnóbio Pereira de Araújo Filho,1,0,0,0,1,0
+315,Rua Deputado Ascendino Moura,1,0,0,1,0,0
+316,Rua Ascendino Toscano Brito,1,0,0,0,0,1
+336,Rua Auta Leite,1,0,0,1,0,0
+347,Rua Bartolomeu de Gusmão,1,0,1,0,0,0
+361,Rua Belo Monte,1,0,1,0,0,0
+364,Rua Benedito Gomes de Souza,1,0,1,0,0,0
+382,Rua Bonifacio Gomes Araujo,1,0,1,0,0,0
+384,Rua Brasiliana Gervasio Castro,1,0,1,0,0,0
+385,Rua Bráulio Araújo Gusmão,1,0,1,0,0,0
+390,Rua Bruxelas,1,1,0,0,0,0
+414,Rua Professor Capiba,1,0,1,0,0,0
+416,Rua Capitão Ademar Paiva,1,0,1,0,0,0
+430,Rua Carlos Chagas,1,0,1,0,0,0
+441,Rua Carneiro da Cunha,1,0,0,1,0,0
+444,Rua Cassemiro de Abreu,1,0,1,0,0,0
+454,Travessa Cecilia Nunes de Oliveira,1,0,0,1,0,0
+458,Rua Celina Quirino,1,1,0,0,0,0
+462,Rua Céu do Nascimento Borborema,1,0,0,1,0,0
+469,Rua Cicero Alexandrino,1,1,0,0,0,0
+485,Rua Cláudio Costa Barroso,1,0,0,0,1,0
+488,Rua Clavaciorodrigues Viana,1,0,1,0,0,0
+510,Rua Compositor Rosil Cavalcante,1,0,1,0,0,0
+513,Rua Conde Bonfim,1,1,0,0,0,0
+520,Rua Congonhas,1,0,0,1,0,0
+522,Rua Constancia Francisco Urtiga,1,0,1,0,0,0
+526,Rua Coronel Aníbal Ferreira,1,0,1,0,0,0
+527,Rua Coronel Antônio Rodembuche,1,1,0,0,0,0
+529,Rua Coronel Dias Novo,1,0,0,1,0,0
+536,Rua Coronel José Vicente,1,0,0,1,0,0
+545,Rua Creyza Oliveira Arruda,1,0,0,1,0,0
+554,Rua Cristovão Colombo,1,0,0,1,0,0
+558,Rua Curemas,1,0,0,0,1,0
+582,Rua Daniel Luiz Rodrigues,1,0,0,0,1,0
+588,Rua das Castanholas,1,0,1,0,0,0
+603,Rua das Quixabeiras,1,0,1,0,0,0
+608,Rua Delmiro Gouveia,1,0,0,1,0,0
+630,Rua Doutor Djalma Herculano Porto,1,0,0,0,1,0
+640,Rua do Progresso,1,0,1,0,0,0
+650,Rua Dom Bosco,1,0,1,0,0,0
+659,Rua Domitila Cabral Castro,1,0,0,1,0,0
+661,Rua Dona Milda Cremilda Almeida de Lucena,1,0,1,0,0,0
+664,Rua dos Avelozes,1,0,0,1,0,0
+666,Rua dos Cumurus,1,0,0,1,0,0
+674,Rua dos Paus D´Arcos,1,0,0,1,0,0
+675,Rua dos Pereiras,1,0,0,1,0,0
+685,Rua Edgar Barbosa Costa,1,0,0,1,0,0
+687,Rua Edgar Vilarim Meira,1,0,0,0,0,1
+697,Rua Eduardo Ferreira Ramos,1,0,1,0,0,0
+710,Rua Elias Asfora,1,0,1,0,0,0
+722,Rua Elizabeth Arruda,1,0,0,0,0,1
+790,Rua Eulalia Quitans Meira,1,0,1,0,0,0
+796,Rua Professor Euripedes Gomes da Cruz,1,0,0,1,0,0
+818,Rua Fabricio Andrade de Queirós,1,0,0,1,0,0
+828,Rua Felizardo Almeida,1,0,1,0,0,0
+837,Rua Fernando Noronha,1,0,0,0,1,0
+864,Rua Francisco Afonso,1,0,1,0,0,0
+870,Rua Francisco Alves Ramalho,1,0,1,0,0,0
+877,Rua Francisco Borges da Costa,1,0,0,1,0,0
+882,Rua Doutor Francisco Celestino FIlho,1,0,1,0,0,0
+907,Rua Francisco Pereira,1,0,0,1,0,0
+915,Rua Francisco Roberto,1,0,0,0,1,0
+916,Rua Francisco Rosa Farias,1,1,0,0,0,0
+927,Rua Frei Martinho,1,0,0,0,0,1
+949,Rua General Newton Estilac Real,1,0,0,0,0,1
+963,Rua Geraldo Nogueira,1,0,0,1,0,0
+965,Rua Geraldo Pereira Diniz,1,0,0,1,0,0
+1010,Rua Grisbert de Oliveira Gonzaga,1,0,0,1,0,0
+1011,Rua Guarabira,1,0,0,1,0,0
+1018,Rua Doutor Gutemberg Uchôa de Araújo,1,0,0,0,1,0
+1026,Rua Henrimar Castro de Oliveira,1,0,0,0,0,1
+1027,Rua Henrique de S Monteiro,1,0,1,0,0,0
+1034,Rua Herculano de Melo,1,0,0,1,0,0
+1049,Rua Honório de Melo,1,0,0,1,0,0
+1051,Rua Horácio Batista Carneiro,1,0,0,0,1,0
+1063,Rua Iara Amaral,1,0,1,0,0,0
+1065,Rua Idelfonso Aires,1,1,0,0,0,0
+1109,Rua Isaac Catão,1,0,0,0,1,0
+1138,Rua Jaime Barbosa da Silva,1,0,1,0,0,0
+1141,Rua Jaime Pereira Coelho,1,0,1,0,0,0
+1156,Rua Jeremias Sergio de Almeida,1,0,0,0,0,1
+1157,Rua Jerico,1,0,0,1,0,0
+1180,Rua João Amaro Lima,1,1,0,0,0,0
+1199,Rua João Cabral,1,0,0,1,0,0
+1209,Rua João da Cunha Lima,1,0,1,0,0,0
+1218,Rua João Francisco da Mota,1,1,0,0,0,0
+1230,Rua João José de Oliveira,1,0,0,0,1,0
+1236,Rua João Lucena,1,0,1,0,0,0
+1242,Rua João Martins Sobrinho,1,0,0,0,0,1
+1243,Rua João Mauricio de Medeiros,1,0,0,0,0,1
+1248,Rua João Noberto Silva,1,0,1,0,0,0
+1256,Rua Doutor João Pequeno,1,0,0,1,0,0
+1275,Rua João Tavares de Brito,1,0,0,0,1,0
+1284,Rua João Waling,1,0,0,0,0,1
+1297,Rua Joaquim José do Vale,1,0,1,0,0,0
+1322,Rua Jornalista Walter Mendonça,1,0,0,0,0,1
+1339,Rua José Antônio de Moura,1,0,1,0,0,0
+1357,Rua José Bernadino,1,0,0,0,0,1
+1361,Rua José Braga Lira,1,0,0,1,0,0
+1373,Rua Doutor José Carlos Ramos Tejó,1,0,0,1,0,0
+1387,Rua José da Guia Ferreira,1,0,0,1,0,0
+1390,Rua José da Silva Chaves,1,1,0,0,0,0
+1391,Rua José Dantas de Aguiar,1,0,1,0,0,0
+1400,Rua José de Augusto Brayner,1,1,0,0,0,0
+1407,Rua José do O,1,1,0,0,0,0
+1417,Rua José Evaristo Barbosa,1,0,0,0,1,0
+1420,Rua Professor José Farias da Nóbrega,1,0,0,1,0,0
+1426,Rua José Ferreira Ramos,1,0,0,0,1,0
+1429,Rua José Flor,1,0,0,1,0,0
+1439,Rua Deputado José Gaudencio,1,0,1,0,0,0
+1453,Rua José Hamilton Alves,1,0,0,1,0,0
+1454,Rua José Hamilton Neves,1,1,0,0,0,0
+1471,Rua José Lopes de Andrade,1,0,0,0,0,1
+1477,Rua José Luís Guimarães,1,1,0,0,0,0
+1478,Rua José Luiz de Souza,1,0,0,0,0,1
+1485,Avenida José Martins Andrade,1,0,0,0,1,0
+1502,Rua José Nogueira Pereira,1,0,1,0,0,0
+1527,Rua José Quirino Ribeiro,1,0,0,0,0,1
+1533,Rua José Rodrigues de Lima,1,1,0,0,0,0
+1543,Rua José Soares de Oliveira,1,0,1,0,0,0
+1546,Rua Deputado José Tavares,1,0,0,1,0,0
+1564,Rua Josefa Alves da Silva,1,0,1,0,0,0
+1571,Rua Josefa Maria de Oliveira,1,0,0,1,0,0
+1604,Rua Júlio Gomes da Silva,1,1,0,0,0,0
+1629,Rua Leonam Quirino de Araujo,1,0,1,0,0,0
+1635,Rua Leontina Tavares de Macedo,1,0,0,1,0,0
+1641,Rua Lídia Batista Marquês,1,0,0,0,0,1
+1653,Rua Lino Gomes Filho,1,0,0,0,0,1
+1672,Rua Luís de Melo,1,0,0,1,0,0
+1677,Rua Doutor Luis Marcelino Oliveira,1,0,1,0,0,0
+1699,Rua Luiz Soares,1,0,1,0,0,0
+1704,Rua Luiza Bezerra Mota,1,0,1,0,0,0
+1732,Rua Manaus,1,0,0,1,0,0
+1742,Rua Manoel Barros de Oliveira,1,0,0,0,0,1
+1752,Rua Manoel Costa Palmeira,1,0,1,0,0,0
+1756,Rua Manoel de Freitas Ramos,1,0,1,0,0,0
+1765,Rua Manoel Enéas Figueiredo Filho,1,0,0,1,0,0
+1779,Rua Manoel Gomes Taveira,1,0,1,0,0,0
+1782,Rua Manoel Gonçalves Melo,1,0,0,0,0,1
+1796,Rua Manoel Lopes de Figueiredo,1,0,1,0,0,0
+1807,Rua Manoel Pereira de Araújo,1,0,1,0,0,0
+1821,Rua Manoel Tenorio de Souza,1,0,1,0,0,0
+1824,Rua Manoel Viriato Souza,1,0,0,0,1,0
+1872,Rua Maria da Guia Costa Figueiredo,1,0,0,0,0,1
+1921,Rua Maria Gonçalves de Melo,1,1,0,0,0,0
+1941,Rua Maria Neci Barbosa da Silva,1,0,0,1,0,0
+1960,Rua Marinaldo Batista Filho,1,0,1,0,0,0
+1976,Rua Matias Vasconcelos da Costa,1,0,0,1,0,0
+1977,Rua Mato Grosso,1,0,0,1,0,0
+2006,Avenida Ministro José Américo de Almeida,1,0,1,0,0,0
+2024,Rua Monsenhor José Coutinho,1,0,0,1,0,0
+2025,Rua Monteiro Lobato,1,0,1,0,0,0
+2034,Rua Napoleão Fernando Coutinho,1,1,0,0,0,0
+2035,Rua Napoleão Laureano,1,0,0,1,0,0
+2046,Rua Nelson Gomes de Andrade,1,1,0,0,0,0
+2048,Rua Nereu Gusmão Bastos,1,0,1,0,0,0
+2052,Rua Neuza Borborema de Souza,1,0,1,0,0,0
+2068,Rua Nossa Senhora Aparecida,1,0,1,0,0,0
+2069,Rua Nossa Senhora da Penha,1,0,0,1,0,0
+2074,Rua Nova,1,0,0,0,1,0
+2096,Rua Olindina Pereira dos Santos,1,0,0,1,0,0
+2122,Rua Otávio Amorim,1,0,1,0,0,0
+2137,Rua Palmares,1,0,0,1,0,0
+2138,Rua Palmira Cartaxo Leite,1,0,0,0,1,0
+2139,Rua Papa João Paulo Primeiro,1,0,1,0,0,0
+2148,Rua Paraíba,1,1,0,0,0,0
+2156,Rua Pastor José Lopes de Albuquerque,1,0,0,1,0,0
+2165,Rua Paulino Raposo,1,0,1,0,0,0
+2168,Rua Paulo Afonso,1,1,0,0,0,0
+2172,Rua Paulo Luiz Oliveira,1,0,1,0,0,0
+2176,Rua Doutor Paulo Roberto Mayer,1,0,0,0,1,0
+2197,Rua Pedro Guilhermino Barbosa,1,0,1,0,0,0
+2211,Rua Pedro Siqueira Luna,1,0,1,0,0,0
+2236,Rua Porfirio Catao,1,0,0,0,0,1
+2250,Rua Professora Ariel de Oliveira,1,0,0,0,0,1
+2295,Rua Quirino Leôncio de Castro,1,0,1,0,0,0
+2303,Rua Radialista Severino Quirino,1,1,0,0,0,0
+2305,Rua Rafaela Sousa Silva,1,0,0,0,1,0
+2307,Rua Deputado Raimundo Asfora,1,0,0,1,0,0
+2313,Avenida Raimundo Nonato da Nobrega,1,1,0,0,0,0
+2341,Rua Resende,1,0,0,0,1,0
+2343,Rua Reve Augusto Santiago,1,0,0,0,0,1
+2352,Avenida Ricardo Wagner Silva Paz,1,0,0,0,0,1
+2361,Rua Rita Lima de Queiros,1,0,1,0,0,0
+2375,Rua Rogerio Toledo,1,1,0,0,0,0
+2434,Rua Santa Luzia,1,0,0,1,0,0
+2440,Travessa Santa Teresinha,1,0,0,0,1,0
+2442,Rua Santarém,1,0,0,1,0,0
+2447,Rua Santo Agostinho,1,0,0,0,1,0
+2458,Rua São Francisco de Assis,1,0,1,0,0,0
+2461,Rua São Gonçalo,1,1,0,0,0,0
+2474,Rua São Luís,1,1,0,0,0,0
+2481,Travessa São Pedro,1,0,1,0,0,0
+2487,Rua Sargento Hermes Ferreira Ramos,1,0,0,1,0,0
+2504,Rua Sebastião Lopes de Menezes,1,0,0,1,0,0
+2525,Rua Sete de Setembro,1,1,0,0,0,0
+2549,Rua Severino Cândido Fernandes,1,0,0,0,0,1
+2565,Rua Severino Galileu,1,0,0,1,0,0
+2594,Travessa Severino Verônica,1,1,0,0,0,0
+2609,Rua Sindolfo Montenegro,1,1,0,0,0,0
+2627,Rua Suena Pereira Neves,1,0,1,0,0,0
+2632,Rua Tania Margarida Aires Maciel,1,0,0,1,0,0
+2635,Avenida Tavares,1,0,0,0,1,0
+2638,Rua Teixeira de Freitas,1,1,0,0,0,0
+2643,Rua Teodósio de Oliveira Lêdo,1,0,0,0,0,1
+2664,Rua Tianguá,1,0,1,0,0,0
+2667,Rua Tiradentes,1,0,0,1,0,0
+2703,Rua Valdemiro Rodemilson Cunha,1,0,0,1,0,0
+2784,Rua Wilson Furtado,1,0,1,0,0,0
+2791,Rua Yoyo Cavalcante,1,1,0,0,0,0
+2793,Rua Zacarias Lira Pessoa,1,0,0,1,0,0

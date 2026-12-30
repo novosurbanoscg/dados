@@ -1,0 +1,15 @@
+Este dataset reúne partes com licenças diferentes.
+
+1. Dados de vias: data/raw/vias.geojson e data/auxiliares/vias.csv.
+   Contêm dados do OpenStreetMap, © colaboradores do OpenStreetMap,
+   disponíveis sob a Open Database License (ODbL) 1.0.
+   https://www.openstreetmap.org/copyright
+   https://opendatacommons.org/licenses/odbl/1-0/
+
+2. Demais dados, documentação e scripts: Creative Commons
+   Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), a licença do
+   repositório.
+   https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Ao usar os resultados, cite o Coletivo Novos Urbanos e os colaboradores do
+OpenStreetMap.

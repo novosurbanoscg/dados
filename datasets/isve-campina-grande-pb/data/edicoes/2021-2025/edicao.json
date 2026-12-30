@@ -1,0 +1,34 @@
+{
+  "edicao": "2021-2025",
+  "versao": "1.0",
+  "inicio": "2021-06-21",
+  "fim": "2025-10-27",
+  "escolas": "escolas-municipais-campina-grande-pb 1.1",
+  "sinistros": "sinistros-campina-grande-pb 2.1",
+  "mapa": "OpenStreetMap, extração preparada em março de 2026",
+  "raio_m": 150,
+  "pesos": {
+    "sinistros": 0.6,
+    "hierarquia": 0.25,
+    "extensao": 0.15
+  },
+  "maiores_valores": {
+    "sinistros": 351,
+    "metros_de_rua": 2717.0408784279152,
+    "alunos": 1236
+  },
+  "sinistros_no_periodo": 5115,
+  "sinistros_ligados_a_uma_rua": 4916,
+  "sinistros_sem_rua_no_mapa": 199,
+  "situacao_das_escolas": {
+    "com_nota": 138,
+    "sem_rua_no_mapa": 9,
+    "sem_coordenada": 3
+  },
+  "entradas_sha256": {
+    "escolas-municipais-campina-grande.csv": "86e5deaa5a053d7c1395847d0088b3c7918eab3440c11714dd7b4e7580eabee8",
+    "sinistros.csv": "10e8fe17fe71437d2d8555099b7dc053c356b6861e473dbecbc56965e79030eb",
+    "vias.geojson": "bcba695da6124af8786771151f6a0166fa0fa87bb48c5090d41843c6e30e2575",
+    "decisoes_ruas.csv": "bd18b55fdd5e639d34158a9f852886cad06d5bfc1c488fa769c7b112e692cf33"
+  }
+}

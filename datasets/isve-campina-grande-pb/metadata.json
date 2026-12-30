@@ -1,0 +1,478 @@
+{
+  "title": "Índice de Segurança Viária Escolar (ISVE) de Campina Grande, Paraíba",
+  "description": "Nota de 0 a 100 para a segurança viária no entorno das escolas municipais de Campina Grande (PB), calculada com os sinistros de trânsito registrados pela STTP, o tipo e a extensão das ruas a até 150 metros. Inclui as ruas usadas no cálculo e os scripts.",
+  "version": "1.0",
+  "edition": "2021-2025",
+  "date_published": "2026-12-30",
+  "temporal_coverage": "2021-06-21/2025-10-27",
+  "authors": [
+    {
+      "name": "Coletivo Novos Urbanos",
+      "affiliation": "Coletivo Novos Urbanos"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Filipe Santiago Luna",
+      "role": "Coordenação técnica do índice"
+    }
+  ],
+  "license": "CC-BY-SA-4.0; ODbL-1.0 para os dados de vias (veja LICENSE)",
+  "language": "pt-BR",
+  "spatial_coverage": "Campina Grande, Paraíba, Brasil",
+  "keywords": [
+    "segurança viária",
+    "escolas municipais",
+    "sinistros de trânsito",
+    "ISVE",
+    "Campina Grande"
+  ],
+  "data_files": [
+    {
+      "path": "data/edicoes/2021-2025/isve_escolas.csv",
+      "format": "CSV",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "description": "Resultado oficial da edição: uma linha por unidade da rede municipal",
+      "records": 150,
+      "schema": [
+        {
+          "name": "edicao",
+          "type": "string",
+          "nullable": false,
+          "description": "Edição do índice, pelos anos dos sinistros"
+        },
+        {
+          "name": "ordem",
+          "type": "integer",
+          "nullable": false,
+          "description": "Número da unidade no dataset de escolas municipais"
+        },
+        {
+          "name": "tipologia",
+          "type": "string",
+          "nullable": false,
+          "description": "Sigla do tipo de unidade: CM, EMEF, EMEIF, CE ou CC"
+        },
+        {
+          "name": "unidade",
+          "type": "string",
+          "nullable": false,
+          "description": "Nome da unidade"
+        },
+        {
+          "name": "bairro",
+          "type": "string",
+          "nullable": true,
+          "description": "Bairro ou distrito"
+        },
+        {
+          "name": "latitude",
+          "type": "float",
+          "nullable": true,
+          "description": "Latitude em graus decimais"
+        },
+        {
+          "name": "longitude",
+          "type": "float",
+          "nullable": true,
+          "description": "Longitude em graus decimais"
+        },
+        {
+          "name": "alunos",
+          "type": "integer",
+          "nullable": false,
+          "description": "Número de alunos"
+        },
+        {
+          "name": "situacao",
+          "type": "string",
+          "nullable": false,
+          "description": "com_nota, sem_rua_no_mapa ou sem_coordenada"
+        },
+        {
+          "name": "isve",
+          "type": "float",
+          "nullable": true,
+          "description": "Nota de 0 a 100; quanto maior, mais seguro. Vazio quando não há nota"
+        },
+        {
+          "name": "faixa",
+          "type": "string",
+          "nullable": true,
+          "description": "Faixa da nota, de 20 em 20 pontos; o limite pertence à faixa de cima"
+        },
+        {
+          "name": "posicao",
+          "type": "integer",
+          "nullable": true,
+          "description": "Posição na edição, da menor nota para a maior"
+        },
+        {
+          "name": "prioridade",
+          "type": "float",
+          "nullable": true,
+          "description": "Prioridade de intervenção, de 0 a 100; junta o risco e o número de alunos"
+        },
+        {
+          "name": "sinistros",
+          "type": "integer",
+          "nullable": true,
+          "description": "Sinistros registrados nas ruas a até 150 m, contando cada rua inteira"
+        },
+        {
+          "name": "ruas",
+          "type": "integer",
+          "nullable": true,
+          "description": "Vias do mapa a até 150 m"
+        },
+        {
+          "name": "metros_de_rua",
+          "type": "float",
+          "nullable": true,
+          "description": "Metros de rua dentro do círculo de 150 m"
+        },
+        {
+          "name": "classe_maxima",
+          "type": "integer",
+          "nullable": true,
+          "description": "Maior classe de rua a até 150 m, de 0 a 5"
+        },
+        {
+          "name": "parcela_sinistros",
+          "type": "float",
+          "nullable": true,
+          "description": "Sinistros em escala logarítmica, de 0 a 1; peso 0,60"
+        },
+        {
+          "name": "parcela_hierarquia",
+          "type": "float",
+          "nullable": true,
+          "description": "Classe máxima dividida por 6; peso 0,25"
+        },
+        {
+          "name": "parcela_extensao",
+          "type": "float",
+          "nullable": true,
+          "description": "Metros de rua em escala logarítmica, de 0 a 1; peso 0,15"
+        },
+        {
+          "name": "parcela_alunos",
+          "type": "float",
+          "nullable": true,
+          "description": "Alunos em escala logarítmica, de 0 a 1; só entra na prioridade"
+        }
+      ]
+    },
+    {
+      "path": "data/edicoes/2021-2025/escolas_ruas.csv",
+      "format": "CSV",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "description": "Ruas que entram na nota de cada escola",
+      "records": 1233,
+      "schema": [
+        {
+          "name": "ordem",
+          "type": "integer",
+          "nullable": false,
+          "description": "Número da unidade"
+        },
+        {
+          "name": "unidade",
+          "type": "string",
+          "nullable": false,
+          "description": "Nome da unidade"
+        },
+        {
+          "name": "rua_id",
+          "type": "integer",
+          "nullable": false,
+          "description": "Identificador da rua"
+        },
+        {
+          "name": "nome_da_rua",
+          "type": "string",
+          "nullable": false,
+          "description": "Nome da rua no mapa"
+        },
+        {
+          "name": "classe",
+          "type": "integer",
+          "nullable": false,
+          "description": "Maior classe da rua no entorno, de 0 a 5"
+        },
+        {
+          "name": "sinistros",
+          "type": "integer",
+          "nullable": false,
+          "description": "Sinistros registrados na rua inteira"
+        }
+      ]
+    },
+    {
+      "path": "data/edicoes/2021-2025/sinistros_por_rua.csv",
+      "format": "CSV",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "description": "Sinistros do período em cada rua do mapa; ruas sem sinistro não aparecem",
+      "records": 604,
+      "schema": [
+        {
+          "name": "rua_id",
+          "type": "integer",
+          "nullable": false,
+          "description": "Identificador da rua"
+        },
+        {
+          "name": "nome_da_rua",
+          "type": "string",
+          "nullable": false,
+          "description": "Nome da rua no mapa"
+        },
+        {
+          "name": "sinistros",
+          "type": "integer",
+          "nullable": false,
+          "description": "Total de sinistros no período"
+        },
+        {
+          "name": "sinistros_2021",
+          "type": "integer",
+          "nullable": false,
+          "description": "Sinistros de 2021"
+        },
+        {
+          "name": "sinistros_2022",
+          "type": "integer",
+          "nullable": false,
+          "description": "Sinistros de 2022"
+        },
+        {
+          "name": "sinistros_2023",
+          "type": "integer",
+          "nullable": false,
+          "description": "Sinistros de 2023"
+        },
+        {
+          "name": "sinistros_2024",
+          "type": "integer",
+          "nullable": false,
+          "description": "Sinistros de 2024"
+        },
+        {
+          "name": "sinistros_2025",
+          "type": "integer",
+          "nullable": false,
+          "description": "Sinistros de 2025"
+        }
+      ]
+    },
+    {
+      "path": "data/edicoes/2021-2025/ligacao_ruas.csv",
+      "format": "CSV",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "description": "Ligação entre cada nome de rua dos sinistros e uma rua do mapa",
+      "records": 795,
+      "schema": [
+        {
+          "name": "nome_nos_sinistros",
+          "type": "string",
+          "nullable": false,
+          "description": "Valor de corredor_padronizado no dataset de sinistros"
+        },
+        {
+          "name": "sinistros",
+          "type": "integer",
+          "nullable": false,
+          "description": "Sinistros com esse nome no período"
+        },
+        {
+          "name": "rua_id",
+          "type": "integer",
+          "nullable": true,
+          "description": "Rua do mapa; vazio quando não há ligação"
+        },
+        {
+          "name": "nome_da_rua",
+          "type": "string",
+          "nullable": true,
+          "description": "Nome da rua no mapa"
+        },
+        {
+          "name": "metodo",
+          "type": "string",
+          "nullable": false,
+          "description": "nome_igual, decisao (veja decisoes_ruas.csv) ou sem_rua_no_mapa"
+        },
+        {
+          "name": "conferencia",
+          "type": "string",
+          "nullable": true,
+          "description": "automatica, aceita ou a_conferir; vazio quando não há ligação"
+        },
+        {
+          "name": "motivo",
+          "type": "string",
+          "nullable": true,
+          "description": "Motivo da decisão"
+        }
+      ]
+    },
+    {
+      "path": "data/auxiliares/vias.csv",
+      "format": "CSV",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "description": "Ruas do mapa usadas no cálculo, vindas do OpenStreetMap",
+      "records": 2807,
+      "schema": [
+        {
+          "name": "via_id",
+          "type": "integer",
+          "nullable": false,
+          "description": "Identificador da via"
+        },
+        {
+          "name": "nome",
+          "type": "string",
+          "nullable": false,
+          "description": "Nome da via no mapa"
+        },
+        {
+          "name": "rua_id",
+          "type": "integer",
+          "nullable": false,
+          "description": "Via que representa a rua; junta grafias diferentes da mesma rua"
+        },
+        {
+          "name": "nome_da_rua",
+          "type": "string",
+          "nullable": false,
+          "description": "Nome da via que representa a rua"
+        },
+        {
+          "name": "chave",
+          "type": "string",
+          "nullable": false,
+          "description": "Nome sem acento, tipo e título, usado para comparar"
+        },
+        {
+          "name": "classe",
+          "type": "integer",
+          "nullable": false,
+          "description": "Classe usada no índice: 0 ciclovia, 1 local, 2 coletora (tertiary), 3 arterial secundária (secondary), 4 arterial principal (primary), 5 via expressa (trunk)"
+        },
+        {
+          "name": "tipo_osm",
+          "type": "string",
+          "nullable": false,
+          "description": "Tipo do OpenStreetMap que definiu a classe; unclassified reúne as ruas locais"
+        },
+        {
+          "name": "tipos_osm",
+          "type": "string",
+          "nullable": true,
+          "description": "Tipos dos trechos da via no OpenStreetMap"
+        },
+        {
+          "name": "velocidade_maxima",
+          "type": "string",
+          "nullable": true,
+          "description": "Velocidades cadastradas no OpenStreetMap, em km/h"
+        },
+        {
+          "name": "superficie",
+          "type": "string",
+          "nullable": true,
+          "description": "Superfícies cadastradas no OpenStreetMap"
+        },
+        {
+          "name": "referencia",
+          "type": "string",
+          "nullable": true,
+          "description": "Código da rodovia"
+        },
+        {
+          "name": "metros",
+          "type": "float",
+          "nullable": false,
+          "description": "Extensão da via em metros"
+        }
+      ]
+    },
+    {
+      "path": "data/auxiliares/decisoes_ruas.csv",
+      "format": "CSV",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "description": "Ligações de nomes decididas caso a caso; a_conferir são usadas no cálculo, mas ainda precisam de revisão",
+      "records": 206,
+      "schema": [
+        {
+          "name": "tipo",
+          "type": "string",
+          "nullable": false,
+          "description": "sinistro: liga um nome dos sinistros ao mapa; mapa: junta duas grafias dentro do mapa"
+        },
+        {
+          "name": "nome_de_origem",
+          "type": "string",
+          "nullable": false,
+          "description": "Nome a ligar"
+        },
+        {
+          "name": "via_do_mapa",
+          "type": "string",
+          "nullable": true,
+          "description": "Via de destino; vazio quando a ligação foi rejeitada"
+        },
+        {
+          "name": "decisao",
+          "type": "string",
+          "nullable": false,
+          "description": "aceita, a_conferir ou rejeitada"
+        },
+        {
+          "name": "motivo",
+          "type": "string",
+          "nullable": false,
+          "description": "Motivo da decisão"
+        }
+      ]
+    },
+    {
+      "path": "data/raw/vias.geojson",
+      "format": "GeoJSON",
+      "encoding": "UTF-8",
+      "crs": "SIRGAS 2000 (EPSG:4674), longitude e latitude",
+      "description": "Vias do OpenStreetMap com o traçado; entrada do cálculo",
+      "records": 2807
+    },
+    {
+      "path": "data/edicoes/2021-2025/edicao.json",
+      "format": "JSON",
+      "description": "Período, versões, parâmetros e códigos SHA-256 das entradas da edição"
+    }
+  ],
+  "source": {
+    "origin": [
+      "datasets/escolas-municipais-campina-grande-pb, versão 1.1 (Secretaria Municipal de Educação)",
+      "datasets/sinistros-campina-grande-pb, versão 2.1 (STTP)",
+      "OpenStreetMap, extração preparada em março de 2026 para o ISVE"
+    ],
+    "notes": "Contém dados do OpenStreetMap, © colaboradores do OpenStreetMap, sob a licença ODbL (https://www.openstreetmap.org/copyright)."
+  },
+  "methods": "Veja docs/metodologia.md. A fórmula e os pesos são os do cálculo original do ISVE, de março de 2026.",
+  "contact": {
+    "name": "Novos Urbanos",
+    "email": "novosurbanoscg@gmail.com"
+  },
+  "documentation": {
+    "data_dictionary": "docs/data_dictionary.csv",
+    "version_history": "docs/version_history.csv",
+    "methodology": "docs/metodologia.md",
+    "limitations": "docs/limitacoes.md"
+  }
+}

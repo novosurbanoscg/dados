@@ -1,0 +1,796 @@
+nome_nos_sinistros,sinistros,rua_id,nome_da_rua,metodo,conferencia,motivo
+MARECHAL FLORIANO PEIXOTO,350,851,Avenida Marechal Floriano Peixoto,nome_igual,automatica,
+JORNALISTA ASSIS CHATEAUBRIAND,210,319,Avenida Assis Chateaubriand,nome_igual,automatica,
+ALMIRANTE BARROSO,144,110,Avenida Almirante Barroso,nome_igual,automatica,
+PROFESSOR ALMEIDA BARRETO,140,107,Avenida Professor Almeida Barreto,nome_igual,automatica,
+DOUTOR ELPIDIO DE ALMEIDA,107,723,Rua Doutor Elpídio de Almeida,nome_igual,automatica,
+VIGARIO CALIXTO,101,2747,Rua Vigário Calixto,nome_igual,automatica,
+FRANCISCO LOPES DE ALMEIDA,100,895,Rua Francisco Lopes,nome_igual,automatica,
+DINAMERICA ALVES CORREIA,89,625,Avenida Dinamérica,nome_igual,automatica,
+JOAO WALLIG,87,1285,Avenida João Wallig,nome_igual,automatica,
+MANOEL TAVARES,73,1818,Avenida Manoel Tavares,nome_igual,automatica,
+PRESIDENTE JUSCELINO KUBITSCHEK,70,1606,Avenida Juscelino Kubitschek,nome_igual,automatica,
+CONSUL JOSEPH NOUJAIM HABIB NACAD,59,1583,Avenida Conselheiro Joseph Noujaim Habib Mouacad,nome_igual,automatica,
+APRIGIO VELOSO,54,279,Travessa Aprigio Veloso,decisao,aceita,Avenida aparece no mapa como travessa; coordenadas dos sinistros caem nela
+DOM PEDRO I,52,655,Rua Dom Pedro I,nome_igual,automatica,
+PEDRO LEAL,51,2199,Rua Pedro Leal,nome_igual,automatica,
+TRES IRMAS,51,2682,Rua Três Irmãs,nome_igual,automatica,
+ENGENHEIRO LOURIVAL DE ANDRADE,48,1660,Rua Engenheiro Lourival de Andrade,nome_igual,automatica,
+PREFEITO SEVERINO BEZERRA CABRAL,46,2545,Avenida Prefeito Severino Bezerra Cabral,nome_igual,automatica,
+QUINZE DE NOVEMBRO,45,2294,Rua Quinze de Novembro,nome_igual,automatica,
+JOAO SUASSUNA,44,1272,Avenida João Suassuna,nome_igual,automatica,
+ODON BEZERRA,44,2080,Rua Odon Bezerra,nome_igual,automatica,
+JOAO QUIRINO,42,1261,Rua João Quirino,nome_igual,automatica,
+ANTENOR NAVARRO,41,171,Rua Antenor Navarro,nome_igual,automatica,
+SIQUEIRA CAMPOS,41,2613,Rua Siqueira Campos,nome_igual,automatica,
+PRESIDENTE EPITACIO PESSOA,39,749,Rua Presidente Epitácio Pessoa,nome_igual,automatica,
+OTACILIO NEPOMUCENO,38,2120,Rua Otacílio Nepomuceno,nome_igual,automatica,
+SEBASTIAO DONATO,38,2501,Rua Sebastião Donato,nome_igual,automatica,
+SANTO ANTONIO,37,2448,Rua Santo Antônio,nome_igual,automatica,
+DOM PEDRO II,36,656,Avenida Dom Pedro II,nome_igual,automatica,
+APRIGIO PEREIRA NEPOMUCENO,35,278,Rua Aprígio Pereira Nepomuceno,nome_igual,automatica,
+NILO PECANHA,35,2061,Rua Nilo Peçanha,nome_igual,automatica,
+PRESIDENTE COSTA E SILVA,34,543,Rua Presidente Costa e Silva,nome_igual,automatica,
+RODRIGUES ALVES,33,2372,Rua Rodrigues Alves,nome_igual,automatica,
+DO SOL,31,643,Rua do Sol,nome_igual,automatica,
+VINTE E SETE DE JULHO,31,2763,Avenida 27 de Julho,decisao,aceita,Número por extenso
+SILVA JARDIM,30,2599,Rua Silva Jardim,nome_igual,automatica,
+GILO GUEDES,29,986,Rua Giló Guedes,nome_igual,automatica,
+DAMASCO,28,579,Rua Damasco,nome_igual,automatica,
+VEREADOR ARROJADO LISBOA,28,2726,Rua Vereador Arrojado Lisboa,nome_igual,automatica,
+MIGUEL COUTO,27,1996,Rua Miguel Couto,nome_igual,automatica,
+CAMPOS SALES,26,400,Rua Campos Sales,nome_igual,automatica,
+FLORIPEDES COUTINHO,25,856,Rua Florípedes Coutinho,nome_igual,automatica,
+PLINIO LEMOS,25,2231,Rua Plinio Lemos,nome_igual,automatica,
+FERNANDES VIEIRA,23,833,Rua Fernandes Vieira,nome_igual,automatica,
+GASPARINO BARRETO,23,941,Rua Gasparino Barreto,nome_igual,automatica,
+JOAO DA MATA,23,1210,Rua João da Mata,nome_igual,automatica,
+JOSE GONCALVES DE LUCENA,23,1445,Rua José Gonçalves Lucena,nome_igual,automatica,
+SEVERINO PIMENTEL,23,2582,Rua Severino Pimentel,nome_igual,automatica,
+JOAO FLORENTINO DE CARVALHO,22,1217,Rua João Florentino de Carvalho,nome_igual,automatica,
+PEDRO OTAVIO DE FARIAS LEITE,22,2207,Rua Pedro Otávio de Fárias Leite,nome_igual,automatica,
+ALAGOAS,21,76,Rua Alagoas,nome_igual,automatica,
+DOUTOR SEVERINO CRUZ,21,2553,Rua Doutor Severino Cruz,nome_igual,automatica,
+DOUTOR VASCONCELOS,21,2716,Rua Doutor Vasconcelos,nome_igual,automatica,
+PAULO DE FRONTIN,21,2170,Rua Paulo Frontin,nome_igual,automatica,
+JOAO PESSOA,19,1257,Rua Presidente João Pessoa,nome_igual,automatica,
+JUVENCIO ARRUDA,19,1609,Avenida Juvencio Arruda,nome_igual,automatica,
+SENADOR ARGEMIRO DE FIGUEIREDO,19,284,Avenida Senador Argemiro de Figueiredo,nome_igual,automatica,
+INACIO PEDRO DINIZ,18,,,sem_rua_no_mapa,,
+PRESIDENTE GETULIO VARGAS,18,978,Avenida Presidente Getúlio Vargas,nome_igual,automatica,
+BR 230,17,,,sem_rua_no_mapa,,
+JOSE LINS DO REGO,17,1470,Rua José Lins do Rego,nome_igual,automatica,
+MANOEL MOTA,17,1801,Rua Manoel Mota,nome_igual,automatica,
+MELO LEITAO,17,1990,Rua Melo Leitão,nome_igual,automatica,
+PRUDENTE DE MORAIS,17,2285,Rua Prudente de Morais,nome_igual,automatica,
+RAIMUNDO ALVES DA SILVA,17,2306,Rua Raimundo Alves Silva,nome_igual,automatica,
+SERGIPE,17,2522,Rua Sergipe,nome_igual,automatica,
+DOUTOR JOAO MOURA,16,1247,Rua Doutor João Moura,nome_igual,automatica,
+FRANCISCO ANTONIO DO NASCIMENTO,16,873,Rua Francisco Antônio do Nascimento,nome_igual,automatica,
+MARIA DA GUIA MUNIZ DE ALBUQUERQUE,16,1922,Rua Maria Guia Muniz Albuquerque,nome_igual,automatica,
+RAIMUNDO NONATO DE ARAUJO,16,2314,Rua Raimundo Nonato de Araújo,nome_igual,automatica,
+SILVA BARBOSA,16,2598,Travessa Silva Barbosa,decisao,aceita,Coordenadas dos sinistros caem na via do mapa
+VILA NOVA DA RAINHA,16,2755,Rua Vila Nova da Rainha,nome_igual,automatica,
+JAMILA ABRAAO JORGE,15,1146,Rua Jamila Abraão Jorge,nome_igual,automatica,
+JANUNCIO FERREIRA,15,1150,Avenida Janúncio Ferreira,nome_igual,automatica,
+OTAVIO BATISTA CABRAL,15,2125,Rua Otávio Batista Cabral,nome_igual,automatica,
+PARIS,15,2150,Avenida Paris,nome_igual,automatica,
+BASILIO ARAUJO,14,348,Rua Basílio Araújo,nome_igual,automatica,
+GETULIO CAVALCANTE,14,977,Rua Getúlio Cavalcante,nome_igual,automatica,
+SENADOR JOAO CAVALCANTE DE ARRUDA,14,1205,Rua Senador João Cavalcante Arruda,nome_igual,automatica,
+AEROCLUBE,13,52,Avenida Aeroclube,nome_igual,automatica,
+GONCALVES DIAS,13,1002,Rua Gonçalves Dias,nome_igual,automatica,
+TREZE DE MAIO,13,2683,Rua Treze de Maio,nome_igual,automatica,
+DEPUTADO EDUARDO MAGALHAES,12,698,Avenida Eduardo Magalhães,nome_igual,automatica,
+JOAO SERGIO DE ALMEIDA,12,1267,Rua João Sérgio de Almeida,nome_igual,automatica,
+JOAQUIM AMORIM JUNIOR,12,1287,Rua Joaquim Amorim Júnior,nome_igual,automatica,
+MANOEL GONCALVES GUIMARAES,12,1781,Rua Manoel Gonçalves Guimaraes,nome_igual,automatica,
+QUEBRA QUILOS,12,2288,Rua Quebra Quilos,nome_igual,automatica,
+QUINTINO BOCAIUVA,12,2291,Rua Quintino Bocaiuva,nome_igual,automatica,
+AGAMENON MAGALHAES,11,60,Rua Agamenon Magalhães,nome_igual,automatica,
+ANA DE AZEVEDO,11,155,Rua Ana de Azevedo,nome_igual,automatica,
+BRIGADEIRO EDUARDO GOMES,11,387,Rua Brigadeiro Eduardo Gomes,nome_igual,automatica,
+CHILE,11,466,Rua Chile,nome_igual,automatica,
+ENGENHEIRO JOSE CELINO FILHO,11,1379,Rua Engenheiro José Celino Filho,nome_igual,automatica,
+ESTELITA CRUZ,11,772,Rua Estelita Cruz,nome_igual,automatica,
+IRINEU JOFFILY,11,1104,Rua Irineu Jofili,decisao,aceita,Grafia
+JOAO DA SILVA PIMENTEL,11,1212,Rua João da Silva Pimentel,nome_igual,automatica,
+MONTEVIDEU,11,2026,Rua Montevidéu,nome_igual,automatica,
+OLEGARIO MACIEL,11,2089,Rua Olegário Maciel,nome_igual,automatica,
+PAPA JOAO XXIII,11,2140,Rua Papa João Vinte e Três,decisao,aceita,Número por extenso
+PEDRO DA COSTA AGRA,11,2190,Rua Pedro da Costa Cunha,decisao,a_conferir,"3 de 3 coordenadas caem nela; Rua Doutor Agra fica a 2,9 km"
+VICENTE GOMES DE ALMEIDA,11,2741,Rua Vicente Gomes Almeida,nome_igual,automatica,
+VIDAL DE NEGREIROS,11,2745,Rua Vidal de Negreiros,nome_igual,automatica,
+CAPITAO JOAO ALVES DE LIRA,10,420,Rua Capitão João Alves de Lira,nome_igual,automatica,
+DOUTOR JOAO TAVARES,10,1274,Rua Doutor João Tavares,nome_igual,automatica,
+EDUARDO DE OLIVEIRA LOBO,10,699,Rua Eduardo Oliveira Lobo,nome_igual,automatica,
+JOSE DE ALENCAR,10,1393,Rua José de Alencar,nome_igual,automatica,
+RIO DE JANEIRO,10,2355,Rua Rio de Janeiro,nome_igual,automatica,
+VEREADOR BENEDITO MOTA,10,2729,Rua Vereador Benedito Mota,nome_igual,automatica,
+AFONSO CAMPOS,9,55,Rua Afonso Campos,nome_igual,automatica,
+DOUTOR FRANCISCO PINTO,9,910,Rua Doutor Francisco Pinto de Oliveira,decisao,a_conferir,"2 de 4 coordenadas caem nela; Rua Francisco Pereira Pinto fica a 5,4 km"
+INDIOS CARIRIS,9,1085,Rua Índios Cariris,nome_igual,automatica,
+JOSE MOISES MEDEIROS NETO,9,1493,Rua José Moisés de Medeiros Neto,nome_igual,automatica,
+MANOEL JOAQUIM RIBEIRO,9,1788,Rua Manoel Joaquim Ribeiro,nome_igual,automatica,
+SALVINO DE OLIVEIRA NETO,9,2416,Rua Salvino de Oliveira Neto,nome_igual,automatica,
+TAVARES CAVALCANTE,9,2637,Rua Tavares Cavalcante,nome_igual,automatica,
+ALCA LESTE,8,1636,Alça Leste,nome_igual,automatica,
+BARAO RIO BRANCO,8,2354,Avenida Rio Branco,nome_igual,automatica,
+BENJAMIN CONSTANT,8,373,Rua Benjamim Constant,decisao,aceita,Grafia
+DAS UMBURANAS,8,604,Rua das Umburanas,nome_igual,automatica,
+MARQUES DO HERVAL,8,1970,Rua Marquês do Herval,nome_igual,automatica,
+PETROPOLIS,8,2224,Rua Petrópolis,nome_igual,automatica,
+PORTUGAL,8,2239,Avenida Portugal,nome_igual,automatica,
+PROFESSOR CARLOS FRANCISCO MEDEIROS DE ALMEIDA,8,433,Rua Professor Carlos Francisco Medeiros de Almeida,nome_igual,automatica,
+SANTA CLARA,8,2426,Avenida Santa Clara,nome_igual,automatica,
+SARGENTO EDSON SALES,8,2486,Rua Sargento Edson Sales,nome_igual,automatica,
+SEBASTIAO MARTINS DE OLIVEIRA,8,2507,Rua Sebastião Martins Oliveira,nome_igual,automatica,
+VINTE E QUATRO DE MAIO,8,2761,Rua Vinte e Quatro de Maio,nome_igual,automatica,
+AMARO COUTINHO,7,133,Rua Amaro Coutinho,nome_igual,automatica,
+BR 104,7,,,sem_rua_no_mapa,,
+CAICO,7,394,Rua Caicó,nome_igual,automatica,
+CORONEL JOAO LOURENCO PORTO,7,1234,Rua João Loureiro Porto,decisao,a_conferir,Sobrenome diferente; a coordenada cai nela
+DASUMBURANAS,7,604,Rua das Umburanas,decisao,aceita,Grafia
+DESEMBARGADOR TRINDADE,7,618,Rua Desembargador Trindade,nome_igual,automatica,
+DOUTOR ACACIO FIGUEIREDO,7,26,Rua Doutor Acácio Figueiredo,nome_igual,automatica,
+ENGENHEIRO SATURNINO DE BRITO FILHO,7,2489,Rua Satumino de Brito,decisao,aceita,Grafia; coordenadas caem nela
+ESPIRITO SANTO,7,768,Rua Espírito Santo,nome_igual,automatica,
+LINO GOMES DA SILVA,7,1652,Rua Lino Gomes da Silva,nome_igual,automatica,
+MARIA JOSE BEZERRA DE CARVALHO,7,1927,Rua Maria José Bezerra de Carvalho,nome_igual,automatica,
+OSVALDO CRUZ,7,2117,Travessa Oswaldo Cruz,decisao,a_conferir,Só a travessa está no mapa
+RONALDO JOSE DA CUNHA LIMA,7,2382,Avenida Ronaldo José da Cunha Lima,nome_igual,automatica,
+VENANCIO NEIVA,7,2717,Rua Venâncio Neiva,nome_igual,automatica,
+ANTONIO ALVES DE LIMA,6,179,Avenida Antônio Alves de Lima,nome_igual,automatica,
+ANTONIO JOSE SANTIAGO,6,237,Rua António José Santiago,nome_igual,automatica,
+BARAO DO ABIAI,6,345,Rua Barão do Abiaí,nome_igual,automatica,
+CANAL,6,402,Avenida Canal,nome_igual,automatica,
+CARDOSO VIEIRA,6,425,Rua Cardoso Vieira,nome_igual,automatica,
+DAS JUREMAS,6,597,Rua das Juremas,nome_igual,automatica,
+FELIX ARAUJO,6,826,Rua Félix Araújo,nome_igual,automatica,
+FRANCISCO ERNESTO DO REGO,6,887,Rua Francisco Ernesto do Rego,nome_igual,automatica,
+JOSINO AGRA,6,1590,Rua Josino Agra,nome_igual,automatica,
+MACIEL PINHEIRO,6,1714,Rua Maciel Pinheiro,nome_igual,automatica,
+MANOEL ELIAS DE CASTRO,6,1764,Rua Manoel Elias de Castro,nome_igual,automatica,
+MANOEL SERGIO DE OLIVEIRA,6,1816,Rua Manoel Sérgio de Oliveira,nome_igual,automatica,
+MEM DE SA,6,1992,Rua Men de Sa,decisao,aceita,Grafia
+PEREGRINO DE CARVALHO,6,2217,Rua Peregrino de Carvalho,nome_igual,automatica,
+SANTA RITA,6,2437,Rua Santa Rita,nome_igual,automatica,
+27 DE JULHO,5,2763,Avenida 27 de Julho,nome_igual,automatica,
+ANTONIO JOAQUIM DE CARVALHO,5,233,Rua Antônio Joaquim de Carvalho,nome_igual,automatica,
+CAPITAO ADEMAR DE MAIA PAIVA,5,415,Rua Capitão Ademar Maia Paiva,nome_igual,automatica,
+CARMELITA SILVA ARAUJO,5,437,Rua Carmelita Silva Araújo,nome_igual,automatica,
+DEPUTADO LUIZ DE BARROS,5,1690,Rua Deputado Luiz de Barros,nome_igual,automatica,
+DOUTOR PAULO ACACIO GALVAO,5,2167,Rua Doutor Paulo Acácio Galvão,nome_igual,automatica,
+FELIX CAROLINO BARBOSA,5,827,Rua Félix Caroilino Barbosa,decisao,aceita,Grafia
+FRANKLIN ARAUJO,5,921,Rua Franklin Araújo,nome_igual,automatica,
+IRMA ZULEIDE PORTO,5,1108,Rua Irmã Zuleide Porto,nome_igual,automatica,
+JOAO MACHADO,5,1238,Rua João Machado,nome_igual,automatica,
+JOSE ALVES DO NASCIMENTO,5,1334,Rua José Alves do Nascimento,nome_igual,automatica,
+JOSE ELPIDIO DA COSTA MONTEIRO,5,1412,Rua José Elpídio da Costa Monteiro,nome_igual,automatica,
+JOSE PAULINO DA ROCHA,5,1509,Rua José Paulino da Rocha,nome_igual,automatica,
+MAMEDE MOISES RAIA,5,1731,Rua Mamede Moisés Raia,nome_igual,automatica,
+MANOEL ALVES DE OLIVEIRA,5,1737,Rua Manoel Alves de Oliveira,nome_igual,automatica,
+MANOEL LEONARDO GOMES,5,1794,Rua Manoel Leonardo Gomes,nome_igual,automatica,
+MARIA DA PENHA DE CASTRO SILVA,5,1873,Rua Maria da Penha Castro da Silva,nome_igual,automatica,
+OLGA AZEVEDO DE OLIVEIRA,5,2091,Rua OlgaAzevedo de Oliveira,decisao,aceita,Grafia
+OSWALDO CRUZ,5,2117,Travessa Oswaldo Cruz,decisao,a_conferir,Só a travessa está no mapa
+PADRE ARISTIDES FERREIRA DA CRUZ,5,287,Rua Padre Aristides Ferreira da Cruz,nome_igual,automatica,
+PB 138,5,,,sem_rua_no_mapa,,
+PEDRO INACIO DINIZ,5,,,sem_rua_no_mapa,,
+PRACA DO TRABALHO,5,645,Praça do Trabalho,nome_igual,automatica,
+PROFESSOR BALBINO,5,340,Rua Professor Balbino,nome_igual,automatica,
+PROFESSOR MAURO LUNA,5,1983,Rua Professor Mauro Luna,nome_igual,automatica,
+SEBASTIANA PEREIRA BRANDAO,5,2494,Travessa Sebastiana Pereira Brandão,decisao,a_conferir,Só a travessa está no mapa
+SEBASTIAO VIEIRA DA SILVA,5,2514,Rua Sebastião Vieira da Silva,nome_igual,automatica,
+ABEL COSTA,4,22,Rua Abel Costa,nome_igual,automatica,
+ALUISIO CAMPOS,4,,,sem_rua_no_mapa,,
+ANTONIO PEREIRA FRUTUOSO,4,255,Rua Antônio Pereira Frutuoso,nome_igual,automatica,
+ANTONIO VIEIRA DA ROCHA,4,273,Rua Antônio Vieira Rocha,nome_igual,automatica,
+ARRUDA CAMARA,4,308,Rua Arruda Câmara,nome_igual,automatica,
+AUGUSTO BORBOREMA,4,322,Rua Augusto Borborema,nome_igual,automatica,
+CAZUZA BARRETO,4,450,Rua Cazuza Barreto,nome_igual,automatica,
+CONEGO PEQUENO,4,518,Rua Cônego Pequeno,nome_igual,automatica,
+DA INDEPENDENCIA,4,572,Rua da Independência,nome_igual,automatica,
+DESEMBARGADOR AZEVEDO,4,615,Rua Desembargador Azevedo,nome_igual,automatica,
+DOUTOR CARLOS AGRA,4,426,Rua Doutor Carlos Agra,nome_igual,automatica,
+DOUTOR SEVERINO RIBEIRO CRUZ,4,2553,Rua Doutor Severino Cruz,decisao,a_conferir,Nome completo
+DUQUE DE CAXIAS,4,683,Rua Duque de Caxias,nome_igual,automatica,
+FLORIANO MENDES FREIRE,4,850,Rua Doutor Floriano Mendes Freire,nome_igual,automatica,
+FRANCISCO ALVES,4,868,Rua Francisco Alves,nome_igual,automatica,
+FREIRA FRANCISCA GUSMAO,4,931,Rua Freira Francisca Gusmão,nome_igual,automatica,
+HENRIQUE DIAS,4,1028,Rua Henrique Dias,nome_igual,automatica,
+ISOLDA BARROS TORQUATO,4,1122,Rua Isolda Barros Torquato,nome_igual,automatica,
+JABOTICABEIRAS,4,596,Rua das Jaboticabeiras,nome_igual,automatica,
+JOANA D'ARC FERREIRA DE ARRUDA,4,1166,Rua Joana D'Arc Ferreira Arruda,nome_igual,automatica,
+JOANA DARC ARRUDA,4,1166,Rua Joana D'Arc Ferreira Arruda,decisao,a_conferir,Nome incompleto
+JOAO LEONCIO,4,,,sem_rua_no_mapa,,
+JOSE ADELINO DE MELO,4,1325,Rua José Adelino de Melo,nome_igual,automatica,
+JOSE DO PATROCINIO,4,1408,Rua José do Patrocínio,nome_igual,automatica,
+JOSE SEBASTIAO DA SILVA,4,1538,Rua José Sebastião da Silva,nome_igual,automatica,
+LEONARDO COSTA VASCONCELOS,4,1631,Rua Leonardo Costa Vasconcelos,nome_igual,automatica,
+LEVI FERREIRA DE CASTRO,4,1637,Rua Levi Ferreira de Castro,nome_igual,automatica,
+LUIS MOTA,4,1697,Rua Luiz Mota,decisao,aceita,Grafia
+LUIS SODRE FILHO,4,1681,Rua Luís Sodré Filho,nome_igual,automatica,
+MARCELINO PEREIRA DA ROCHA,4,1831,Rua Marcelino Pereira da Rocha,nome_igual,automatica,
+MARIA DE LOURDES CRISPIM DE LIMA,4,1890,Rua Maria de Lourdes Crispim de Lima,nome_igual,automatica,
+MARIA MINERVINA DE FIGUEIREDO,4,1940,Rua Maria Minervina de Figueiredo,nome_igual,automatica,
+MARINHEIRA AGRA,4,1961,Rua Marinheira Agra,nome_igual,automatica,
+MINISTRO ALCIDES CARNEIRO,4,2004,Avenida Ministro Alcides Carneiro,nome_igual,automatica,
+POETA AUGUSTO DOS ANJOS,4,325,Rua Augusto dos Anjos,decisao,aceita,Título
+PRACA POETA AUGUSTO DOS ANJOS,4,,,sem_rua_no_mapa,,
+PREFEITO FRANCISCO CAMILO,4,881,Travessa Prefeito Francisco Camilo,decisao,a_conferir,Só a travessa está no mapa
+PROFESSOR LUIZ GIL,4,1694,Rua Professor Luiz Gil,nome_igual,automatica,
+TIBERIO GRACO PEREIRA DE SA,4,2665,Rua Tibério Graco Pereira de Sá,nome_igual,automatica,
+ALCIDES CARNEIRO,3,2004,Avenida Ministro Alcides Carneiro,decisao,aceita,Título
+ALZIRA DE FIGUEIREDO,3,125,Rua Alzira Figueiredo,nome_igual,automatica,
+AMAURY ARAUJO DE VASCONCELOS,3,135,Rua Amaury Araújo de Vasconcelos,nome_igual,automatica,
+AMAZONAS,3,137,Avenida Amazonas,nome_igual,automatica,
+APOLONIA AMORIM,3,276,Rua Apolônia Amorim,nome_igual,automatica,
+APRIGIO FERREIRA LEITE,3,,,sem_rua_no_mapa,,
+CAJAZEIRAS,3,,,sem_rua_no_mapa,,
+CARLOS ALBERTO DE SOUSA,3,,,sem_rua_no_mapa,,"A mais parecida é Rua Sousa, sem relação além do sobrenome"
+CARLOS ALBERTO SOUZA,3,427,Rua Carlos Alberto de Souza,nome_igual,automatica,
+CORONEL EUFRASIO CAMARA,3,530,Rua Coronel Eufrasio Camara,nome_igual,automatica,
+DA REPUBLICA,3,575,Rua da República,nome_igual,automatica,
+DAS BARAUNAS,3,346,Rua Baraúnas,nome_igual,automatica,
+DAS NACOES,3,600,Avenida das Nações,nome_igual,automatica,
+DOUTOR RAIMUNDO MAIA DE OLIVEIRA,3,2312,Rua Doutor Raimundo Maia de Oliveira,nome_igual,automatica,
+ENFERMEIRA MARIA DE LOURDES SILVA,3,1894,Rua Enfermeira Maria de Lourdes Silva,nome_igual,automatica,
+EPAMINONDAS MACAXEIRA,3,748,Rua Epaminondas Macaxeira,nome_igual,automatica,
+ESTACIO DE SA,3,769,Rua Estácio de Sá,nome_igual,automatica,
+FRANCISCO AFONSO DE ALBUQUERQUE,3,865,Travessa Francisco Afonso Albuquerque,decisao,a_conferir,2 de 3 coordenadas caem nela
+HUGO ANDRADE AMORIM,3,1058,Rua Hugo Andrade Amorim,nome_igual,automatica,
+INALDA MEIRA GAYOSO,3,1082,Rua Inalda Meira Gayoso,nome_igual,automatica,
+INDIO PIRAGIBE,3,1084,Rua Índio Piragibe,nome_igual,automatica,
+JOAO ALVES DE OLIVEIRA,3,1178,Rua João Alves de Oliveira,nome_igual,automatica,
+JOAO JOVIANO DE MEDEIROS,3,,,sem_rua_no_mapa,,
+JOAO VIANA AMORIM GUEDES,3,1278,Rua João Viana Amorim Guedes,nome_igual,automatica,
+JOAQUIM AMORIM JR,3,1287,Rua Joaquim Amorim Júnior,decisao,aceita,Abreviação
+JOSE AGOSTINHO DO NASCIMENTO,3,1328,Rua José Agostinho do Nascimento,nome_igual,automatica,
+JOSE AUGUSTO TRINDADE,3,1352,Rua José Augusto Trindade,nome_igual,automatica,
+JOSE BRANCO RIBEIRO,3,1362,Rua José Branco Ribeiro,nome_igual,automatica,
+JOSE HILDON BOA VENTURA,3,1458,Rua José Hildon Boa Ventura,nome_igual,automatica,
+JOSE HILDON BOAVENTURA,3,1459,Rua José Hildon Boaventura,nome_igual,automatica,
+JOSE SILVESTRE SOARES,3,1541,Rua José Silvestre Soares,nome_igual,automatica,
+MANOEL CARDOSO PALHANO,3,1749,Rua Manoel Cardoso Palhano,nome_igual,automatica,
+MANOEL FRANCISCO MENDES,3,1775,Rua Manoel Francisco Mendes,nome_igual,automatica,
+MARCILIO DIAS,3,1832,Rua Marcílio Dias,nome_igual,automatica,
+MARECHAL DEODORO DA FONSECA,3,613,Rua Marechal Deodoro da Fonseca,nome_igual,automatica,
+MINAS GERAIS,3,2003,Rua Minas Gerais,nome_igual,automatica,
+NAZINHA GOES ALBUQUERQUE,3,2042,Rua Nazinha Goes de Albuquerque,nome_igual,automatica,
+OTACILIO DE ALBUQUERQUE,3,2118,Rua Otacílio Albuquerque,nome_igual,automatica,
+PADEIRO ANTONIO ALVES DE MELO,3,2134,Rua Padeiro Antonio Alves de Melo,nome_igual,automatica,
+PARANA,3,2149,Rua Paraná,nome_igual,automatica,
+PROBO CAMARA,3,2249,Rua Probo Câmara,nome_igual,automatica,
+PROFESSOR JOAO RODRIGUES,3,1263,Rua Professor João Rodrigues,nome_igual,automatica,
+PROFESSORA LENIER SUCUPIRA MEIRA DE ALMEIDA,3,1626,Rua Lenier Sucupira Meira de Almeida,nome_igual,automatica,
+PRUDENTE DE MORAES,3,2285,Rua Prudente de Morais,decisao,aceita,Grafia
+ROSA GONZAGA DE LUNA,3,2389,Rua Rosa Gonzaga de Luna,nome_igual,automatica,
+RUI BARBOSA,3,2405,Rua Rui Barbosa,nome_igual,automatica,
+SANTA CATARINA,3,2424,Rua Santa Catarina,nome_igual,automatica,
+SANTA FILOMENA,3,2428,Rua Santa Filomena,nome_igual,automatica,
+SAO JOAO,3,2464,Rua São João,nome_igual,automatica,
+SAO LUCAS,3,2471,Rua São Lucas,nome_igual,automatica,
+SEVERINO PEREIRA RODRIGUES,3,2581,Rua Severino Pereira Rodrigues,nome_igual,automatica,
+SEVERINO TRINDADE,3,2592,Rua Severino Trindade,nome_igual,automatica,
+VENEZUELA,3,2721,Travessa Venezuela,decisao,aceita,Coordenadas dos sinistros caem na via do mapa
+VEREADOR MANOEL UCHOA,3,2734,Rua Vereador Manoel Uchoa,nome_igual,automatica,
+VIGOLVINO VANDERLEI,3,2749,Avenida Vigolvino Wanderley,decisao,aceita,Grafia
+ACRE,2,30,Rua Acre,nome_igual,automatica,
+ADEMAR VELOSO DA SILVEIRA,2,41,Rua Ademar Veloso Silveira,nome_igual,automatica,
+ADERALDO VASCONCELOS DINIZ,2,44,Rua Aderaldo Vasconcelos Diniz,nome_igual,automatica,
+ADO SOBRINHO,2,,,sem_rua_no_mapa,,
+AGRIPINO DINIZ,2,69,Rua Agripino Diniz,nome_igual,automatica,
+ALCIDES AVELINO DE MEDEIROS,2,89,Rua Alcides Avelino de Medeiros,nome_igual,automatica,
+ALICE ARAUJO CRUZ,2,100,Rua Alice Araújo Cruz,nome_igual,automatica,
+ALMIRANTE TAMANDARE,2,111,Rua Almirante Tamandaré,nome_igual,automatica,
+AMELIA MARIA DO CARMO,2,,,sem_rua_no_mapa,,
+ANA VILAR,2,163,Rua Ana Vilar,nome_igual,automatica,
+ANALIA RIBEIRO DIAS,2,165,Rua Analia Ribeiro Dias,nome_igual,automatica,
+ANTONIO CAMPOS,2,203,Rua Antônio Campos,nome_igual,automatica,
+ANTONIO DE CARVALHO SOUSA,2,208,Rua Prefeito Antônio Carvalho de Souza,decisao,aceita,Grafia
+ANTONIO VILARIM,2,274,Rua Antônio Vilarim,nome_igual,automatica,
+ARATUBA,2,280,Rua Aratuba,nome_igual,automatica,
+ARGEMIRO CARNEIRO DA SILVA,2,283,Rua Argemiro Carneiro da Silva,nome_igual,automatica,
+BACHAREL AFONSO HENRIQUE CALCANTE,2,337,Rua Bacharel Afonso Henrique Cavalcante,decisao,aceita,Grafia
+BELTRANDO DE FARIAS CASTRO,2,362,Rua Beltrano Farias de Castro,decisao,aceita,Grafia
+BENTO VIANA,2,374,Rua Bento Viana,nome_igual,automatica,
+BODOCONGO,2,379,Avenida Bodocongo,nome_igual,automatica,
+BRASIL,2,383,Avenida Brasil,nome_igual,automatica,
+CAPITAO ALDANO,2,418,Rua Capitão Aldano,nome_igual,automatica,
+CAPITAO DOMINGOS CARIRIS,2,419,Rua Capitão Domingos Cariri,decisao,aceita,Grafia
+CLAUDINO CESAR DE CASTRO,2,479,Rua Claudino Cesar de Castro,nome_igual,automatica,
+CLEMENTINO SIQUEIRA,2,493,Rua Clementino Siqueira,nome_igual,automatica,
+COMPLEXO ALUISIO CAMPOS,2,,,sem_rua_no_mapa,,
+COMPOSITOR NOEL ROSA,2,509,Rua Compositor Noel Rosa,nome_igual,automatica,
+CONDE DE MONTE CRISTO,2,514,Rua Conde de Monte Cristo,nome_igual,automatica,
+CONSELHEIRO PAULO ARAUJO SOARES,2,2169,Rua Conselheiro Paulo Araújo Soares,nome_igual,automatica,
+DA CONCEICAO,2,,,sem_rua_no_mapa,,"Rua Antônio Maria da Conceição fica a 7,8 km da coordenada"
+DAMIAO JOSE RODRIGUES,2,580,Rua Damião José Rodrigues,nome_igual,automatica,
+DAS JABUTICABEIRAS,2,668,Rua dos Jabuticabeiras,nome_igual,automatica,
+DEPUTADO ALVARO GAUDENCIO,2,120,Rua Alvaro Gaudêncio de Sousa,decisao,a_conferir,Nome incompleto
+DEPUTADO NORBERTO LEAL,2,2065,Rua Noberto Leal,decisao,aceita,Grafia
+DESEMBARGADOR ARQUIMEDES SOUTO MAIOR,2,614,Rua Desembargador Arquimedes Souto Maior,nome_igual,automatica,
+DESEMBARGADOR DOUTOR MIGUEL LEVINO DE OLIVEIRA RAMOS,2,,,sem_rua_no_mapa,,
+DO JUA,2,639,Travessa do Jua,decisao,a_conferir,Só a travessa está no mapa
+DOS UMBUZEIROS,2,2691,Rua Umbuzeiro,decisao,a_conferir,Plural
+DOUTOR ANTONIO TELHA,2,267,Rua Doutor Antônio Telha,nome_igual,automatica,
+DOUTOR ANTONIO VENTURA FILHO,2,270,Rua Doutor Antônio Ventura Filho,nome_igual,automatica,
+DOUTOR FRANCISCO BRASILEIRO,2,878,Rua Doutor Francisco Brasileiro,nome_igual,automatica,
+DOUTOR FRANCISCO PINTO DE OLIVEIRA,2,910,Rua Doutor Francisco Pinto de Oliveira,nome_igual,automatica,
+ELIAS AFORA,2,708,Rua Elias Afora,nome_igual,automatica,
+EMILIANO ROSENDO DA SILVA,2,737,Rua Emiliano Rosendo Silva,nome_igual,automatica,
+ENFERMEIRA MARIA DE LURDES SILVA,2,1894,Rua Enfermeira Maria de Lourdes Silva,decisao,aceita,Grafia
+EVARISTO PEREIRA DA COSTA,2,804,Rua Evaristo Pereira Costa,nome_igual,automatica,
+FRANCINETE DINIZ,2,,,sem_rua_no_mapa,,
+FRANCISCO MARIA DE OLIVEIRA,2,898,Rua Francisco Maria de Oliveira,nome_igual,automatica,
+FREI CANECA,2,922,Rua Frei Caneca,nome_igual,automatica,
+GALANTE,2,,,sem_rua_no_mapa,,
+GILBERTO PEREIRA,2,980,Rua Gilberto Pereira,nome_igual,automatica,
+GOVERNADOR FLAVIO RIBEIRO COUTINHO,2,1006,Rua Governador Flavio Ribeiro Coutinho,nome_igual,automatica,
+HENRIQUE MARTINS DE OLIVEIRA,2,1030,Rua Henrique Martins de Oliveira,nome_igual,automatica,
+HUMBERTO BATISTA LIMA,2,1060,Rua Humberto Batista,decisao,a_conferir,"A coordenada cai nela; Rua Humberto fica a 1,6 km"
+ISABEL BARBOSA DE ARAUJO,2,1113,Rua Isabel P Araujo,decisao,a_conferir,Sobrenome do meio diferente
+ISOLDA BARROS TORQUARTO,2,1122,Rua Isolda Barros Torquato,decisao,aceita,Grafia
+JAIME RODRIGUES DE MELO,2,1142,Rua Jaime Rodrigues de Melo,nome_igual,automatica,
+JOANA D'ARC ARRUDA,2,1166,Rua Joana D'Arc Ferreira Arruda,decisao,a_conferir,Nome incompleto
+JOAO ALVES DE ALMEIDA,2,1177,Travessa João Alves de Almeida,decisao,a_conferir,Só a travessa está no mapa
+JOAO AMORIM FILHO,2,,,sem_rua_no_mapa,,
+JOAO AMORIM GUEDES,2,1182,Rua João Amorim Guedes,nome_igual,automatica,
+JOSE AUGUSTO RIBEIRO,2,1351,Rua José Augusto Ribeiro,nome_igual,automatica,
+JOSE DE BRITO LIRA,2,1364,Rua José Brito Lira,nome_igual,automatica,
+JOSE FERREIRA DA SILVA,2,1425,Rua Prefeito José Ferreira da Silva,nome_igual,automatica,
+JOSE FIRMINO DA SILVA,2,1428,Rua José Firmino da Silva,nome_igual,automatica,
+JOSE MOTA,2,1498,Rua José Mota,nome_igual,automatica,
+JOSE ROBERTO DE SOUZA,2,1531,Rua José Roberto de Souza,nome_igual,automatica,
+JOSEF SCHAFER,2,1562,Rua Josef Schafer,nome_igual,automatica,
+JUAREZ MACEDO DA SILVA,2,1594,Rua Juarez Macedo da Silva,nome_igual,automatica,
+JUIZ ORLANDO TEJO,2,1597,Rua Juiz Orlando Tejó,nome_igual,automatica,
+JUVINO NEPOMUCENO,2,1611,Rua Juvino Nepomuceno,nome_igual,automatica,
+LENIEL SUCUPIRA M DEAJMEIRA,2,1625,Rua Leniel Sucupira,decisao,aceita,Grafia
+LUIS SOARES,2,1680,Rua Luís Soares,nome_igual,automatica,
+LUIZA BEZERRA MOTTA,2,1705,Rua Luiza Bezerra Motta,nome_igual,automatica,
+LUZINALDA EDITE DE ARAUJO LEITE,2,1709,Rua Luzinaldo Edite de Araújo Leite,decisao,aceita,Grafia
+MAJOR BELMIRO,2,1724,Rua Major Belmiro,nome_igual,automatica,
+MANOEL ALEXANDRINO DE ARAUJO,2,1736,Rua Manoel Alexandrino de Araujo,nome_igual,automatica,
+MANOEL BATISTA,2,1744,Rua Manoel Batista,nome_igual,automatica,
+MANOEL BELO,2,1746,Rua Manoel Belo,nome_igual,automatica,
+MANOEL DAVID DE ARRUDA,2,1754,Rua Manoel David de Arruda,nome_igual,automatica,
+MANOEL PALU,2,1804,Rua Manoel Palú,nome_igual,automatica,
+MANOEL SALES,2,1814,Rua Manoel Sales,nome_igual,automatica,
+MANOEL UCHO,2,2734,Rua Vereador Manoel Uchoa,decisao,aceita,Grafia
+MANOELUCHOA,2,2734,Rua Vereador Manoel Uchoa,decisao,aceita,Grafia
+MARIA DE LOURDES PEREIRA PINTO,2,1893,Rua Maria de Lourdes Pereira Pinto,nome_igual,automatica,
+MARIA DE LOURDES SILVA,2,,,sem_rua_no_mapa,,
+MARIA DE SOUZA RIBEIRO,2,1953,Rua Maria Souza Ribeiro,nome_igual,automatica,
+MARIA DO CARMO DE OLIVEIRA,2,1897,Rua Maria do Carmo de Oliveira,nome_igual,automatica,
+MARIA DO SOCORRO FARIAS,2,1951,Rua Maria Socorro Farias,nome_igual,automatica,
+MARIA GOMES CARNEIRO,2,1919,Rua Maria Gomes Carneiro,nome_igual,automatica,
+MARIA PORTO DE FARIAS,2,1947,Rua Maria Porto de Farias,nome_igual,automatica,
+MARISA PEREIRA FERNANDES,2,1967,Rua Marisa Pereira Fernandes,nome_igual,automatica,
+MARTINS JUNIOR,2,1975,Rua Martins Junior,nome_igual,automatica,
+MAXIMIANO MACHADO,2,1987,Rua Maximiano Machado,nome_igual,automatica,
+MONSENHOR INACIO,2,2023,Rua Monsenhor Inácio,nome_igual,automatica,
+OLEGARIO DE AZEVEDO,2,2088,Rua Olegario Azevedo,nome_igual,automatica,
+PALESTINA,2,2136,Rua Palestina,nome_igual,automatica,
+PEDRO AMERICO,2,2181,Rua Pedro Américo,nome_igual,automatica,
+PEDRO MARRECO,2,2206,Rua Pedro Marreco,nome_igual,automatica,
+PEDRO OTAVIO,2,,,sem_rua_no_mapa,,
+PROFESSOR LUIS GIL,2,1694,Rua Professor Luiz Gil,decisao,aceita,Grafia
+REGINALDO CAVALCANTE PEREIRA,2,,,sem_rua_no_mapa,,
+RIACHUELO,2,2348,Rua Riachuelo,nome_igual,automatica,
+RICARDO CAVALCANTE DE ALBUQUERQUE,2,2350,Rua Ricardo Cavalcante Albuquerque,nome_igual,automatica,
+RIO GRANDE DO SUL,2,2357,Rua Rio Grande do Sul,nome_igual,automatica,
+RONALDO CUNHA LIMA,2,2381,Rua Ronaldo Cunha Lima,nome_igual,automatica,
+SAMUEL ARAUJO DINIZ,2,2418,Rua Samuel Araujo Diniz,nome_igual,automatica,
+SANTA CECILIA,2,2425,Rua Santa Cecília,nome_igual,automatica,
+SANTA ROSA,2,2438,Rua Santa Rosa,nome_igual,automatica,
+SAO MALAQUIAS,2,2477,Rua São Malaquias,nome_igual,automatica,
+SAO RAFAEL,2,2482,Rua São Rafael,nome_igual,automatica,
+SEMEAO LEAL,2,,,sem_rua_no_mapa,,A mais parecida é Rua Senador Leal; não está claro se é a mesma pessoa
+SEVERINA MONTEIRO VIANA,2,2577,Rua Severino Monteiro Viana,decisao,aceita,Grafia
+SIMAO BOLIVAR,2,2604,Rua Simão Bolivar,nome_igual,automatica,
+SOLON DE LUCENA,2,2620,Rua Solón de Lucena,nome_igual,automatica,
+TOMAS DE SOUSA,2,,,sem_rua_no_mapa,,
+TOME DE SOUZA,2,2675,Rua Tomé de Souza,nome_igual,automatica,
+VEREADOR BENEDITO BEZERRA MOTA,2,2729,Rua Vereador Benedito Mota,decisao,aceita,Nome completo
+VEREADOR JOSE TARGINO,2,2731,Rua Vereador José Targino,nome_igual,automatica,
+VICOSA,2,2744,Rua Vicosa,nome_igual,automatica,
+VIG CALIXTO,2,2747,Rua Vigário Calixto,decisao,aceita,Abreviação
+XIQUE XIQUE,2,2787,Rua Xique Xique,nome_igual,automatica,
+24 DE MAIO,1,11,Rua 24 de Maio,nome_igual,automatica,
+A REPUBLICA,1,575,Rua da República,decisao,aceita,Grafia
+ABDIAS DA SILVA CAMPOS,1,17,Rua Abdias da Silva Campos,nome_igual,automatica,
+ABDON NAPPY,1,21,Rua Abdon Nappy,nome_igual,automatica,
+ABSALAO EMERENCIANO,1,24,Rua Absalão Emerecindo,decisao,a_conferir,Grafia
+ADAUTO TRAVASSOS DE MOURA,1,37,Rua Adauto Travassos de Moura,nome_igual,automatica,
+ADIEL VALDIVINO,1,46,Rua Adiel Valdivino,nome_igual,automatica,
+AFONSO HENRIQUE CAVALCANTE,1,337,Rua Bacharel Afonso Henrique Cavalcante,decisao,aceita,Título
+ALAIDE DE ARAUJO MEDEIROS,1,77,Rua Alaíde Medeiros,decisao,aceita,Nome incompleto
+ALFREDO CAVALCANTE CARVALHO,1,96,Rua Alfredo Cavalcante Carvalho,nome_igual,automatica,
+ALMEIDA BARRETO RUA DA REPUBLICA,1,107,Avenida Professor Almeida Barreto,decisao,aceita,Primeira rua citada
+ALUISIO SALVIANO DE FARIAS,1,118,Rua Aluzio Silviano de Farias,decisao,aceita,Grafia; a coordenada cai nela
+ALZIRA GUEDES PINHEIRO,1,126,Rua Alzira Guedes Pinheiro,nome_igual,automatica,
+AMERICO CARNEIRO,1,147,Rua Americo Carneiro,nome_igual,automatica,
+ANA ALMEIDA DE CASTRO,1,152,Rua Ana Almeida de Castro,nome_igual,automatica,
+ANA LUCIA PORTO DA SILVA,1,158,Rua Ana Lucia Porto da Silva,nome_igual,automatica,
+ANIBAL FERREIRA,1,526,Rua Coronel Aníbal Ferreira,nome_igual,automatica,
+ANTONIETA AMORIM DE SOUZA,1,175,Rua Antonieta Amorim Souza,nome_igual,automatica,
+ANTONIETA CAVALCANTE,1,173,Rua Antonela Cavalcante,decisao,aceita,A coordenada cai nela
+ANTONIETA CAVALCANTI,1,173,Rua Antonela Cavalcante,decisao,aceita,Mesma rua do registro anterior
+ANTONIETA DE ARAUJO LUCENA,1,176,Rua Antônieta de Araújo Lucena,nome_igual,automatica,
+ANTONIO BARBOSA DE MEDEIROS,1,191,Rua Antônio Barbosa Medeiros,nome_igual,automatica,
+ANTONIO BARROS MAGALHAES,1,,,sem_rua_no_mapa,,
+ANTONIO CAVALCANTE,1,210,Rua Antônio Cavalcante,nome_igual,automatica,
+ANTONIO CIRILO GOMES,1,212,Rua Antônio Cirilo Gomes,nome_igual,automatica,
+ANTONIO QUIRINO DE MELO,1,258,Rua Antônio Quirino de Melo,nome_igual,automatica,
+ANTONIO SOARES FILHO,1,262,Rua Antônio Soares Filho,nome_igual,automatica,
+ANTONIO VICENTE,1,271,Rua Antônio Vicente,nome_igual,automatica,
+ANTONIO VIRGILIO BRASILEIRO,1,,,sem_rua_no_mapa,,
+APRIGIO VELOSO DA SILVEIRA,1,279,Travessa Aprigio Veloso,decisao,a_conferir,Nome completo da mesma avenida
+ARCO METROPOLITANO,1,281,Arco Metropolitano de Campina Grande,decisao,aceita,Nome incompleto
+ARISTIDES LOBO,1,288,Rua Aristides Lobo,nome_igual,automatica,
+ARNOBIO PEREIRA DE ARAUJO FILHO,1,301,Rua Arnóbio Pereira de Araújo Filho,nome_igual,automatica,
+ASCENDINO TOSCANO DE BRITO,1,316,Rua Ascendino Toscano Brito,nome_igual,automatica,
+AUDERICO PESSOA DE OLIVEIRA,1,92,Rua Alderico Pessoa de Oliveira,decisao,aceita,Grafia
+AUGUSTO DOS ANJOS,1,325,Rua Augusto dos Anjos,nome_igual,automatica,
+AUGUSTO FERREIRA RAMOS,1,,,sem_rua_no_mapa,,
+AUTA LEITE,1,336,Rua Auta Leite,nome_igual,automatica,
+BANDEIRA,1,564,Praça da Bandeira,decisao,aceita,Mesmo local
+BARTOLOMEU DE GUSMAO,1,347,Rua Bartolomeu de Gusmão,nome_igual,automatica,
+BELO MONTE,1,361,Rua Belo Monte,nome_igual,automatica,
+BELTRANO DE FARIAS,1,362,Rua Beltrano Farias de Castro,decisao,aceita,Nome incompleto
+BENEDITO GOMES DE SOUZA,1,364,Rua Benedito Gomes de Souza,nome_igual,automatica,
+BONIFACIO GOMES DE ARAUJO,1,382,Rua Bonifacio Gomes Araujo,nome_igual,automatica,
+BRASILINA GERVASIA,1,384,Rua Brasiliana Gervasio Castro,decisao,a_conferir,Nome incompleto
+BRAULIO ARAUJO DE GUSMAO,1,385,Rua Bráulio Araújo Gusmão,nome_igual,automatica,
+BRG EDUARDO GOMES,1,387,Rua Brigadeiro Eduardo Gomes,decisao,aceita,Abreviação
+BRUXELAS,1,390,Rua Bruxelas,nome_igual,automatica,
+CANAL DA RAMADINHA 2,1,,,sem_rua_no_mapa,,"A mais parecida é Rua 2, outro local"
+CAPITAO ADEMAR PAIVA,1,416,Rua Capitão Ademar Paiva,nome_igual,automatica,
+CARLOS ANTONIO DA COSTA,1,,,sem_rua_no_mapa,,
+CARLOS CHAGAS,1,430,Rua Carlos Chagas,nome_igual,automatica,
+CARNEIRO DA CUNHA,1,441,Rua Carneiro da Cunha,nome_igual,automatica,
+CASEMIRO DE ABREU,1,444,Rua Cassemiro de Abreu,decisao,aceita,Grafia
+CAVALCANTE ARRUDA,1,1205,Rua Senador João Cavalcante Arruda,decisao,aceita,Nome incompleto
+CECILIA NUNES DE OLIVEIRA,1,454,Travessa Cecilia Nunes de Oliveira,decisao,a_conferir,Só a travessa está no mapa
+CELINA QUIRINO,1,458,Rua Celina Quirino,nome_igual,automatica,
+CEU DO NASCIMENTO BARBOREMA,1,462,Rua Céu do Nascimento Borborema,decisao,aceita,Grafia
+CICERO ALEXANDRINO,1,469,Rua Cicero Alexandrino,nome_igual,automatica,
+CICERO PAULINO ALVES,1,,,sem_rua_no_mapa,,
+CLAUDIO COSTA BARROSO,1,485,Rua Cláudio Costa Barroso,nome_igual,automatica,
+CLAVACIO RODRIGUES VIANA,1,488,Rua Clavaciorodrigues Viana,decisao,aceita,Grafia
+CLEMENTINO PROCOPIO,1,,,sem_rua_no_mapa,,
+COMPOSITOR ROSIL CAVALCANTE,1,510,Rua Compositor Rosil Cavalcante,nome_igual,automatica,
+CONDE BONFIM,1,513,Rua Conde Bonfim,nome_igual,automatica,
+CONDE DEU,1,515,Rua Conde Deu,nome_igual,automatica,
+CONDE D`EU,1,515,Rua Conde Deu,decisao,aceita,Grafia
+CONDOMINIO DO EDIFICIO SOLAR DA PRATA R JOSE DE ALENCAR,1,1393,Rua José de Alencar,decisao,aceita,Rua citada no texto; a coordenada cai nela
+CONGONHAS,1,520,Rua Congonhas,nome_igual,automatica,
+CONSTANCIA FRANCISCAURTIGA,1,522,Rua Constancia Francisco Urtiga,decisao,aceita,Grafia
+CONSUL JOSEPH NOUJUAIN HABIB NACAD,1,1583,Avenida Conselheiro Joseph Noujaim Habib Mouacad,decisao,aceita,Grafia
+CORONEL ANTONIO RODEMBUCER,1,527,Rua Coronel Antônio Rodembuche,decisao,aceita,Grafia
+CORONEL DIAS,1,529,Rua Coronel Dias Novo,decisao,a_conferir,Nome incompleto
+CORONEL JOSE VICENTE,1,536,Rua Coronel José Vicente,nome_igual,automatica,
+CREUZA OLIVEIRA ARRUDA,1,545,Rua Creyza Oliveira Arruda,decisao,aceita,Grafia
+CRISTOVAO COLOMBO,1,554,Rua Cristovão Colombo,nome_igual,automatica,
+CUREMAS,1,558,Rua Curemas,nome_igual,automatica,
+DANIEL LUIZ RODRIGUES,1,582,Rua Daniel Luiz Rodrigues,nome_igual,automatica,
+DAS CASTANHOLAS,1,588,Rua das Castanholas,nome_igual,automatica,
+DELMIRO GOUVEIA,1,608,Rua Delmiro Gouveia,nome_igual,automatica,
+DEMERVAL TRIGUEIRO DO VALE,1,,,sem_rua_no_mapa,,
+DEPUTADO ASCENDINO MOURA,1,315,Rua Deputado Ascendino Moura,nome_igual,automatica,
+DEPUTADO JOSE GALDENCIO,1,1439,Rua Deputado José Gaudencio,decisao,aceita,Grafia
+DEPUTADO RAIMUNDO ASFORA,1,2307,Rua Deputado Raimundo Asfora,nome_igual,automatica,
+DJALMA HERCULANO PORTO,1,630,Rua Doutor Djalma Herculano Porto,nome_igual,automatica,
+DO PROGRESSO,1,640,Rua do Progresso,nome_igual,automatica,
+DOM BOSCO,1,650,Rua Dom Bosco,nome_igual,automatica,
+DOMITILA CABRAL DE CASTRO,1,659,Rua Domitila Cabral Castro,nome_igual,automatica,
+DONA MILDA CREMILDA ALMEIDA DE LUCENA,1,661,Rua Dona Milda Cremilda Almeida de Lucena,nome_igual,automatica,
+DOS AVELOZES,1,664,Rua dos Avelozes,nome_igual,automatica,
+DOS CUMARUS,1,666,Rua dos Cumurus,decisao,aceita,Grafia
+DOS PEREIRAS,1,675,Rua dos Pereiras,nome_igual,automatica,
+DOUTOR CHATEAUBRIAND,1,,,sem_rua_no_mapa,,
+DOUTOR FRANCISCO CELESTINO FILHO,1,882,Rua Doutor Francisco Celestino FIlho,nome_igual,automatica,
+DOUTOR JOAO HONORIO DE MELO,1,1049,Rua Honório de Melo,decisao,aceita,A coordenada cai nela
+DOUTOR JOSE MEDEIROS NETO,1,1493,Rua José Moisés de Medeiros Neto,decisao,aceita,Nome incompleto
+DOUTOR LUIS MARCELINO DE OLIVEIRA,1,1677,Rua Doutor Luis Marcelino Oliveira,nome_igual,automatica,
+DOUTOR PAULO ROBERTO MAYER,1,2176,Rua Doutor Paulo Roberto Mayer,nome_igual,automatica,
+EDGAR BARBOSA COSTA,1,685,Rua Edgar Barbosa Costa,nome_igual,automatica,
+EDGAR VILARIM MEIRA,1,687,Rua Edgar Vilarim Meira,nome_igual,automatica,
+EDMUNDO PEREIRA DE FARIAS,1,,,sem_rua_no_mapa,,
+EDUARDO FERREIRA RAMOS,1,697,Rua Eduardo Ferreira Ramos,nome_igual,automatica,
+EDVIRGENS PEREIRA DE ARAUJO,1,706,Rua Edvirges Pereira de Araujo,decisao,aceita,Grafia
+EDVIRGES PEREIRA DE ARAUJO,1,706,Rua Edvirges Pereira de Araujo,nome_igual,automatica,
+ELIAS ASFORA,1,710,Rua Elias Asfora,nome_igual,automatica,
+ELIZABETE ARRUDA,1,722,Rua Elizabeth Arruda,decisao,aceita,Grafia
+ENGENHEIRO SATURNINO DE BRITO,1,2489,Rua Satumino de Brito,decisao,aceita,Grafia
+ENTRADA DO ALUISIO CAMPOS,1,,,sem_rua_no_mapa,,
+ERNANI LAURITZEN,1,759,Rua Prefeito Ernane Lauritzen,decisao,aceita,Grafia
+ESPIRITO SANTO JOAO XXIII,1,,,sem_rua_no_mapa,,
+ESTACIO TAVARES WANDERLEY,1,,,sem_rua_no_mapa,,
+EULALIA QUINTANS MEIRA,1,790,Rua Eulalia Quitans Meira,decisao,aceita,Grafia
+EURIPEDES GOMES DA CRUZ,1,796,Rua Professor Euripedes Gomes da Cruz,nome_igual,automatica,
+FABRICIO DE ANDRADE QUEIROZ,1,818,Rua Fabricio Andrade de Queirós,decisao,aceita,Grafia
+FELIPE CAMARAO,1,824,Rua Felipe Camarão,nome_igual,automatica,
+FELIZARDO SEZEFREDO DE ALMEIDA,1,828,Rua Felizardo Almeida,decisao,aceita,Nome incompleto
+FERNANDO CABRAL,1,,,sem_rua_no_mapa,,
+FERNANDO NORONHA,1,837,Rua Fernando Noronha,nome_igual,automatica,
+FERROVIARIO MOACIR BARBOSA DA VEIGA,1,,,sem_rua_no_mapa,,
+FRANCISCO AFONSO,1,864,Rua Francisco Afonso,nome_igual,automatica,
+FRANCISCO ALVES RAMALHO,1,870,Rua Francisco Alves Ramalho,nome_igual,automatica,
+FRANCISCO BORGES COSTA,1,877,Rua Francisco Borges da Costa,nome_igual,automatica,
+FRANCISCO DE ARAUJO,1,,,sem_rua_no_mapa,,"A mais parecida é Rua João Francisco de Araujo, outra pessoa"
+FRANCISCO PEREIRA,1,907,Rua Francisco Pereira,nome_igual,automatica,
+FRANCISCO ROBERTO,1,915,Rua Francisco Roberto,nome_igual,automatica,
+FRANCISCO ROSA DE FARIAS,1,916,Rua Francisco Rosa Farias,nome_igual,automatica,
+FREI MARTINHO,1,927,Rua Frei Martinho,nome_igual,automatica,
+GENERAL NEWTON ESTILAC LEAL,1,949,Rua General Newton Estilac Real,decisao,aceita,Grafia
+GEOGRAFICO MILTON DE SOUZA,1,,,sem_rua_no_mapa,,
+GEOGRAFO MILTON ALMEIRA DOS SANTOS,1,,,sem_rua_no_mapa,,"A mais parecida é Rua Santos, outro nome"
+GERALDO NOGUEIRA,1,963,Rua Geraldo Nogueira,nome_igual,automatica,
+GERALDO PEREIRA DINIZ,1,965,Rua Geraldo Pereira Diniz,nome_igual,automatica,
+GRISBERT DE OLIVEIRA GONZAGA,1,1010,Rua Grisbert de Oliveira Gonzaga,nome_igual,automatica,
+GUARABIRA,1,1011,Rua Guarabira,nome_igual,automatica,
+GUILHERMINO BARBOSA,1,2197,Rua Pedro Guilhermino Barbosa,decisao,a_conferir,Nome incompleto
+GUTEMBERG UCHOA DE ARAUJO,1,1018,Rua Doutor Gutemberg Uchôa de Araújo,nome_igual,automatica,
+HENRIQUE SALES MONTEIRO,1,1027,Rua Henrique de S Monteiro,decisao,aceita,Abreviação
+HERIMAR CASTRO OLIVEIRA,1,1026,Rua Henrimar Castro de Oliveira,decisao,aceita,Grafia
+HERONIDES DA COSTA CIRNE,1,,,sem_rua_no_mapa,,
+HORACIO BATISTA CARNEIRO,1,1051,Rua Horácio Batista Carneiro,nome_igual,automatica,
+IARA AMARAL,1,1063,Rua Iara Amaral,nome_igual,automatica,
+IDELFONSO AIRES,1,1065,Rua Idelfonso Aires,nome_igual,automatica,
+IGARACU,1,,,sem_rua_no_mapa,,
+INDIO FELIPE CAMARAO,1,824,Rua Felipe Camarão,decisao,aceita,Título
+IRINEU JOFILI,1,1104,Rua Irineu Jofili,nome_igual,automatica,
+ISAAC CATAO,1,1109,Rua Isaac Catão,nome_igual,automatica,
+ISABEL ALEXANDRINO BERNADINO,1,1110,Rua Isabel Alexandre Bernadino,decisao,aceita,Grafia
+IZABEL ALEXANDRINO BERNARDINO,1,1110,Rua Isabel Alexandre Bernadino,decisao,aceita,Grafia
+JAIME BARBOSA DA SILVA,1,1138,Rua Jaime Barbosa da Silva,nome_igual,automatica,
+JAIME PEREIRA COELHO,1,1141,Rua Jaime Pereira Coelho,nome_igual,automatica,
+JEREMIAS SERGIO DE ALMEIDA,1,1156,Rua Jeremias Sergio de Almeida,nome_igual,automatica,
+JERICO,1,1157,Rua Jerico,nome_igual,automatica,
+JO OAQU8M AMORIM JUNIOR,1,1287,Rua Joaquim Amorim Júnior,decisao,aceita,Grafia
+JOAO AMARO DE LIMA,1,1180,Rua João Amaro Lima,nome_igual,automatica,
+JOAO BASILIO SILVA FILHO,1,1189,Rua João Basilio Siva Filho,decisao,aceita,Grafia
+JOAO CABRAL,1,1199,Rua João Cabral,nome_igual,automatica,
+JOAO DA CUNHA LIMA,1,1209,Rua João da Cunha Lima,nome_igual,automatica,
+JOAO FRANCISCO DA MOTA,1,1218,Rua João Francisco da Mota,nome_igual,automatica,
+JOAO GONCALVES LUCENA,1,1236,Rua João Lucena,decisao,a_conferir,Nome incompleto
+JOAO HERIQUE PEREIRA LEITE,1,,,sem_rua_no_mapa,,
+JOAO JOSE DE OLIVEIRA,1,1230,Rua João José de Oliveira,nome_igual,automatica,
+JOAO MARTINS SOBRINHO,1,1242,Rua João Martins Sobrinho,nome_igual,automatica,
+JOAO MAURICIO DE MEDEIROS,1,1243,Rua João Mauricio de Medeiros,nome_igual,automatica,
+JOAO NOBERTO DA SILVA,1,1248,Rua João Noberto Silva,nome_igual,automatica,
+JOAO PEQUENO,1,1256,Rua Doutor João Pequeno,nome_igual,automatica,
+JOAO TAVARES DE BRITO,1,1275,Rua João Tavares de Brito,nome_igual,automatica,
+JOAO WALING,1,1284,Rua João Waling,nome_igual,automatica,
+JOAQUIM GONCALVES,1,,,sem_rua_no_mapa,,
+JOAQUIM GONCALVES LEDO,1,,,sem_rua_no_mapa,,
+JOAQUIM JOSE DO VALE,1,1297,Rua Joaquim José do Vale,nome_igual,automatica,
+JORNALISTA WALTER MENDONCA,1,1322,Rua Jornalista Walter Mendonça,nome_igual,automatica,
+JOSE AMERICO DE ALMEIDA,1,2006,Avenida Ministro José Américo de Almeida,decisao,aceita,Título
+JOSE AMILTON NEVES,1,1454,Rua José Hamilton Neves,decisao,aceita,Grafia
+JOSE ANTONIO DE MOURA,1,1339,Rua José Antônio de Moura,nome_igual,automatica,
+JOSE AUGUSTO BRAYNER,1,1400,Rua José de Augusto Brayner,nome_igual,automatica,
+JOSE BASILIO SILVA FILHO,1,1189,Rua João Basilio Siva Filho,decisao,a_conferir,"Primeiro nome diferente, mesmo bairro"
+JOSE BE GONCALVES LUCENA,1,1445,Rua José Gonçalves Lucena,decisao,aceita,Grafia
+JOSE BERNARDINO,1,1357,Rua José Bernadino,decisao,aceita,Grafia
+JOSE BEZERRA DA SILVA JUNIOR,1,,,sem_rua_no_mapa,,
+JOSE BRAGA LIRA,1,1361,Rua José Braga Lira,nome_igual,automatica,
+JOSE CARLOS TEJO,1,1373,Rua Doutor José Carlos Ramos Tejó,decisao,aceita,Nome incompleto
+JOSE DA GUIA FERREIRA,1,1387,Rua José da Guia Ferreira,nome_igual,automatica,
+JOSE DA SILVA CHAVES,1,1390,Rua José da Silva Chaves,nome_igual,automatica,
+JOSE DANTAS DE AGUIAR,1,1391,Rua José Dantas de Aguiar,nome_igual,automatica,
+JOSE DO O,1,1407,Rua José do O,nome_igual,automatica,
+JOSE EVARISTO BARBOSA,1,1417,Rua José Evaristo Barbosa,nome_igual,automatica,
+JOSE FARIAS DA NOBREGA,1,1420,Rua Professor José Farias da Nóbrega,nome_igual,automatica,
+JOSE FLOR,1,1429,Rua José Flor,nome_igual,automatica,
+JOSE GONCALVES DIAS,1,,,sem_rua_no_mapa,,
+JOSE HAMILTON ALVES,1,1453,Rua José Hamilton Alves,nome_igual,automatica,
+JOSE HILTON BOAVENTURA,1,1459,Rua José Hildon Boaventura,decisao,aceita,Grafia
+JOSE LOPES DE ANDRADE,1,1471,Rua José Lopes de Andrade,nome_igual,automatica,
+JOSE LUIS DE SOUZA,1,1478,Rua José Luiz de Souza,decisao,aceita,Grafia
+JOSE LUIS GUIMARAES,1,1477,Rua José Luís Guimarães,nome_igual,automatica,
+JOSE MARTINS DE ANDRADE,1,1485,Avenida José Martins Andrade,nome_igual,automatica,
+JOSE NOGUEIRA PEREIRA,1,1502,Rua José Nogueira Pereira,nome_igual,automatica,
+JOSE PESSOA DE VASCONCELOS,1,,,sem_rua_no_mapa,,
+JOSE QUIRINO EIBEIRO,1,1527,Rua José Quirino Ribeiro,decisao,aceita,Grafia
+JOSE RODRIGUES DE LIMA,1,1533,Rua José Rodrigues de Lima,nome_igual,automatica,
+JOSE SANTIGO,1,,,sem_rua_no_mapa,,
+JOSE SATIRO NETO,1,,,sem_rua_no_mapa,,
+JOSE SOARES DE OLIVEIRA,1,1543,Rua José Soares de Oliveira,nome_igual,automatica,
+JOSE TAVARES,1,1546,Rua Deputado José Tavares,nome_igual,automatica,
+JOSE ZACARIAS DA SILVA,1,,,sem_rua_no_mapa,,
+JOSEFA ALVES DA SILVA,1,1564,Rua Josefa Alves da Silva,nome_igual,automatica,
+JOSEFA MARIA DE OLIVEIRA,1,1571,Rua Josefa Maria de Oliveira,nome_igual,automatica,
+JOSEFA VIEIRA BARBOSA,1,,,sem_rua_no_mapa,,
+JOSEPH SHAFER,1,1562,Rua Josef Schafer,decisao,aceita,Grafia
+JOSEPH THOMAS,1,,,sem_rua_no_mapa,,
+JOVINO NEPOMUCENO,1,1611,Rua Juvino Nepomuceno,decisao,aceita,Grafia
+JUAREZ COSTA JUNIOR,1,,,sem_rua_no_mapa,,
+JUARY DA COSTA JUNIOR,1,,,sem_rua_no_mapa,,
+JULIA BARRETO DE MELO,1,,,sem_rua_no_mapa,,
+JULIA MACIEL EULALIA,1,,,sem_rua_no_mapa,,
+JULIO GOMES DA SILVA,1,1604,Rua Júlio Gomes da Silva,nome_igual,automatica,
+LEOMAR QUIRINO DE ARAUJO,1,1629,Rua Leonam Quirino de Araujo,decisao,a_conferir,Primeiro nome diferente
+LEONTINA TAVARES DE MACEDO,1,1635,Rua Leontina Tavares de Macedo,nome_igual,automatica,
+LEVI FERREIRA DA COSTA,1,1637,Rua Levi Ferreira de Castro,decisao,a_conferir,"Sobrenome diferente, mesmo bairro"
+LIDIA BATISTA MARQUES,1,1641,Rua Lídia Batista Marquês,nome_igual,automatica,
+LINO GOMES,1,,,sem_rua_no_mapa,,
+LINO GOMES FILHO,1,1653,Rua Lino Gomes Filho,nome_igual,automatica,
+LUIZ DE MELO,1,1672,Rua Luís de Melo,decisao,aceita,Grafia
+LUIZ MOTA,1,1697,Rua Luiz Mota,nome_igual,automatica,
+LUIZ MOTTA,1,1697,Rua Luiz Mota,decisao,aceita,Grafia
+LUIZ SOARES,1,1699,Rua Luiz Soares,nome_igual,automatica,
+LUIZA BEZERRA MOTA,1,1704,Rua Luiza Bezerra Mota,nome_igual,automatica,
+LUIZA GONCALVES PEREIRA,1,1708,Rua Luzia Gonçalves Pereira,decisao,aceita,Grafia; a coordenada cai nela
+LUZIA GONCALVES PEREIRA,1,1708,Rua Luzia Gonçalves Pereira,nome_igual,automatica,
+MANAUS,1,1732,Rua Manaus,nome_igual,automatica,
+MANOEL BARROS DE OLIVEIRA,1,1742,Rua Manoel Barros de Oliveira,nome_igual,automatica,
+MANOEL DA COSTA PALMEIRA,1,1752,Rua Manoel Costa Palmeira,nome_igual,automatica,
+MANOEL DE FREITAS RAMOS,1,1756,Rua Manoel de Freitas Ramos,nome_igual,automatica,
+MANOEL ENEAS FIGUEIREDO FILHO,1,1765,Rua Manoel Enéas Figueiredo Filho,nome_igual,automatica,
+MANOEL EVARISTO DA SILVA,1,,,sem_rua_no_mapa,,
+MANOEL FELICIANO,1,,,sem_rua_no_mapa,,
+MANOEL GOMES TAVEIRA,1,1779,Rua Manoel Gomes Taveira,nome_igual,automatica,
+MANOEL GONCALVES MELO,1,1782,Rua Manoel Gonçalves Melo,nome_igual,automatica,
+MANOEL LOPES DE FIGUEIREDO,1,1796,Rua Manoel Lopes de Figueiredo,nome_igual,automatica,
+MANOEL MOTTA,1,1801,Rua Manoel Mota,decisao,aceita,Grafia
+MANOEL PEREIRA DE ARAUJO,1,1807,Rua Manoel Pereira de Araújo,nome_igual,automatica,
+MANOEL SERGIO DE ALMEIDA,1,,,sem_rua_no_mapa,,
+MANOEL TENORIO DE SOUZA,1,1821,Rua Manoel Tenorio de Souza,nome_igual,automatica,
+MANOEL TRANQUELINO,1,,,sem_rua_no_mapa,,
+MANOEL TRANQUILINO,1,,,sem_rua_no_mapa,,
+MANOEL VIRIATO DE SOUZA,1,1824,Rua Manoel Viriato Souza,nome_igual,automatica,
+MANUEL ALEXANDRINO,1,,,sem_rua_no_mapa,,
+MANUEL BATISTA,1,1744,Rua Manoel Batista,decisao,aceita,Grafia
+MANUEL GONCALVES GUIMARAES,1,1781,Rua Manoel Gonçalves Guimaraes,decisao,aceita,Grafia
+MARECHAL DEODORO,1,613,Rua Marechal Deodoro da Fonseca,decisao,aceita,Nome incompleto
+MARIA DA GUIA COSTA FIGUEIREDO,1,1872,Rua Maria da Guia Costa Figueiredo,nome_igual,automatica,
+MARIA DA PENHA,1,,,sem_rua_no_mapa,,
+MARIA DE BEZERRA DE CARVALHO,1,1927,Rua Maria José Bezerra de Carvalho,decisao,a_conferir,Nome incompleto
+MARIA DO CARMO NOBREGA,1,,,sem_rua_no_mapa,,"A mais parecida é Rua Padre Nobrega, outra pessoa"
+MARIA GONCALVES DE MELO,1,1921,Rua Maria Gonçalves de Melo,nome_igual,automatica,
+MARIA HONORATO,1,,,sem_rua_no_mapa,,
+MARIA JOSE HILDON BOA VENTURA,1,1459,Rua José Hildon Boaventura,decisao,a_conferir,Nome a mais
+MARIA LUIZA BEZZERA MOTTA,1,1705,Rua Luiza Bezerra Motta,decisao,a_conferir,Nome a mais
+MARIA NECI BARBOSA DA SILVA,1,1941,Rua Maria Neci Barbosa da Silva,nome_igual,automatica,
+MARIA PEREIRA BRANDAO,1,,,sem_rua_no_mapa,,
+MARINALDO VITORINO BATISTA FILHO,1,1960,Rua Marinaldo Batista Filho,decisao,aceita,Nome incompleto
+MARINHEIRA DA COSTA AGRA,1,1961,Rua Marinheira Agra,decisao,aceita,Nome completo
+MATIAS VASCONCELOS DA COSTA,1,1976,Rua Matias Vasconcelos da Costa,nome_igual,automatica,
+MATO GROSSO,1,1977,Rua Mato Grosso,nome_igual,automatica,
+MECIEL PINHEIRO,1,1714,Rua Maciel Pinheiro,decisao,aceita,Grafia
+MIN ALCIDES CARNEIRO,1,2004,Avenida Ministro Alcides Carneiro,decisao,aceita,Título
+MONSENHOR JOSE COUTINHO,1,2024,Rua Monsenhor José Coutinho,nome_igual,automatica,
+MONTEIRO LOBATO,1,2025,Rua Monteiro Lobato,nome_igual,automatica,
+NAPOLEAO F COUTINHO,1,2034,Rua Napoleão Fernando Coutinho,decisao,aceita,Abreviação
+NAPOLEAO LAUREANO,1,2035,Rua Napoleão Laureano,nome_igual,automatica,
+NELSON GOMES DE ANDRADE,1,2046,Rua Nelson Gomes de Andrade,nome_igual,automatica,
+NEREU GUSMAO BASTOS,1,2048,Rua Nereu Gusmão Bastos,nome_igual,automatica,
+NEUZA BORBOREMA,1,2052,Rua Neuza Borborema de Souza,decisao,aceita,Nome incompleto
+NILDA DE QUEIROZ NEVES,1,,,sem_rua_no_mapa,,
+NOSSA SENHORA APARECIDA,1,2068,Rua Nossa Senhora Aparecida,nome_igual,automatica,
+NOSSA SENHORA DA PENHA,1,2069,Rua Nossa Senhora da Penha,nome_igual,automatica,
+NOVA,1,2074,Rua Nova,nome_igual,automatica,
+NOVA BENTO FIGUEIREDO,1,,,sem_rua_no_mapa,,
+NOVO LOTEAMENTO DE BODOCONGO,1,,,sem_rua_no_mapa,,
+OLGAA AZEVEDO DE OLIVEIRA,1,2091,Rua OlgaAzevedo de Oliveira,decisao,aceita,Grafia
+OLINDA PEDRO SANTOS,1,,,sem_rua_no_mapa,,"A mais parecida é Rua Olinda, outro nome"
+OLINDINA PEREIRA DOS SANTOS,1,2096,Rua Olindina Pereira dos Santos,nome_igual,automatica,
+OSVALDO TAVARES AGRA,1,,,sem_rua_no_mapa,,
+OTAVIO AMORIN,1,2122,Rua Otávio Amorim,decisao,aceita,Grafia
+PALMARES,1,2137,Rua Palmares,nome_igual,automatica,
+PALMIRA CARTAXO LEITE,1,2138,Rua Palmira Cartaxo Leite,nome_igual,automatica,
+PAPA JOAO 23,1,2140,Rua Papa João Vinte e Três,decisao,aceita,Número por extenso
+PAPA JOAO PAULO I,1,2139,Rua Papa João Paulo Primeiro,decisao,aceita,Número por extenso
+PAPA JOAO VINTE E TRES,1,2140,Rua Papa João Vinte e Três,nome_igual,automatica,
+PARAIBA,1,2148,Rua Paraíba,nome_igual,automatica,
+PARQUE ARAXA EIXO DAS NACOES ARAXA,1,,,sem_rua_no_mapa,,
+PASTO JOSE LOPES DE ALBUQUERQUE,1,2156,Rua Pastor José Lopes de Albuquerque,decisao,aceita,Grafia
+PAU D'ARCOS,1,674,Rua dos Paus D´Arcos,decisao,aceita,Grafia
+PAULINO RAPOUSO,1,2165,Rua Paulino Raposo,decisao,aceita,Grafia
+PAULO AFONSO,1,2168,Rua Paulo Afonso,nome_igual,automatica,
+PAULO LUIZ OLIVEIRA,1,2172,Rua Paulo Luiz Oliveira,nome_igual,automatica,
+PEDRO DA COSTA CUNHA,1,2190,Rua Pedro da Costa Cunha,nome_igual,automatica,
+PEDRO SIQUEIRA LUNA,1,2211,Rua Pedro Siqueira Luna,nome_igual,automatica,
+POE MANOEL CAMILO DOS SANTOS,1,397,Rua Camilo dos Santos,decisao,aceita,A coordenada cai nela
+POETA MANOEL CAMILO DOS SANTOS,1,397,Rua Camilo dos Santos,decisao,aceita,Nome incompleto
+POR TRAS DAUFCG,1,,,sem_rua_no_mapa,,
+PORFIRIO CATAO,1,2236,Rua Porfirio Catao,nome_igual,automatica,
+PRACA CORONEL ANTONIO PESSOA,1,256,Praça Antônio Pessoa,nome_igual,automatica,
+PRACA DA BANDEIRA,1,564,Praça da Bandeira,nome_igual,automatica,
+PRACA DA BANDEIRA 71 ENTRADA PRINCIPAL,1,564,Praça da Bandeira,decisao,aceita,Mesmo local
+PRACA LAURITZEN,1,,,sem_rua_no_mapa,,A mais parecida é Rua Prefeito Lauritzen; praça e rua são locais diferentes
+PRACA SAGRADO CORACAO DE MARIA,1,,,sem_rua_no_mapa,,
+PRACA TENENTE ALFREDO DANTAS,1,,,sem_rua_no_mapa,,
+PREFEITO ERNANE LAURITZEN,1,759,Rua Prefeito Ernane Lauritzen,nome_igual,automatica,
+PREFEITO JOSE FERREIRA RAMOS,1,1426,Rua José Ferreira Ramos,nome_igual,automatica,
+PROFESSOR CAPIBA,1,414,Rua Professor Capiba,nome_igual,automatica,
+PROFESSOR CARLOS MEDEIROS DE ALMEIDA,1,433,Rua Professor Carlos Francisco Medeiros de Almeida,decisao,aceita,Nome incompleto
+PROFESSOR MARIO LUNA,1,,,sem_rua_no_mapa,,
+PROFESSORA ARIEL DE OLIVEIRA,1,2250,Rua Professora Ariel de Oliveira,nome_igual,automatica,
+PROFESSORA LUISA CASTRO,1,2264,Travessa Professora Luiza Cabral de Castro,decisao,a_conferir,Só a travessa está no mapa
+PROFESSORA LUIZA CASTRO,1,2264,Travessa Professora Luiza Cabral de Castro,decisao,a_conferir,Só a travessa está no mapa
+PROJETADA,1,,,sem_rua_no_mapa,,"Nome genérico, há várias no mapa"
+PROJETADA ALTO DA SERRA,1,,,sem_rua_no_mapa,,
+QUINTINO LEONCIO DE CASTRO,1,2295,Rua Quirino Leôncio de Castro,decisao,aceita,Grafia
+QUIXABEIRAS,1,603,Rua das Quixabeiras,nome_igual,automatica,
+RADIALISTA SEVERINO QUIRINO,1,2303,Rua Radialista Severino Quirino,nome_igual,automatica,
+RAFAELA SOUSA SILVA,1,2305,Rua Rafaela Sousa Silva,nome_igual,automatica,
+RAIF RAMALHO,1,,,sem_rua_no_mapa,,
+RAIMUNDO ALBVES DE ARAUJO,1,,,sem_rua_no_mapa,,
+RAIMUNDO ALVES DE OLIVEIRA,1,,,sem_rua_no_mapa,,
+RAIMUNDO NONATO,1,,,sem_rua_no_mapa,,
+RAIMUNDO NONATO DA NOBREGA,1,2313,Avenida Raimundo Nonato da Nobrega,nome_igual,automatica,
+RESENDE,1,2341,Rua Resende,nome_igual,automatica,
+REVE AUGUSTO SANTIAGO,1,2343,Rua Reve Augusto Santiago,nome_igual,automatica,
+RICARDO WAGNER DA SILVA PAZ,1,2352,Avenida Ricardo Wagner Silva Paz,nome_igual,automatica,
+RITA LIMA DE QUEIROZ,1,2361,Rua Rita Lima de Queiros,decisao,aceita,Grafia
+RODOVIARIA NOVA,1,,,sem_rua_no_mapa,,A mais parecida é Rua Nova; o registro cita a rodoviária
+ROGERIO TOLEDO,1,2375,Rua Rogerio Toledo,nome_igual,automatica,
+ROMULO JOSE DE GOUVEA,1,,,sem_rua_no_mapa,,
+ROSA FARIAS,1,,,sem_rua_no_mapa,,
+ROSIL CAVALCANTE,1,,,sem_rua_no_mapa,,
+ROTATORIA DA ALCA SUDOESTE,1,,,sem_rua_no_mapa,,
+ROTATORIA DA UFCG,1,,,sem_rua_no_mapa,,
+ROTATORIA DO INSS,1,,,sem_rua_no_mapa,,
+ROTATORIA DO PARQUE DA CRIANCA,1,,,sem_rua_no_mapa,,
+ROTATORIA JC ROCHA,1,,,sem_rua_no_mapa,,
+RUALINO GOMES FILHO,1,,,sem_rua_no_mapa,,
+SANTA CRUZ,1,,,sem_rua_no_mapa,,A mais parecida é Avenida Vila Santa Cruz; o registro é da zona rural
+SANTA LUZIA,1,2434,Rua Santa Luzia,nome_igual,automatica,
+SANTA TERESINHA,1,2440,Travessa Santa Teresinha,decisao,a_conferir,Só a travessa está no mapa
+SANTO AGOSTINHO,1,2447,Rua Santo Agostinho,nome_igual,automatica,
+SAO FRANCISCO DE ASSIS,1,2458,Rua São Francisco de Assis,nome_igual,automatica,
+SAO GONSALO,1,2461,Rua São Gonçalo,decisao,aceita,Grafia
+SAO LUIS,1,2474,Rua São Luís,nome_igual,automatica,
+SAO PEDRO,1,2481,Travessa São Pedro,decisao,a_conferir,Só a travessa está no mapa
+SARGENTO HERMES FERREIRA RAMOS,1,2487,Rua Sargento Hermes Ferreira Ramos,nome_igual,automatica,
+SATAREM,1,2442,Rua Santarém,decisao,aceita,Grafia
+SEBASTIAO LOPES DE MENEZES,1,2504,Rua Sebastião Lopes de Menezes,nome_igual,automatica,
+SETE DE SETEMBRO,1,2525,Rua Sete de Setembro,nome_igual,automatica,
+SEVERINO CANDIDO FERNANDES,1,2549,Rua Severino Cândido Fernandes,nome_igual,automatica,
+SEVERINO GALILEU,1,2565,Rua Severino Galileu,nome_igual,automatica,
+SEVERINO HERCULANO DE MELO,1,1034,Rua Herculano de Melo,decisao,a_conferir,Nome incompleto
+SEVERINO RODRIGUES DE ALBUQUERQUE,1,,,sem_rua_no_mapa,,
+SEVERINO VERONICA,1,2594,Travessa Severino Verônica,decisao,a_conferir,Só a travessa está no mapa
+SINDOLF MONTENEGRO,1,2609,Rua Sindolfo Montenegro,decisao,aceita,Grafia
+SIQUEIRA CAMPUS,1,2613,Rua Siqueira Campos,decisao,aceita,Grafia
+SITIO CAPIM GRANDE,1,,,sem_rua_no_mapa,,
+SITIO JENIPAPO,1,,,sem_rua_no_mapa,,
+SOUZA,1,,,sem_rua_no_mapa,,A mais parecida é Rua Adão de Souza; o nome é curto demais para ligar
+SUENIA PEREIRA NEVES,1,2627,Rua Suena Pereira Neves,decisao,aceita,Grafia
+TANIA MARGARIDA AIRES MACIEL,1,2632,Rua Tania Margarida Aires Maciel,nome_igual,automatica,
+TAVARES,1,2635,Avenida Tavares,nome_igual,automatica,
+TEODOSIO DE OLIVEIRA LEDO,1,2643,Rua Teodósio de Oliveira Lêdo,nome_igual,automatica,
+TERMINAL RODOVIARIO DE CAMPINA GRANDE,1,,,sem_rua_no_mapa,,
+TEXEIRA DE FREITAS,1,2638,Rua Teixeira de Freitas,decisao,aceita,Grafia
+TIANGUA,1,2664,Rua Tianguá,nome_igual,automatica,
+TIRADENTES,1,2667,Rua Tiradentes,nome_igual,automatica,
+TOME DE SOUSA,1,2675,Rua Tomé de Souza,decisao,aceita,Grafia
+TRABALHO,1,,,sem_rua_no_mapa,,
+TRAVESSA ALDERICO PESSOA DE OLIVEIRA,1,92,Rua Alderico Pessoa de Oliveira,decisao,a_conferir,Só a rua está no mapa
+TRAVESSA ALMIRANTE BARROSO,1,,,sem_rua_no_mapa,,
+TRAVESSA BAHIA,1,,,sem_rua_no_mapa,,
+TRAVESSA CORONEL JOAO LOURENCO PORTO,1,,,sem_rua_no_mapa,,
+TRAVESSA DINAMERICA,1,,,sem_rua_no_mapa,,
+TRAVESSA FLORIPES COUTINHO,1,,,sem_rua_no_mapa,,
+TRAVESSA GASPARINO BARRETO,1,,,sem_rua_no_mapa,,
+TRAVESSA SEVERINO PIMENTEL,1,,,sem_rua_no_mapa,,
+TRAVESSA TOME DE SOUZA,1,,,sem_rua_no_mapa,,
+UBERABA,1,,,sem_rua_no_mapa,,
+VALDEMIRO RODEMILSON DA CUNHA,1,2703,Rua Valdemiro Rodemilson Cunha,nome_igual,automatica,
+VALO DO JATOBA,1,,,sem_rua_no_mapa,,
+VALTER BENVENUTO DA SILVA,1,,,sem_rua_no_mapa,,
+VEREADOR JORGE TARGINO,1,,,sem_rua_no_mapa,,
+VIA DE ACESSO AO CONDOMINIO CAMPOS DO CONDE,1,,,sem_rua_no_mapa,,
+VICE PREFEITO ANTONIO DE CARVALHO SOUSA,1,208,Rua Prefeito Antônio Carvalho de Souza,decisao,aceita,Grafia
+VILENEUVE MAIA,1,,,sem_rua_no_mapa,,
+VINICIUS GONZAGA DE ANDRADE,1,,,sem_rua_no_mapa,,
+VITAL DO REGO,1,,,sem_rua_no_mapa,,
+WALTER LUIZ GRANJEIRO,1,,,sem_rua_no_mapa,,
+WILSON FURTADO,1,2784,Rua Wilson Furtado,nome_igual,automatica,
+YOYO CAVALCANTE,1,2791,Rua Yoyo Cavalcante,nome_igual,automatica,
+ZACARIAS LIRA PESSOA,1,2793,Rua Zacarias Lira Pessoa,nome_igual,automatica,
