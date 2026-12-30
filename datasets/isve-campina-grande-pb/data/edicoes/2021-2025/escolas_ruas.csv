@@ -6,6 +6,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 1,CM CELIA MARCIA SANTOS CIRNE,1731,Rua Mamede Moisés Raia,3,5
 1,CM CELIA MARCIA SANTOS CIRNE,2675,Rua Tomé de Souza,1,3
 1,CM CELIA MARCIA SANTOS CIRNE,2609,Rua Sindolfo Montenegro,2,1
+1,CM CELIA MARCIA SANTOS CIRNE,2944,Travessa Tomé de Souza,1,1
 1,CM CELIA MARCIA SANTOS CIRNE,584,Rua Dantas Rabelo,1,0
 1,CM CELIA MARCIA SANTOS CIRNE,1554,Rua José Vieira Filho,1,0
 1,CM CELIA MARCIA SANTOS CIRNE,2366,Rua Senador Robert Kennedy,1,0
@@ -45,6 +46,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 5,EMEIF ANESIO LEAO,2078,Rua Obededon Licarião,1,0
 5,EMEIF ANESIO LEAO,2147,Rua Paraguai,1,0
 5,EMEIF ANESIO LEAO,2366,Rua Senador Robert Kennedy,1,0
+5,EMEIF ANESIO LEAO,2866,Travessa José Adelino de Melo,1,0
 6,EMEIF DR CHATEAUBRIAND,1002,Rua Gonçalves Dias,2,13
 6,EMEIF DR CHATEAUBRIAND,1166,Rua Joana D'Arc Ferreira Arruda,3,10
 6,EMEIF DR CHATEAUBRIAND,2486,Rua Sargento Edson Sales,3,8
@@ -52,6 +54,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 6,EMEIF DR CHATEAUBRIAND,769,Rua Estácio de Sá,1,3
 6,EMEIF DR CHATEAUBRIAND,2675,Rua Tomé de Souza,1,3
 6,EMEIF DR CHATEAUBRIAND,2609,Rua Sindolfo Montenegro,2,1
+6,EMEIF DR CHATEAUBRIAND,2944,Travessa Tomé de Souza,1,1
 6,EMEIF DR CHATEAUBRIAND,584,Rua Dantas Rabelo,1,0
 6,EMEIF DR CHATEAUBRIAND,1554,Rua José Vieira Filho,1,0
 6,EMEIF DR CHATEAUBRIAND,2366,Rua Senador Robert Kennedy,1,0
@@ -89,13 +92,13 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 10,EMEIF PROF JOSE DE ALMEIDA JUNIOR,447,Rua Castro Alves,1,0
 10,EMEIF PROF JOSE DE ALMEIDA JUNIOR,2568,Rua Severino Granjeiro Maria,1,0
 10,EMEIF PROF JOSE DE ALMEIDA JUNIOR,2669,Rua Tito Sodré,1,0
+10,EMEIF PROF JOSE DE ALMEIDA JUNIOR,2866,Travessa José Adelino de Melo,1,0
 11,CM TERESA GIOIA,2120,Rua Otacílio Nepomuceno,2,38
 11,CM TERESA GIOIA,2314,Rua Raimundo Nonato de Araújo,3,16
 11,CM TERESA GIOIA,1275,Rua João Tavares de Brito,1,1
 11,CM TERESA GIOIA,220,Rua Antônio de Souza Lopes,1,0
 11,CM TERESA GIOIA,456,Rua Celestino Martins da Costa,1,0
 12,CM ZEFERINA GAUDENCIO,723,Rua Doutor Elpídio de Almeida,3,107
-12,CM ZEFERINA GAUDENCIO,2747,Rua Vigário Calixto,4,103
 12,CM ZEFERINA GAUDENCIO,2514,Rua Sebastião Vieira da Silva,1,5
 12,CM ZEFERINA GAUDENCIO,558,Rua Curemas,1,1
 12,CM ZEFERINA GAUDENCIO,1018,Rua Doutor Gutemberg Uchôa de Araújo,1,1
@@ -108,6 +111,10 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 12,CM ZEFERINA GAUDENCIO,1451,Rua José Guedes de Albuquerque,1,0
 12,CM ZEFERINA GAUDENCIO,1718,Rua Maestro Heitor Villa Lobos,1,0
 12,CM ZEFERINA GAUDENCIO,2085,Rua Oito de Dezembro,1,0
+12,CM ZEFERINA GAUDENCIO,2821,Travessa Arius,1,0
+12,CM ZEFERINA GAUDENCIO,2837,Travessa Curemas,1,0
+12,CM ZEFERINA GAUDENCIO,2845,Travessa Elpidio de Almeida,1,0
+12,CM ZEFERINA GAUDENCIO,2952,Travessa Vigario Calixto,1,0
 13,EMEF CEAI DR JOAO PEREIRA DE ASSIS,1737,Rua Manoel Alves de Oliveira,1,5
 13,EMEF CEAI DR JOAO PEREIRA DE ASSIS,71,Rua Agrípio Texeira de Leite,1,0
 13,EMEF CEAI DR JOAO PEREIRA DE ASSIS,160,Rua Ana Paula Duarte Medeiros,1,0
@@ -123,7 +130,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 14,EMEIF FELIX ARAUJO,723,Rua Doutor Elpídio de Almeida,3,107
 14,EMEIF FELIX ARAUJO,2120,Rua Otacílio Nepomuceno,2,38
 14,EMEIF FELIX ARAUJO,402,Avenida Canal,4,6
-14,EMEIF FELIX ARAUJO,881,Travessa Prefeito Francisco Camilo,1,4
+14,EMEIF FELIX ARAUJO,881,Rua Prefeito Francisco Camilo,1,4
 14,EMEIF FELIX ARAUJO,1940,Rua Maria Minervina de Figueiredo,1,4
 14,EMEIF FELIX ARAUJO,267,Rua Doutor Antônio Telha,1,2
 14,EMEIF FELIX ARAUJO,290,Rua Arius,1,0
@@ -144,7 +151,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 15,EMEF LIONS PRATA,456,Rua Celestino Martins da Costa,1,0
 15,EMEF LIONS PRATA,1079,Rua Inacio Marquês da Silva,1,0
 15,EMEF LIONS PRATA,1718,Rua Maestro Heitor Villa Lobos,1,0
-16,EMEIF CENTENARIO,723,Rua Doutor Elpídio de Almeida,3,107
+15,EMEF LIONS PRATA,2845,Travessa Elpidio de Almeida,1,0
 16,EMEIF CENTENARIO,2747,Rua Vigário Calixto,4,103
 16,EMEIF CENTENARIO,1261,Rua João Quirino,3,42
 16,EMEIF CENTENARIO,2514,Rua Sebastião Vieira da Silva,1,5
@@ -157,6 +164,11 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 16,EMEIF CENTENARIO,1232,Rua João Lelis,1,0
 16,EMEIF CENTENARIO,1853,Rua Maria Aparecida Carneiro,1,0
 16,EMEIF CENTENARIO,2085,Rua Oito de Dezembro,1,0
+16,EMEIF CENTENARIO,2821,Travessa Arius,1,0
+16,EMEIF CENTENARIO,2837,Travessa Curemas,1,0
+16,EMEIF CENTENARIO,2845,Travessa Elpidio de Almeida,1,0
+16,EMEIF CENTENARIO,2902,Travessa Oito de Dezembro,1,0
+16,EMEIF CENTENARIO,2952,Travessa Vigario Calixto,1,0
 17,EMEIF GUSTAVO ADOLFO CANDIDO ALVES,2747,Rua Vigário Calixto,4,103
 17,EMEIF GUSTAVO ADOLFO CANDIDO ALVES,2514,Rua Sebastião Vieira da Silva,1,5
 17,EMEIF GUSTAVO ADOLFO CANDIDO ALVES,1681,Rua Luís Sodré Filho,2,4
@@ -164,7 +176,8 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 17,EMEIF GUSTAVO ADOLFO CANDIDO ALVES,1953,Rua Maria Souza Ribeiro,2,2
 17,EMEIF GUSTAVO ADOLFO CANDIDO ALVES,498,Rua Professor Clóvis de Oliveira,1,0
 17,EMEIF GUSTAVO ADOLFO CANDIDO ALVES,1755,Rua Manoel de Barros,1,0
-17,EMEIF GUSTAVO ADOLFO CANDIDO ALVES,2182,Travessa Pedro Aragão,1,0
+17,EMEIF GUSTAVO ADOLFO CANDIDO ALVES,2182,Rua Pedro Aragão,1,0
+17,EMEIF GUSTAVO ADOLFO CANDIDO ALVES,2908,Travessa Pedro Aragão,1,0
 18,EMEIF JOSELITA BRASILEIRO,2545,Avenida Prefeito Severino Bezerra Cabral,4,46
 18,EMEIF JOSELITA BRASILEIRO,1357,Rua José Bernadino,1,1
 18,EMEIF JOSELITA BRASILEIRO,500,Rua Clóvis Timóteo da Costa,1,0
@@ -179,7 +192,9 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 18,EMEIF JOSELITA BRASILEIRO,1854,Rua Maria Araújo,1,0
 18,EMEIF JOSELITA BRASILEIRO,1909,Rua Maria Elizabete Silva,1,0
 18,EMEIF JOSELITA BRASILEIRO,2050,Rua Neusa Pereira Borges,1,0
-18,EMEIF JOSELITA BRASILEIRO,2469,Travessa São José,1,0
+18,EMEIF JOSELITA BRASILEIRO,2469,Rua São José,1,0
+18,EMEIF JOSELITA BRASILEIRO,2883,Travessa Manoel Chaves,1,0
+18,EMEIF JOSELITA BRASILEIRO,2927,Travessa São José,1,0
 19,EMEIF MARIA JOSE DE CARVALHO DE SOUZA,2545,Avenida Prefeito Severino Bezerra Cabral,4,46
 19,EMEIF MARIA JOSE DE CARVALHO DE SOUZA,1357,Rua José Bernadino,1,1
 19,EMEIF MARIA JOSE DE CARVALHO DE SOUZA,1471,Rua José Lopes de Andrade,1,1
@@ -217,26 +232,30 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 22,CLINICA ESCOLA DO AUTISMO - AFETO,2265,Rua Professora Luiza Soares,1,0
 23,CM MARIA CECI,415,Rua Capitão Ademar Maia Paiva,1,5
 23,CM MARIA CECI,921,Rua Franklin Araújo,2,5
-23,CM MARIA CECI,865,Travessa Francisco Afonso Albuquerque,2,3
+23,CM MARIA CECI,865,Rua Francisco Afonso Albuquerque,2,3
 23,CM MARIA CECI,804,Rua Evaristo Pereira Costa,1,2
 23,CM MARIA CECI,37,Rua Adauto Travassos de Moura,1,1
 23,CM MARIA CECI,949,Rua General Newton Estilac Real,1,1
-23,CM MARIA CECI,2594,Travessa Severino Verônica,2,1
+23,CM MARIA CECI,2594,Rua Severino Verônica,2,1
 23,CM MARIA CECI,117,Rua Aluska Sousa de Andrade,1,0
 23,CM MARIA CECI,124,Rua Alvorada,1,0
 23,CM MARIA CECI,1355,Rua José Batista Chaves,1,0
 23,CM MARIA CECI,2621,Rua Sonia Ribeiro,1,0
+23,CM MARIA CECI,2850,Travessa Francisco Afonso Albuquerque,1,0
+23,CM MARIA CECI,2935,Travessa Severino Verônica,1,0
 24,EMEF FREI DAGOBERTO STUCKER,415,Rua Capitão Ademar Maia Paiva,1,5
 24,EMEF FREI DAGOBERTO STUCKER,921,Rua Franklin Araújo,2,5
-24,EMEF FREI DAGOBERTO STUCKER,865,Travessa Francisco Afonso Albuquerque,2,3
+24,EMEF FREI DAGOBERTO STUCKER,865,Rua Francisco Afonso Albuquerque,2,3
 24,EMEF FREI DAGOBERTO STUCKER,2065,Rua Noberto Leal,1,2
 24,EMEF FREI DAGOBERTO STUCKER,37,Rua Adauto Travassos de Moura,1,1
 24,EMEF FREI DAGOBERTO STUCKER,949,Rua General Newton Estilac Real,1,1
-24,EMEF FREI DAGOBERTO STUCKER,2594,Travessa Severino Verônica,2,1
+24,EMEF FREI DAGOBERTO STUCKER,2594,Rua Severino Verônica,2,1
 24,EMEF FREI DAGOBERTO STUCKER,117,Rua Aluska Sousa de Andrade,1,0
 24,EMEF FREI DAGOBERTO STUCKER,124,Rua Alvorada,1,0
 24,EMEF FREI DAGOBERTO STUCKER,1355,Rua José Batista Chaves,1,0
 24,EMEF FREI DAGOBERTO STUCKER,2621,Rua Sonia Ribeiro,1,0
+24,EMEF FREI DAGOBERTO STUCKER,2850,Travessa Francisco Afonso Albuquerque,1,0
+24,EMEF FREI DAGOBERTO STUCKER,2935,Travessa Severino Verônica,1,0
 25,EMEF LUCIA DE FATIMA GAYOSO MEIRA,2306,Rua Raimundo Alves Silva,1,17
 25,EMEF LUCIA DE FATIMA GAYOSO MEIRA,1150,Avenida Janúncio Ferreira,2,15
 25,EMEF LUCIA DE FATIMA GAYOSO MEIRA,1178,Rua João Alves de Oliveira,1,3
@@ -271,11 +290,12 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 29,EMEIF LUIS GOMES DA SILVA,1764,Rua Manoel Elias de Castro,2,6
 29,EMEIF LUIS GOMES DA SILVA,415,Rua Capitão Ademar Maia Paiva,1,5
 29,EMEIF LUIS GOMES DA SILVA,921,Rua Franklin Araújo,2,5
-29,EMEIF LUIS GOMES DA SILVA,865,Travessa Francisco Afonso Albuquerque,2,3
+29,EMEIF LUIS GOMES DA SILVA,865,Rua Francisco Afonso Albuquerque,2,3
 29,EMEIF LUIS GOMES DA SILVA,949,Rua General Newton Estilac Real,1,1
 29,EMEIF LUIS GOMES DA SILVA,2025,Rua Monteiro Lobato,1,1
 29,EMEIF LUIS GOMES DA SILVA,1276,Rua João Uchôa,1,0
 29,EMEIF LUIS GOMES DA SILVA,2621,Rua Sonia Ribeiro,1,0
+29,EMEIF LUIS GOMES DA SILVA,2863,Travessa João Uchôa,1,0
 30,CM BEATRIZ HAMAND GOMES,2763,Avenida 27 de Julho,3,36
 30,CM BEATRIZ HAMAND GOMES,387,Rua Brigadeiro Eduardo Gomes,1,12
 30,CM BEATRIZ HAMAND GOMES,2089,Rua Olegário Maciel,3,11
@@ -286,9 +306,10 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 30,CM BEATRIZ HAMAND GOMES,261,Rua Antônio Soares da Silva,1,0
 30,CM BEATRIZ HAMAND GOMES,1522,Rua José Por Deus Ramalho Filho,1,0
 30,CM BEATRIZ HAMAND GOMES,1846,Rua Maria Andrade do Nascimento,1,0
-31,CM GALBA FARIAS PIMENTEL,179,Avenida Antônio Alves de Lima,2,6
 31,CM GALBA FARIAS PIMENTEL,897,Rua Francisco Lourenço Ribeiro,1,0
 31,CM GALBA FARIAS PIMENTEL,2603,Rua Silvio Romero,1,0
+31,CM GALBA FARIAS PIMENTEL,2816,Travessa Antônio Alves de Lima,1,0
+31,CM GALBA FARIAS PIMENTEL,2938,Travessa Silvio Romero,1,0
 32,CM GALDINA BARBOSA SILVEIRA,390,Rua Bruxelas,1,1
 32,CM GALDINA BARBOSA SILVEIRA,391,Rua Bucareste,1,0
 32,CM GALDINA BARBOSA SILVEIRA,775,Rua Estocolmo,1,0
@@ -326,6 +347,8 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 36,EMEF SANTO ANTÔNIO 1,577,Rua Dagoberto Renato Damião de Araujo,1,0
 36,EMEF SANTO ANTÔNIO 1,1227,Rua João Herculano,1,0
 36,EMEF SANTO ANTÔNIO 1,2612,Rua Sinhazinha Oliveira,1,0
+36,EMEF SANTO ANTÔNIO 1,2828,Travessa Capitão Manoel do O,1,0
+36,EMEF SANTO ANTÔNIO 1,2913,Travessa Quinze de Novembro,1,0
 37,EMEF SANTO ANTÔNIO 2,2150,Avenida Paris,3,15
 37,EMEF SANTO ANTÔNIO 2,90,Rua Alcides Freitas Araújo,1,0
 37,EMEF SANTO ANTÔNIO 2,150,Rua Amesterdão,1,0
@@ -339,10 +362,11 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 38,EMEIF DR SEVERINO CRUZ,162,Rua Ana Silva Meira,1,0
 38,EMEIF DR SEVERINO CRUZ,626,Rua Diogo da Costa,1,0
 38,EMEIF DR SEVERINO CRUZ,838,Rua Fernando Pereira,1,0
-38,EMEIF DR SEVERINO CRUZ,1950,Travessa Maria Rosa,1,0
+38,EMEIF DR SEVERINO CRUZ,1950,Rua Maria Rosa,1,0
 38,EMEIF DR SEVERINO CRUZ,2445,Rua Santina Leão,1,0
 38,EMEIF DR SEVERINO CRUZ,2484,Rua São Severino,1,0
 38,EMEIF DR SEVERINO CRUZ,2670,Rua Tomas de Araujo,1,0
+38,EMEIF DR SEVERINO CRUZ,2893,Travessa Maria Rosa,1,0
 39,EMEIF FERNANDO CUNHA LIMA,340,Rua Professor Balbino,3,5
 39,EMEIF FERNANDO CUNHA LIMA,2249,Rua Probo Câmara,2,3
 39,EMEIF FERNANDO CUNHA LIMA,2464,Rua São João,1,3
@@ -354,6 +378,8 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 39,EMEIF FERNANDO CUNHA LIMA,2451,Rua São Benedito,1,0
 39,EMEIF FERNANDO CUNHA LIMA,2455,Rua São Cosme,1,0
 39,EMEIF FERNANDO CUNHA LIMA,2468,Rua São Jorge,1,0
+39,EMEIF FERNANDO CUNHA LIMA,2926,Travessa São Jorge,1,0
+39,EMEIF FERNANDO CUNHA LIMA,2930,Travessa São Rafael,1,0
 40,EMEIF GERIVALDO LUNA DE OLIVEIRA,179,Avenida Antônio Alves de Lima,2,6
 40,EMEIF GERIVALDO LUNA DE OLIVEIRA,1278,Rua João Viana Amorim Guedes,2,3
 40,EMEIF GERIVALDO LUNA DE OLIVEIRA,1527,Rua José Quirino Ribeiro,1,1
@@ -410,6 +436,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 45,EMEIF SANTO AFONSO,2243,Primeira Travessa da Borborema,1,0
 45,EMEIF SANTO AFONSO,2612,Rua Sinhazinha Oliveira,1,0
 45,EMEIF SANTO AFONSO,2674,Rua Tomaz Santa Rosa,1,0
+45,EMEIF SANTO AFONSO,2831,Travessa Carneiro da Cunha,1,0
 47,CM CARLA MEDEIROS,394,Rua Caicó,1,7
 47,CM CARLA MEDEIROS,2167,Rua Doutor Paulo Acácio Galvão,1,5
 47,CM CARLA MEDEIROS,1180,Rua João Amaro Lima,1,1
@@ -455,12 +482,12 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 50,EMEF PADRE ANTONINO,1889,Rua Maria de Lourdes Crispim,1,0
 51,EMEIF ALMIRA DE OLIVEIRA,656,Avenida Dom Pedro II,4,36
 51,EMEIF ALMIRA DE OLIVEIRA,2372,Rua Rodrigues Alves,4,33
-51,EMEIF ALMIRA DE OLIVEIRA,2598,Travessa Silva Barbosa,4,16
+51,EMEIF ALMIRA DE OLIVEIRA,2598,Rua Silva Barbosa,4,16
 51,EMEIF ALMIRA DE OLIVEIRA,420,Rua Capitão João Alves de Lira,1,10
-51,EMEIF ALMIRA DE OLIVEIRA,518,Rua Cônego Pequeno,1,4
 51,EMEIF ALMIRA DE OLIVEIRA,234,Rua Antônio Joaquim Pequeno,1,0
 51,EMEIF ALMIRA DE OLIVEIRA,732,Rua Emídio Lucas da Silva,1,0
 51,EMEIF ALMIRA DE OLIVEIRA,2315,Rua Raimundo Santos,1,0
+51,EMEIF ALMIRA DE OLIVEIRA,2835,Travessa Conego Pequeno,1,0
 52,EMEIF CICERO VIRGINIO,1801,Rua Manoel Mota,4,18
 52,EMEIF CICERO VIRGINIO,2741,Rua Vicente Gomes Almeida,1,11
 52,EMEIF CICERO VIRGINIO,2239,Avenida Portugal,4,8
@@ -480,6 +507,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 54,EMEIF MARIA MINERVINO DE FIGUEIREDO,2354,Avenida Rio Branco,1,8
 54,EMEIF MARIA MINERVINO DE FIGUEIREDO,518,Rua Cônego Pequeno,1,4
 54,EMEIF MARIA MINERVINO DE FIGUEIREDO,1065,Rua Idelfonso Aires,1,1
+54,EMEIF MARIA MINERVINO DE FIGUEIREDO,2835,Travessa Conego Pequeno,1,0
 55,EMEIF PRESIDENTE KENNEDY,856,Rua Florípedes Coutinho,1,25
 55,EMEIF PRESIDENTE KENNEDY,1788,Rua Manoel Joaquim Ribeiro,1,9
 55,EMEIF PRESIDENTE KENNEDY,697,Rua Eduardo Ferreira Ramos,1,1
@@ -517,9 +545,10 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 58,CM BERCARIO MARIA AMELIA,1370,Rua José Carlos de Assis Almeida,1,0
 58,CM BERCARIO MARIA AMELIA,1702,Rua Luiz Vidal de Negreiros,1,0
 58,CM BERCARIO MARIA AMELIA,2537,Rua Severino Alves da Fonseca,1,0
-58,CM BERCARIO MARIA AMELIA,2695,Travessa Valdair Pequeno de Melo,1,0
+58,CM BERCARIO MARIA AMELIA,2840,Travessa das Coroas de Frade,1,0
+58,CM BERCARIO MARIA AMELIA,2946,Travessa Valdair Pequeno de Melo,1,0
 59,CM COTINHA CARVALHO,22,Rua Abel Costa,1,4
-59,CM COTINHA CARVALHO,2481,Travessa São Pedro,1,1
+59,CM COTINHA CARVALHO,2481,Rua São Pedro,1,1
 59,CM COTINHA CARVALHO,292,Rua Arlindo Silva Amorim,1,0
 59,CM COTINHA CARVALHO,718,Rua Eliza Joaquim da Costa,1,0
 59,CM COTINHA CARVALHO,732,Rua Emídio Lucas da Silva,1,0
@@ -601,6 +630,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 64,EMEIF AGEU GENUINO DA SILVA,2687,Rua Ulisses Alves Araujo,1,0
 65,EMEIF CEAI DR ELPIDIO DE ALMEIDA,2231,Rua Plinio Lemos,2,25
 65,EMEIF CEAI DR ELPIDIO DE ALMEIDA,1287,Rua Joaquim Amorim Júnior,1,16
+65,EMEIF CEAI DR ELPIDIO DE ALMEIDA,2741,Rua Vicente Gomes Almeida,1,11
 65,EMEIF CEAI DR ELPIDIO DE ALMEIDA,161,Rua Ana Paula Ramos de Medeiros,1,0
 65,EMEIF CEAI DR ELPIDIO DE ALMEIDA,467,Rua Cicera Cecilia Feitosa,1,0
 65,EMEIF CEAI DR ELPIDIO DE ALMEIDA,860,Rua Francicledide de Sousa Oliveira,1,0
@@ -610,10 +640,9 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 65,EMEIF CEAI DR ELPIDIO DE ALMEIDA,1813,Rua Manoel Sabino Filho,1,0
 65,EMEIF CEAI DR ELPIDIO DE ALMEIDA,2098,Rua Olivia Catão Lucena,1,0
 65,EMEIF CEAI DR ELPIDIO DE ALMEIDA,2360,Rua Rita dos Santos Araujo,1,0
-65,EMEIF CEAI DR ELPIDIO DE ALMEIDA,2742,Travessa Vicente Gomes de Almeida,1,0
 66,EMEIF DEP PETRONIO FIGUEIREDO,22,Rua Abel Costa,1,4
 66,EMEIF DEP PETRONIO FIGUEIREDO,2434,Rua Santa Luzia,1,1
-66,EMEIF DEP PETRONIO FIGUEIREDO,2481,Travessa São Pedro,1,1
+66,EMEIF DEP PETRONIO FIGUEIREDO,2481,Rua São Pedro,1,1
 66,EMEIF DEP PETRONIO FIGUEIREDO,746,Rua Enfermeiro Luiz Alves Filho,1,0
 66,EMEIF DEP PETRONIO FIGUEIREDO,1129,Rua Ivan Gomes,1,0
 66,EMEIF DEP PETRONIO FIGUEIREDO,1654,Rua Lino Gomes Rosendo,1,0
@@ -627,7 +656,8 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 66,EMEIF DEP PETRONIO FIGUEIREDO,2362,Rua Rita Lucia,1,0
 66,EMEIF DEP PETRONIO FIGUEIREDO,2483,Rua São Sebastião,1,0
 66,EMEIF DEP PETRONIO FIGUEIREDO,2485,Rua São Vicente,1,0
-67,EMEIF EPITACIO PESSOA,2117,Travessa Oswaldo Cruz,2,12
+66,EMEIF DEP PETRONIO FIGUEIREDO,2858,Travessa Ivan Gomes,1,0
+67,EMEIF EPITACIO PESSOA,2117,Rua Oswaldo Cruz,2,12
 67,EMEIF EPITACIO PESSOA,433,Rua Professor Carlos Francisco Medeiros de Almeida,2,9
 67,EMEIF EPITACIO PESSOA,518,Rua Cônego Pequeno,1,4
 67,EMEIF EPITACIO PESSOA,1814,Rua Manoel Sales,1,2
@@ -741,6 +771,8 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 78,EMEIF AROLDO CRUZ FILHO,1239,Rua João Maria de Souza Ribeiro,1,0
 78,EMEIF AROLDO CRUZ FILHO,1698,Rua Luiz Rodrigues,1,0
 78,EMEIF AROLDO CRUZ FILHO,2645,Terceira Travessa Severiro Rodrigues de Albuqerque,0,0
+78,EMEIF AROLDO CRUZ FILHO,2809,Travessa Albuquerque,1,0
+78,EMEIF AROLDO CRUZ FILHO,2905,Travessa Paraiba,1,0
 79,EMEF ESCRITORA LOURDES RAMALHO,2382,Avenida Ronaldo José da Cunha Lima,3,7
 79,EMEF ESCRITORA LOURDES RAMALHO,330,Rua Áurea Moura Ribeiro,1,0
 79,EMEF ESCRITORA LOURDES RAMALHO,702,Rua Edvaldo de Carvalho Melo,2,0
@@ -761,7 +793,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 81,EMEF TIRADENTES,1510,Rua José Paulino de Araujo,1,0
 81,EMEF TIRADENTES,1567,Rua Josefa Ferreira da Silva,1,0
 82,EMEIF AMARO DA COSTA BARROS,579,Rua Damasco,2,28
-82,EMEIF AMARO DA COSTA BARROS,2481,Travessa São Pedro,1,1
+82,EMEIF AMARO DA COSTA BARROS,2481,Rua São Pedro,1,1
 82,EMEIF AMARO DA COSTA BARROS,2791,Rua Yoyo Cavalcante,1,1
 82,EMEIF AMARO DA COSTA BARROS,221,Rua Antônio Evaristo,1,0
 82,EMEIF AMARO DA COSTA BARROS,557,Rua Cuba,1,0
@@ -782,7 +814,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 85,EMEIF MONSENHOR SALES,319,Avenida Assis Chateaubriand,5,210
 85,EMEIF MONSENHOR SALES,1583,Avenida Conselheiro Joseph Noujaim Habib Mouacad,4,60
 85,EMEIF MONSENHOR SALES,2761,Rua Vinte e Quatro de Maio,1,8
-85,EMEIF MONSENHOR SALES,2721,Travessa Venezuela,4,3
+85,EMEIF MONSENHOR SALES,2721,Rua Venezuela,4,3
 85,EMEIF MONSENHOR SALES,239,Rua Prefeito Antônio Luís Coutinho,1,0
 85,EMEIF MONSENHOR SALES,1329,Rua José Albuquerque Santiago,4,0
 86,EMEIF POETA ALVARO GUEDES PINHEIRO,1794,Rua Manoel Leonardo Gomes,1,5
@@ -831,6 +863,8 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 90,CM LOURDES RIBEIRO,1930,Rua Maria José de Farias,1,0
 90,CM LOURDES RIBEIRO,2256,Rua Professora Djanira Tavares Silva,1,0
 90,CM LOURDES RIBEIRO,2345,Rua Reverendo Inácio Cavalcante Ribeiro,1,0
+90,CM LOURDES RIBEIRO,2824,Travessa Augusto Borborema,1,0
+90,CM LOURDES RIBEIRO,2884,Travessa Manoel do O. Junior,1,0
 91,CM SORAYA MAGNOLIA,110,Avenida Almirante Barroso,4,144
 91,CM SORAYA MAGNOLIA,2582,Rua Severino Pimentel,1,23
 91,CM SORAYA MAGNOLIA,2355,Rua Rio de Janeiro,1,10
@@ -838,7 +872,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 91,CM SORAYA MAGNOLIA,2428,Rua Santa Filomena,1,3
 91,CM SORAYA MAGNOLIA,980,Rua Gilberto Pereira,3,2
 91,CM SORAYA MAGNOLIA,2348,Rua Riachuelo,1,2
-91,CM SORAYA MAGNOLIA,339,Rua Bahia,1,0
+91,CM SORAYA MAGNOLIA,2825,Travessa Bahia,1,1
 91,CM SORAYA MAGNOLIA,684,Rua Edésio Silva,1,0
 91,CM SORAYA MAGNOLIA,2219,Rua Pernambuco,1,0
 91,CM SORAYA MAGNOLIA,2751,Vila Esperanca,1,0
@@ -860,7 +894,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 93,EMEF PROFA MARIA ANUNCIADA BEZERRA,139,Rua Amelia Amorin Barros,1,0
 93,EMEF PROFA MARIA ANUNCIADA BEZERRA,446,Rua Castor da Paz,1,0
 93,EMEF PROFA MARIA ANUNCIADA BEZERRA,537,Rua Coronel Lindolfo Albiquerque,1,0
-93,EMEF PROFA MARIA ANUNCIADA BEZERRA,538,Travessa Coronel Lindolfo Albuquerque,1,0
+93,EMEF PROFA MARIA ANUNCIADA BEZERRA,538,Rua Coronel Lindolfo Albuquerque,1,0
 93,EMEF PROFA MARIA ANUNCIADA BEZERRA,951,Rua Genesio Soares de Carvalho,1,0
 93,EMEF PROFA MARIA ANUNCIADA BEZERRA,1172,Rua João Agripino dos Santos,1,0
 93,EMEF PROFA MARIA ANUNCIADA BEZERRA,1225,Rua João Gomes Soares,1,0
@@ -880,6 +914,8 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 94,EMEF PROFA SELMA AGRA VILARIM,1759,Rua Manoel do O. Júnior,1,0
 94,EMEF PROFA SELMA AGRA VILARIM,1930,Rua Maria José de Farias,1,0
 94,EMEF PROFA SELMA AGRA VILARIM,2256,Rua Professora Djanira Tavares Silva,1,0
+94,EMEF PROFA SELMA AGRA VILARIM,2824,Travessa Augusto Borborema,1,0
+94,EMEF PROFA SELMA AGRA VILARIM,2884,Travessa Manoel do O. Junior,1,0
 95,EMEF ROBERTO SIMONSEN,107,Avenida Professor Almeida Barreto,4,141
 95,EMEF ROBERTO SIMONSEN,288,Rua Aristides Lobo,1,1
 95,EMEF ROBERTO SIMONSEN,430,Rua Carlos Chagas,1,1
@@ -909,11 +945,13 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 98,EMEIF MARIINHA BORBOREMA,2194,Rua Pedro Galdino,1,0
 98,EMEIF MARIINHA BORBOREMA,2541,Rua Severino Barros e Silva,1,0
 98,EMEIF MARIINHA BORBOREMA,2600,Travessa Silva Jardim 2,1,0
+98,EMEIF MARIINHA BORBOREMA,2945,Travessa Três Irmãs,1,0
 99,EMEIF MELO LEITAO,643,Rua do Sol,1,31
 99,EMEIF MELO LEITAO,575,Rua da República,1,4
 99,EMEIF MELO LEITAO,164,Rua Anacleto Eloy,1,0
 99,EMEIF MELO LEITAO,1465,Rua José Jesuino de Brito,1,0
 99,EMEIF MELO LEITAO,2277,Rua Professora Yaya de Melo,1,0
+99,EMEIF MELO LEITAO,2815,Travessa Anacleto Eloy,1,0
 100,EMEIF PADRE CORNELIO BOER,895,Rua Francisco Lopes,3,100
 100,EMEIF PADRE CORNELIO BOER,625,Avenida Dinamérica,3,89
 100,EMEIF PADRE CORNELIO BOER,1274,Rua Doutor João Tavares,2,10
@@ -927,6 +965,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 100,EMEIF PADRE CORNELIO BOER,1933,Rua Maria Lucena Barbosa,1,0
 100,EMEIF PADRE CORNELIO BOER,2580,Rua Severino Pereira de Melo,1,0
 100,EMEIF PADRE CORNELIO BOER,2596,Rua Severino Victor de Lima,1,0
+100,EMEIF PADRE CORNELIO BOER,2880,Travessa Professor Luiz Gil,1,0
 101,EMEIF STELLITA CRUZ,110,Avenida Almirante Barroso,4,144
 101,EMEIF STELLITA CRUZ,1606,Avenida Juscelino Kubitschek,4,70
 101,EMEIF STELLITA CRUZ,278,Rua Aprígio Pereira Nepomuceno,3,35
@@ -938,13 +977,15 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 102,CM AUREA MOURA RIBEIRO,2137,Rua Palmares,1,1
 102,CM AUREA MOURA RIBEIRO,282,Rua Arcoverde,1,0
 102,CM AUREA MOURA RIBEIRO,998,Rua Goiânia,1,0
-102,CM AUREA MOURA RIBEIRO,1067,Travessa Igarassu,1,0
+102,CM AUREA MOURA RIBEIRO,1067,Rua Igarassu,1,0
 102,CM AUREA MOURA RIBEIRO,1312,Rua Jomárcio Travassos de Moura,1,0
 102,CM AUREA MOURA RIBEIRO,1613,Rua Katarina Maria Uchôa Lucena,1,0
 102,CM AUREA MOURA RIBEIRO,1703,Rua Luiz Vieira da Silva,1,0
-102,CM AUREA MOURA RIBEIRO,2166,Travessa Paulista,1,0
+102,CM AUREA MOURA RIBEIRO,2166,Rua Paulista,1,0
 102,CM AUREA MOURA RIBEIRO,2407,Rua Rui Costa Barreto,1,0
 102,CM AUREA MOURA RIBEIRO,2466,Rua São João Del Rei,1,0
+102,CM AUREA MOURA RIBEIRO,2857,Travessa Igarassu,1,0
+102,CM AUREA MOURA RIBEIRO,2906,Travessa Paulista,1,0
 103,CM MARIA ALVINA DA SILVA,1493,Rua José Moisés de Medeiros Neto,1,10
 103,CM MARIA ALVINA DA SILVA,1242,Rua João Martins Sobrinho,1,1
 103,CM MARIA ALVINA DA SILVA,259,Rua António Rodrigues Alves,1,0
@@ -968,11 +1009,11 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 104,CM MARIA DE LOURDES CAVALCANTE,2712,Rua Valter Pimentel Chaves,1,0
 105,CM MARINES ALMEIDA DA SILVA,868,Rua Francisco Alves,1,4
 105,CM MARINES ALMEIDA DA SILVA,212,Rua Antônio Cirilo Gomes,1,1
-105,CM MARINES ALMEIDA DA SILVA,1236,Rua João Lucena,1,1
 105,CM MARINES ALMEIDA DA SILVA,50,Rua Advogado João Rufino da Silva,1,0
 105,CM MARINES ALMEIDA DA SILVA,754,Rua Eraldo Carolino Lima,1,0
 105,CM MARINES ALMEIDA DA SILVA,845,Rua Flavio Antônio Agra Ramos,1,0
 105,CM MARINES ALMEIDA DA SILVA,849,Travessa Doutor Floriano Mendes,1,0
+105,CM MARINES ALMEIDA DA SILVA,1236,Rua João Lucena,1,0
 105,CM MARINES ALMEIDA DA SILVA,1311,Rua Joel Pereira Cavalcate,1,0
 105,CM MARINES ALMEIDA DA SILVA,1734,Rua Manoel Adolfo da Costa,1,0
 105,CM MARINES ALMEIDA DA SILVA,1784,Rua Manoel Henrique Flor,1,0
@@ -992,7 +1033,7 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 107,CM PASSINHA AGRA,1801,Rua Manoel Mota,4,18
 107,CM PASSINHA AGRA,1254,Rua João Pedro Ferreira da Silva,1,0
 107,CM PASSINHA AGRA,1255,Travessa João Pedro Ferreira Silva,0,0
-107,CM PASSINHA AGRA,1844,Rua Maria Amélia Sobrinho,1,0
+107,CM PASSINHA AGRA,2888,Travessa Maria Amélia Sobrinho,1,0
 108,CM PROFA GITANA MARIA FIGUEIREDO LIRA,582,Rua Daniel Luiz Rodrigues,1,1
 109,CM SINHAZINHA CELINO,1278,Rua João Viana Amorim Guedes,2,3
 109,CM SINHAZINHA CELINO,1611,Rua Juvino Nepomuceno,1,3
@@ -1048,9 +1089,11 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 114,EMEF LUIZ CAMBEBA,2137,Rua Palmares,1,1
 114,EMEF LUIZ CAMBEBA,282,Rua Arcoverde,1,0
 114,EMEF LUIZ CAMBEBA,998,Rua Goiânia,1,0
-114,EMEF LUIZ CAMBEBA,1067,Travessa Igarassu,1,0
-114,EMEF LUIZ CAMBEBA,2166,Travessa Paulista,1,0
+114,EMEF LUIZ CAMBEBA,1067,Rua Igarassu,1,0
+114,EMEF LUIZ CAMBEBA,2166,Rua Paulista,1,0
 114,EMEF LUIZ CAMBEBA,2466,Rua São João Del Rei,1,0
+114,EMEF LUIZ CAMBEBA,2857,Travessa Igarassu,1,0
+114,EMEF LUIZ CAMBEBA,2906,Travessa Paulista,1,0
 115,EMEIF ADALGISA AMORIM,895,Rua Francisco Lopes,3,100
 115,EMEIF ADALGISA AMORIM,2172,Rua Paulo Luiz Oliveira,1,1
 115,EMEIF ADALGISA AMORIM,16,Rua 9,1,0
@@ -1069,23 +1112,24 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 115,EMEIF ADALGISA AMORIM,2656,Rua Terezinha Carla,1,0
 115,EMEIF ADALGISA AMORIM,2685,Rua Tucuruí,1,0
 115,EMEIF ADALGISA AMORIM,2794,Rua Zacarias Ribeiro Vasconcelos,1,0
-116,EMEIF CEAI GOV ANTOIO MARIZ,2494,Travessa Sebastiana Pereira Brandão,1,5
+116,EMEIF CEAI GOV ANTOIO MARIZ,2494,Rua Sebastiana Pereira Brandão,1,5
 116,EMEIF CEAI GOV ANTOIO MARIZ,255,Rua Antônio Pereira Frutuoso,2,4
 116,EMEIF CEAI GOV ANTOIO MARIZ,1831,Rua Marcelino Pereira da Rocha,1,4
 116,EMEIF CEAI GOV ANTOIO MARIZ,175,Rua Antonieta Amorim Souza,1,1
+116,EMEIF CEAI GOV ANTOIO MARIZ,1945,Rua Maria Pereira Brandão,1,1
 116,EMEIF CEAI GOV ANTOIO MARIZ,424,Rua Capitão Severino Mário Costa,1,0
 116,EMEIF CEAI GOV ANTOIO MARIZ,1540,Rua José Serafim Delgado,1,0
 116,EMEIF CEAI GOV ANTOIO MARIZ,1612,Rua Juvino Paulino da Costa,1,0
 116,EMEIF CEAI GOV ANTOIO MARIZ,1830,Rua Marcelino Pereira da Costa,1,0
 116,EMEIF CEAI GOV ANTOIO MARIZ,1925,Rua Maria Ivete Pedrosa de Albuquerque,1,0
-116,EMEIF CEAI GOV ANTOIO MARIZ,1945,Travessa Maria Pereira Brandão,1,0
 116,EMEIF CEAI GOV ANTOIO MARIZ,2045,Rua Neli Vieira Lacerda,1,0
 116,EMEIF CEAI GOV ANTOIO MARIZ,2788,Rua Yara Pereira Rocha,1,0
+116,EMEIF CEAI GOV ANTOIO MARIZ,2931,Travessa Sebastiana Pereira Brandão,1,0
 117,EMEIF JOSE GUILHERMINO BARBOSA,2581,Rua Severino Pereira Rodrigues,1,3
 117,EMEIF JOSE GUILHERMINO BARBOSA,1400,Rua José de Augusto Brayner,1,1
 117,EMEIF JOSE GUILHERMINO BARBOSA,193,Rua Antônio Barbosa Ribeiro,1,0
 117,EMEIF JOSE GUILHERMINO BARBOSA,275,Rua Antônio Vital da Silva,1,0
-117,EMEIF JOSE GUILHERMINO BARBOSA,570,Travessa da Conceição,1,0
+117,EMEIF JOSE GUILHERMINO BARBOSA,570,Rua da Conceição,1,0
 117,EMEIF JOSE GUILHERMINO BARBOSA,1032,Rua Henrique Souza Filho,1,0
 117,EMEIF JOSE GUILHERMINO BARBOSA,1069,Rua Ilma Ramos Lúcio Pedrosa,1,0
 117,EMEIF JOSE GUILHERMINO BARBOSA,1438,Rua José Galdino dos Santos,1,0
@@ -1096,13 +1140,15 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,2341,Rua Resende,1,1
 118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,282,Rua Arcoverde,1,0
 118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,998,Rua Goiânia,1,0
-118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,1067,Travessa Igarassu,1,0
+118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,1067,Rua Igarassu,1,0
 118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,1312,Rua Jomárcio Travassos de Moura,1,0
 118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,1613,Rua Katarina Maria Uchôa Lucena,1,0
 118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,1703,Rua Luiz Vieira da Silva,1,0
-118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,2166,Travessa Paulista,1,0
+118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,2166,Rua Paulista,1,0
 118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,2407,Rua Rui Costa Barreto,1,0
 118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,2466,Rua São João Del Rei,1,0
+118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,2857,Travessa Igarassu,1,0
+118,EMEIF MARIA DAS VITORIAS PIRES UCHOA QUEIROZ,2906,Travessa Paulista,1,0
 119,EMEIF PAULO FREIRE,2305,Rua Rafaela Sousa Silva,2,1
 119,EMEIF PAULO FREIRE,700,Rua Eduardo Souza Silva,1,0
 119,EMEIF PAULO FREIRE,777,Rua Etiopia,1,0
@@ -1131,14 +1177,15 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 121,EMEIF RAIMUNDO ASFORA,1801,Rua Manoel Mota,4,18
 121,EMEIF RAIMUNDO ASFORA,1119,Rua Isaias de Souza O,1,0
 121,EMEIF RAIMUNDO ASFORA,1254,Rua João Pedro Ferreira da Silva,1,0
-121,EMEIF RAIMUNDO ASFORA,2441,Travessa Santa Terezinha,1,0
+121,EMEIF RAIMUNDO ASFORA,2441,Rua Santa Terezinha,1,0
 121,EMEIF RAIMUNDO ASFORA,2463,Rua São Januario,1,0
+121,EMEIF RAIMUNDO ASFORA,2918,Travessa Santa Terezinha,1,0
 122,EMEIF RIVANILDO SANDRO ARCOVERDE,1205,Rua Senador João Cavalcante Arruda,2,15
 122,EMEIF RIVANILDO SANDRO ARCOVERDE,878,Rua Doutor Francisco Brasileiro,1,2
-122,EMEIF RIVANILDO SANDRO ARCOVERDE,1177,Travessa João Alves de Almeida,1,2
 122,EMEIF RIVANILDO SANDRO ARCOVERDE,2176,Rua Doutor Paulo Roberto Mayer,1,1
 122,EMEIF RIVANILDO SANDRO ARCOVERDE,144,Rua Amenaide Pimental,1,0
 122,EMEIF RIVANILDO SANDRO ARCOVERDE,628,Rua Dionizio Marquês de Almeida,1,0
+122,EMEIF RIVANILDO SANDRO ARCOVERDE,1177,Travessa João Alves de Almeida,1,0
 122,EMEIF RIVANILDO SANDRO ARCOVERDE,1555,Rua José Virginio de Lima,1,0
 122,EMEIF RIVANILDO SANDRO ARCOVERDE,1617,Rua Lafaiete Cavalcante,1,0
 122,EMEIF RIVANILDO SANDRO ARCOVERDE,2322,Rua Raul Farias,1,0
@@ -1151,8 +1198,9 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 124,EMEIF ANTONIO TELHA,1356,Praça José Benonde de Andrade Lima,1,0
 125,EMEIF JOAO FRANCISCO DA MOTA,1327,Rodovia Engenheiro José Afonso Gonçalves Macedo,3,0
 127,EMEIF NOSSA SENHORA DO PERPETUO SOCORRO,1327,Rodovia Engenheiro José Afonso Gonçalves Macedo,3,0
-127,EMEIF NOSSA SENHORA DO PERPETUO SOCORRO,1491,Travessa José Menegildo Sousa,1,0
+127,EMEIF NOSSA SENHORA DO PERPETUO SOCORRO,1491,Rua José Menegildo Sousa,1,0
 127,EMEIF NOSSA SENHORA DO PERPETUO SOCORRO,2559,Rua Severino Felíx da Silva,1,0
+127,EMEIF NOSSA SENHORA DO PERPETUO SOCORRO,2871,Travessa José Menegildo Sousa,1,0
 129,CM NILA DUNDA,130,Rua Amalia Traveira I,1,0
 129,CM NILA DUNDA,131,Rua Amalia Traveira II,1,0
 129,CM NILA DUNDA,367,Rua Benicio Bezerra,1,0
@@ -1165,14 +1213,16 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 129,CM NILA DUNDA,2179,Rua Pedro Ambrosio I,1,0
 129,CM NILA DUNDA,2180,Rua Pedro Ambrosio II,1,0
 129,CM NILA DUNDA,2533,Rua Severina Marquês Taveira,1,0
-129,CM NILA DUNDA,2730,Travessa Vereador Gumercindo Barbosa Dunda,2,0
+129,CM NILA DUNDA,2730,Rua Vereador Gumercindo Barbosa Dunda,2,0
+129,CM NILA DUNDA,2881,Travessa Maercio Alves de Oliveira,1,0
 131,EMEF PROFA LAURA MENEZES DE AMORIM,2074,Rua Nova,1,1
 131,EMEF PROFA LAURA MENEZES DE AMORIM,25,Rua Acácio de Holanda Brasileiro,1,0
 131,EMEF PROFA LAURA MENEZES DE AMORIM,53,Rua Aezio de Holanda Brasileiro,1,0
 131,EMEF PROFA LAURA MENEZES DE AMORIM,1725,Rua Major João Ferreira,3,0
 131,EMEF PROFA LAURA MENEZES DE AMORIM,2724,Rua Vereador Antônio Alves Pimentel,2,0
-131,EMEF PROFA LAURA MENEZES DE AMORIM,2730,Travessa Vereador Gumercindo Barbosa Dunda,2,0
+131,EMEF PROFA LAURA MENEZES DE AMORIM,2730,Rua Vereador Gumercindo Barbosa Dunda,2,0
 131,EMEF PROFA LAURA MENEZES DE AMORIM,2765,Rua Visconde de Pelotas,3,0
+131,EMEF PROFA LAURA MENEZES DE AMORIM,2949,Travessa Vereador Gumercindo Barbosa Dunda,1,0
 132,EMEIF CICERO CORREIA DE MENEZES,2149,Rua Paraná,3,3
 133,EMEIF IRACEMA PIMENTEL,214,Rua Antônio da Silva,1,0
 133,EMEIF IRACEMA PIMENTEL,215,Travessa Antônio da Silva I,1,0
@@ -1180,10 +1230,11 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 133,EMEIF IRACEMA PIMENTEL,1871,Rua Maria da Costa,1,0
 133,EMEIF IRACEMA PIMENTEL,2129,Rua Otilia Correia de Menezes,1,0
 133,EMEIF IRACEMA PIMENTEL,2724,Rua Vereador Antônio Alves Pimentel,2,0
-133,EMEIF IRACEMA PIMENTEL,2730,Travessa Vereador Gumercindo Barbosa Dunda,2,0
+133,EMEIF IRACEMA PIMENTEL,2730,Rua Vereador Gumercindo Barbosa Dunda,2,0
 137,EMEIF MARIA DA LUZ,1004,Rodovia Governador Antônio Mariz,5,0
 139,CM KARINE DA SILVA,298,Rua Arnaldo Miguel Leão,1,0
 139,CM KARINE DA SILVA,1245,Rua João Miguel Leão,2,0
+139,CM KARINE DA SILVA,2860,Travessa João Miguel Leão,1,0
 140,CM MARIA SALETE GOMES PINHEIRO,642,Estrada do Sitio Lago João Gomes,1,0
 140,CM MARIA SALETE GOMES PINHEIRO,1433,Rua José Francisco de Farias,1,0
 140,CM MARIA SALETE GOMES PINHEIRO,1497,Rua José Moreira Pontes,1,0
@@ -1193,7 +1244,6 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 140,CM MARIA SALETE GOMES PINHEIRO,2563,Rua Severino Francisco dos Santos,1,0
 142,EMEF ANTONIO ALVES DE ARAUJO,1666,Rua Luciano dos Santos Pereira,1,0
 142,EMEF ANTONIO ALVES DE ARAUJO,1855,Rua Maria Arnold Fernandes,1,0
-145,EMEIF LUIS JUVINO LOPES,2264,Travessa Professora Luiza Cabral de Castro,1,2
 145,EMEIF LUIS JUVINO LOPES,469,Rua Cicero Alexandrino,1,1
 145,EMEIF LUIS JUVINO LOPES,2034,Rua Napoleão Fernando Coutinho,1,1
 145,EMEIF LUIS JUVINO LOPES,2474,Rua São Luís,1,1
@@ -1209,7 +1259,8 @@ ordem,unidade,rua_id,nome_da_rua,classe,sinistros
 145,EMEIF LUIS JUVINO LOPES,1547,Rua José Teixeira da Silva,1,0
 145,EMEIF LUIS JUVINO LOPES,1622,Rua Lauro Corona,1,0
 145,EMEIF LUIS JUVINO LOPES,1875,Rua Maria da Salete,1,0
-145,EMEIF LUIS JUVINO LOPES,2475,Travessa São Luiz,1,0
+145,EMEIF LUIS JUVINO LOPES,2264,Travessa Professora Luiza Cabral de Castro,1,0
+145,EMEIF LUIS JUVINO LOPES,2475,Rua São Luiz,1,0
 146,EMEIF MARIA SALOME ALVES DOS SANTOS,294,Rodovia Armando Idalino,4,0
 146,EMEIF MARIA SALOME ALVES DOS SANTOS,642,Estrada do Sitio Lago João Gomes,1,0
 146,EMEIF MARIA SALOME ALVES DOS SANTOS,1433,Rua José Francisco de Farias,1,0

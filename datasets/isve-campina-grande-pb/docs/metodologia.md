@@ -40,6 +40,17 @@ A fórmula e os pesos são os do cálculo original do ISVE, de março de 2026. O
 
 A classe já vinha definida na extração do mapa usada no cálculo original.
 
+## Correções do mapa
+
+A extração original juntava em uma só via a rua e a travessa de mesmo nome. Uma escola perto da travessa recebia os sinistros da rua inteira, mesmo com a rua a mais de 150 metros.
+
+Em `data/auxiliares/vias_corrigidas.geojson`:
+
+- **148 ruas foram separadas de suas travessas.** Cada trecho ficou com a via mais próxima de mesmo nome no OpenStreetMap de dezembro de 2026. O traçado e a extensão total não mudaram. A rua manteve a classe original, e a travessa recebeu a sua.
+- **A Rua Aprígio Veloso foi completada.** O trecho em frente à UFCG aparece no OpenStreetMap como Rua Rodrigues Alves, com "Rua Aprígio Veloso" como nome alternativo. Ele passou de uma para a outra.
+
+O campo `vias_osm` traz os códigos dos trechos consultados, obtidos pela edição 2026-12-16.0 da Overture Maps. O arquivo original continua em `data/raw/vias.geojson`.
+
 ## Etapas
 
 1. **`01_ruas.py`** prepara as ruas do mapa e junta as grafias diferentes da mesma rua.

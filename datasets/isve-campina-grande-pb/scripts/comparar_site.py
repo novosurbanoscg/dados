@@ -109,8 +109,8 @@ def main():
     do_site = {str(v["via_id"]): v for v in vias}
     for v in ler(AUXILIARES / "vias.csv"):
         nomes[v["rua_id"]] = v["nome_da_rua"]
-        s = do_site[v["via_id"]]
-        if s["nome_canonico"]:  # sem nome ligado, o site não somou a rua
+        s = do_site.get(v["via_id"])  # as vias acrescentadas na correção do mapa não existem no site
+        if s and s["nome_canonico"]:  # sem nome ligado, o site não somou a rua
             site[v["rua_id"]] += s["n_sinistros"]
             ligado.setdefault(v["rua_id"], []).append(s["nome_canonico"])
     ruas = []

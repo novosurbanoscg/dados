@@ -5,7 +5,7 @@ O ISVE dá uma nota de 0 a 100 para a segurança no trânsito em volta das escol
 Este dataset é a versão oficial do índice, calculada com os dados deste repositório.
 
 ## Versão
-v1.0 — Edição 2021-2025, publicada em 30 de dezembro de 2026
+v1.1 — Edição 2021-2025, corrigida em 30 de dezembro de 2026. Veja o [histórico de versões](docs/version_history.csv).
 
 ## Por onde começar
 Abra [`isve_escolas.csv`](data/edicoes/2021-2025/isve_escolas.csv). Cada linha é uma escola, com a nota (`isve`), a faixa, a prioridade e os sinistros nas ruas do entorno.
@@ -17,7 +17,7 @@ Abra [`isve_escolas.csv`](data/edicoes/2021-2025/isve_escolas.csv). Cada linha �
 | Sem nota, por falta de rua no mapa | 9 |
 | Sem nota, por falta de coordenada | 3 |
 | Sinistros no período | 5.115 |
-| Sinistros ligados a uma rua do mapa | 4.916 |
+| Sinistros ligados a uma rua do mapa | 4.919 |
 
 Escola sem nota não é escola segura: falta dado para calcular.
 
@@ -27,7 +27,7 @@ Escola sem nota não é escola segura: falta dado para calcular.
 | --- | --- |
 | `data/edicoes/2021-2025/` | A edição: notas, ruas de cada escola, sinistros por rua e ligação dos nomes de rua |
 | `data/raw/` | Ruas do OpenStreetMap, com o traçado |
-| `data/auxiliares/` | Tabela das ruas e decisões sobre nomes de rua |
+| `data/auxiliares/` | Tabela das ruas, correções do mapa e decisões sobre nomes de rua |
 | `data/validated/` | Resultado das conferências |
 | `docs/` | [Metodologia](docs/metodologia.md), [limitações](docs/limitacoes.md), [dicionário](docs/data_dictionary.csv) e [histórico de versões](docs/version_history.csv) |
 | `edicoes.json` | Período e versões de cada edição |

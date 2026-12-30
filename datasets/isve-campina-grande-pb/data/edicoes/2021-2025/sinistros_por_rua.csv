@@ -11,7 +11,7 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 1818,Avenida Manoel Tavares,73,8,12,17,23,13
 1606,Avenida Juscelino Kubitschek,70,4,16,18,27,5
 1583,Avenida Conselheiro Joseph Noujaim Habib Mouacad,60,11,16,13,8,12
-279,Travessa Aprigio Veloso,55,5,11,15,15,9
+279,Rua Aprígio Veloso,55,5,11,15,15,9
 655,Rua Dom Pedro I,52,8,13,21,4,6
 2199,Rua Pedro Leal,51,6,9,15,14,7
 2682,Rua Três Irmãs,51,5,17,13,8,8
@@ -68,7 +68,7 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 1287,Rua Joaquim Amorim Júnior,16,1,1,4,7,3
 1922,Rua Maria Guia Muniz Albuquerque,16,1,5,6,2,2
 2314,Rua Raimundo Nonato de Araújo,16,1,3,7,3,2
-2598,Travessa Silva Barbosa,16,2,4,5,5,0
+2598,Rua Silva Barbosa,16,2,4,5,5,0
 2755,Rua Vila Nova da Rainha,16,5,3,4,3,1
 604,Rua das Umburanas,15,3,5,5,1,1
 1146,Rua Jamila Abraão Jorge,15,6,2,4,2,1
@@ -87,7 +87,7 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 698,Avenida Eduardo Magalhães,12,0,5,4,2,1
 1104,Rua Irineu Jofili,12,1,1,6,3,1
 1267,Rua João Sérgio de Almeida,12,1,6,3,2,0
-2117,Travessa Oswaldo Cruz,12,0,5,2,5,0
+2117,Rua Oswaldo Cruz,12,0,5,2,5,0
 2190,Rua Pedro da Costa Cunha,12,0,6,4,0,2
 2288,Rua Quebra Quilos,12,0,0,4,6,2
 2291,Rua Quintino Bocaiuva,12,1,4,3,2,2
@@ -183,7 +183,7 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 1961,Rua Marinheira Agra,5,0,0,2,2,1
 1983,Rua Professor Mauro Luna,5,0,0,1,3,1
 2167,Rua Doutor Paulo Acácio Galvão,5,1,1,0,3,0
-2494,Travessa Sebastiana Pereira Brandão,5,1,0,0,4,0
+2494,Rua Sebastiana Pereira Brandão,5,1,0,0,4,0
 2514,Rua Sebastião Vieira da Silva,5,0,1,3,0,1
 22,Rua Abel Costa,4,0,2,2,0,0
 255,Rua Antônio Pereira Frutuoso,4,0,0,1,2,1
@@ -201,7 +201,7 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 683,Rua Duque de Caxias,4,0,0,1,3,0
 850,Rua Doutor Floriano Mendes Freire,4,1,1,2,0,0
 868,Rua Francisco Alves,4,0,1,2,0,1
-881,Travessa Prefeito Francisco Camilo,4,0,0,1,3,0
+881,Rua Prefeito Francisco Camilo,4,0,0,1,3,0
 931,Rua Freira Francisca Gusmão,4,1,0,0,0,3
 1028,Rua Henrique Dias,4,2,1,1,0,0
 1325,Rua José Adelino de Melo,4,0,1,1,2,0
@@ -227,7 +227,7 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 600,Avenida das Nações,3,1,2,0,0,0
 748,Rua Epaminondas Macaxeira,3,0,2,1,0,0
 769,Rua Estácio de Sá,3,0,2,1,0,0
-865,Travessa Francisco Afonso Albuquerque,3,0,0,3,0,0
+865,Rua Francisco Afonso Albuquerque,3,0,0,3,0,0
 1058,Rua Hugo Andrade Amorim,3,0,0,1,0,2
 1082,Rua Inalda Meira Gayoso,3,0,0,2,1,0
 1084,Rua Índio Piragibe,3,0,0,3,0,0
@@ -263,7 +263,7 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 2581,Rua Severino Pereira Rodrigues,3,0,2,1,0,0
 2592,Rua Severino Trindade,3,1,1,1,0,0
 2675,Rua Tomé de Souza,3,1,1,0,1,0
-2721,Travessa Venezuela,3,1,0,1,1,0
+2721,Rua Venezuela,3,1,0,1,1,0
 2749,Avenida Vigolvino Wanderley,3,1,0,0,1,1
 30,Rua Acre,2,1,1,0,0,0
 41,Rua Ademar Veloso Silveira,2,0,0,2,0,0
@@ -296,7 +296,7 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 515,Rua Conde Deu,2,1,0,0,0,1
 580,Rua Damião José Rodrigues,2,1,0,0,0,1
 614,Rua Desembargador Arquimedes Souto Maior,2,0,1,1,0,0
-639,Travessa do Jua,2,0,0,1,1,0
+639,Rua do Jua,2,0,0,1,1,0
 668,Rua dos Jabuticabeiras,2,0,1,1,0,0
 706,Rua Edvirges Pereira de Araujo,2,1,1,0,0,0
 708,Rua Elias Afora,2,0,0,0,1,1
@@ -314,7 +314,6 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 1110,Rua Isabel Alexandre Bernadino,2,2,0,0,0,0
 1113,Rua Isabel P Araujo,2,0,2,0,0,0
 1142,Rua Jaime Rodrigues de Melo,2,0,0,0,2,0
-1177,Travessa João Alves de Almeida,2,0,1,1,0,0
 1182,Rua João Amorim Guedes,2,0,1,0,1,0
 1189,Rua João Basilio Siva Filho,2,0,2,0,0,0
 1351,Rua José Augusto Ribeiro,2,0,0,0,0,2
@@ -351,7 +350,6 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 2169,Rua Conselheiro Paulo Araújo Soares,2,0,1,0,1,0
 2181,Rua Pedro Américo,2,0,2,0,0,0
 2206,Rua Pedro Marreco,2,0,0,0,2,0
-2264,Travessa Professora Luiza Cabral de Castro,2,0,0,1,0,1
 2348,Rua Riachuelo,2,0,0,0,2,0
 2350,Rua Ricardo Cavalcante Albuquerque,2,0,0,2,0,0
 2357,Rua Rio Grande do Sul,2,1,0,1,0,0
@@ -364,6 +362,7 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 2577,Rua Severino Monteiro Viana,2,0,0,0,2,0
 2604,Rua Simão Bolivar,2,0,2,0,0,0
 2620,Rua Solón de Lucena,2,0,0,1,1,0
+2626,Rua Subtenente João Alves de Almeida,2,0,1,1,0,0
 2691,Rua Umbuzeiro,2,0,0,0,2,0
 2731,Rua Vereador José Targino,2,0,2,0,0,0
 2744,Rua Vicosa,2,0,0,2,0,0
@@ -479,7 +478,6 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 1209,Rua João da Cunha Lima,1,0,1,0,0,0
 1218,Rua João Francisco da Mota,1,1,0,0,0,0
 1230,Rua João José de Oliveira,1,0,0,0,1,0
-1236,Rua João Lucena,1,0,1,0,0,0
 1242,Rua João Martins Sobrinho,1,0,0,0,0,1
 1243,Rua João Mauricio de Medeiros,1,0,0,0,0,1
 1248,Rua João Noberto Silva,1,0,1,0,0,0
@@ -538,6 +536,7 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 1872,Rua Maria da Guia Costa Figueiredo,1,0,0,0,0,1
 1921,Rua Maria Gonçalves de Melo,1,1,0,0,0,0
 1941,Rua Maria Neci Barbosa da Silva,1,0,0,1,0,0
+1945,Rua Maria Pereira Brandão,1,0,0,0,1,0
 1960,Rua Marinaldo Batista Filho,1,0,1,0,0,0
 1976,Rua Matias Vasconcelos da Costa,1,0,0,1,0,0
 1977,Rua Mato Grosso,1,0,0,1,0,0
@@ -584,13 +583,13 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 2458,Rua São Francisco de Assis,1,0,1,0,0,0
 2461,Rua São Gonçalo,1,1,0,0,0,0
 2474,Rua São Luís,1,1,0,0,0,0
-2481,Travessa São Pedro,1,0,1,0,0,0
+2481,Rua São Pedro,1,0,1,0,0,0
 2487,Rua Sargento Hermes Ferreira Ramos,1,0,0,1,0,0
 2504,Rua Sebastião Lopes de Menezes,1,0,0,1,0,0
 2525,Rua Sete de Setembro,1,1,0,0,0,0
 2549,Rua Severino Cândido Fernandes,1,0,0,0,0,1
 2565,Rua Severino Galileu,1,0,0,1,0,0
-2594,Travessa Severino Verônica,1,1,0,0,0,0
+2594,Rua Severino Verônica,1,1,0,0,0,0
 2609,Rua Sindolfo Montenegro,1,1,0,0,0,0
 2627,Rua Suena Pereira Neves,1,0,1,0,0,0
 2632,Rua Tania Margarida Aires Maciel,1,0,0,1,0,0
@@ -603,3 +602,8 @@ rua_id,nome_da_rua,sinistros,sinistros_2021,sinistros_2022,sinistros_2023,sinist
 2784,Rua Wilson Furtado,1,0,1,0,0,0
 2791,Rua Yoyo Cavalcante,1,1,0,0,0,0
 2793,Rua Zacarias Lira Pessoa,1,0,0,1,0,0
+2813,Travessa Almirante Barroso,1,0,0,1,0,0
+2825,Travessa Bahia,1,0,0,0,0,1
+2854,Travessa Gasparino Barreto,1,0,0,0,0,1
+2934,Travessa Severino Pimentel,1,0,0,0,0,1
+2944,Travessa Tomé de Souza,1,0,0,0,1,0

@@ -1,7 +1,7 @@
 {
   "title": "Índice de Segurança Viária Escolar (ISVE) de Campina Grande, Paraíba",
   "description": "Nota de 0 a 100 para a segurança viária no entorno das escolas municipais de Campina Grande (PB), calculada com os sinistros de trânsito registrados pela STTP, o tipo e a extensão das ruas a até 150 metros. Inclui as ruas usadas no cálculo e os scripts.",
-  "version": "1.0",
+  "version": "1.1",
   "edition": "2021-2025",
   "date_published": "2026-12-30",
   "temporal_coverage": "2021-06-21/2025-10-27",
@@ -170,7 +170,7 @@
       "encoding": "UTF-8",
       "delimiter": ",",
       "description": "Ruas que entram na nota de cada escola",
-      "records": 1233,
+      "records": 1284,
       "schema": [
         {
           "name": "ordem",
@@ -216,7 +216,7 @@
       "encoding": "UTF-8",
       "delimiter": ",",
       "description": "Sinistros do período em cada rua do mapa; ruas sem sinistro não aparecem",
-      "records": 604,
+      "records": 608,
       "schema": [
         {
           "name": "rua_id",
@@ -326,7 +326,7 @@
       "encoding": "UTF-8",
       "delimiter": ",",
       "description": "Ruas do mapa usadas no cálculo, vindas do OpenStreetMap",
-      "records": 2807,
+      "records": 2955,
       "schema": [
         {
           "name": "via_id",
@@ -451,6 +451,14 @@
       "records": 2807
     },
     {
+      "path": "data/auxiliares/vias_corrigidas.geojson",
+      "format": "GeoJSON",
+      "encoding": "UTF-8",
+      "crs": "SIRGAS 2000 (EPSG:4674), longitude e latitude",
+      "description": "Correções do mapa: vias que substituem as de mesmo via_id em vias.geojson e vias acrescentadas",
+      "records": 297
+    },
+    {
       "path": "data/edicoes/2021-2025/edicao.json",
       "format": "JSON",
       "description": "Período, versões, parâmetros e códigos SHA-256 das entradas da edição"
@@ -460,7 +468,8 @@
     "origin": [
       "datasets/escolas-municipais-campina-grande-pb, versão 1.1 (Secretaria Municipal de Educação)",
       "datasets/sinistros-campina-grande-pb, versão 2.1 (STTP)",
-      "OpenStreetMap, extração preparada em março de 2026 para o ISVE"
+      "OpenStreetMap, extração preparada em março de 2026 para o ISVE",
+      "OpenStreetMap de dezembro de 2026, pela Overture Maps 2026-12-16.0, nas correções do mapa"
     ],
     "notes": "Contém dados do OpenStreetMap, © colaboradores do OpenStreetMap, sob a licença ODbL (https://www.openstreetmap.org/copyright)."
   },

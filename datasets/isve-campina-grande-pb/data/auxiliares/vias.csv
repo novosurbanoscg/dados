@@ -25,9 +25,9 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 23,Rua Abigail Gomes da Cunha,23,Rua Abigail Gomes da Cunha,ABIGAIL GOMES CUNHA,1,unclassified,residential,,paved,,185.8
 24,Rua Absalão Emerecindo,24,Rua Absalão Emerecindo,ABSALAO EMERECINDO,1,unclassified,residential,,,,829.3
 25,Rua Acácio de Holanda Brasileiro,25,Rua Acácio de Holanda Brasileiro,ACACIO HOLANDA BRASILEIRO,1,unclassified,residential,,,,218.2
-26,Rua Doutor Acácio Figueiredo,26,Rua Doutor Acácio Figueiredo,ACACIO FIGUEIREDO,1,unclassified,residential,50,paved,,1040.8
+26,Rua Doutor Acácio Figueiredo,26,Rua Doutor Acácio Figueiredo,ACACIO FIGUEIREDO,1,unclassified,residential,50,paved,,1003.9
 27,Rua Acácio Holanda Brasileiro,25,Rua Acácio de Holanda Brasileiro,ACACIO HOLANDA BRASILEIRO,1,unclassified,residential,,,,36.1
-28,Rua Acari,28,Rua Acari,ACARI,1,unclassified,residential; unclassified,30,,,305.8
+28,Rua Acari,28,Rua Acari,ACARI,1,unclassified,residential; unclassified,30,,,192.1
 29,Rua Professor Acio Simoes,29,Rua Professor Acio Simoes,ACIO SIMOES,1,unclassified,residential,,,,161.4
 30,Rua Acre,30,Rua Acre,ACRE,1,unclassified,residential,,,,730.7
 31,Rua Adalgisa César de Almeida,31,Rua Adalgisa César de Almeida,ADALGISA CESAR ALMEIDA,1,unclassified,residential,,,,101.9
@@ -85,13 +85,13 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 83,Rua Doutor Alberto Sabin,83,Rua Doutor Alberto Sabin,ALBERTO SABIN,1,unclassified,residential,,,,48.3
 84,Rua Alberto Santos,84,Rua Alberto Santos,ALBERTO SANTOS,1,unclassified,residential,50,,,268.9
 85,Rua Albino Peixoto,85,Rua Albino Peixoto,ALBINO PEIXOTO,1,unclassified,residential,,,,106.8
-86,Rua Albuquerque,86,Rua Albuquerque,ALBUQUERQUE,1,unclassified,residential,,,,326.6
+86,Rua Albuquerque,86,Rua Albuquerque,ALBUQUERQUE,1,unclassified,residential,,,,273.5
 87,Rua Alcebiades Gonçalves Rocha,87,Rua Alcebiades Gonçalves Rocha,ALCEBIADES GONCALVES ROCHA,1,unclassified,residential,40,,,370.9
 88,Rua Alceu Amoroso Lima,88,Rua Alceu Amoroso Lima,ALCEU AMOROSO LIMA,1,unclassified,residential,,,,187.4
 89,Rua Alcides Avelino de Medeiros,89,Rua Alcides Avelino de Medeiros,ALCIDES AVELINO MEDEIROS,2,tertiary,residential; tertiary,,asphalt,,773.1
 90,Rua Alcides Freitas Araújo,90,Rua Alcides Freitas Araújo,ALCIDES FREITAS ARAUJO,1,unclassified,residential,,,,467.6
 91,Rua Aldenice Araújo Duarte,91,Rua Aldenice Araújo Duarte,ALDENICE ARAUJO DUARTE,1,unclassified,residential,,,,313.2
-92,Rua Alderico Pessoa de Oliveira,92,Rua Alderico Pessoa de Oliveira,ALDERICO PESSOA OLIVEIRA,1,unclassified,residential,,,,1084.5
+92,Rua Alderico Pessoa de Oliveira,92,Rua Alderico Pessoa de Oliveira,ALDERICO PESSOA OLIVEIRA,1,unclassified,residential,,,,945.8
 93,Rua Alexandrino Cavalcante Belo,93,Rua Alexandrino Cavalcante Belo,ALEXANDRINO CAVALCANTE BELO,1,unclassified,residential,,,,84.8
 94,Rua Alfredo Alves Araujo,94,Rua Alfredo Alves Araujo,ALFREDO ALVES ARAUJO,1,unclassified,residential,,,,150.6
 95,Rua Alfredo Alves de Araújo,94,Rua Alfredo Alves Araujo,ALFREDO ALVES ARAUJO,1,unclassified,residential,,paved,,532.5
@@ -106,11 +106,11 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 104,Rua Alice Luna Pequeno,104,Rua Alice Luna Pequeno,ALICE LUNA PEQUENO,1,unclassified,residential,,paved,,352.4
 105,Rua Alice Medeiros O. Santos,105,Rua Alice Medeiros O. Santos,ALICE MEDEIROS O SANTOS,1,unclassified,residential,,unpaved,,622.9
 106,Rua Almany José Tavares Melo,106,Rua Almany José Tavares Melo,ALMANY JOSE TAVARES MELO,1,unclassified,residential,,,,345.0
-107,Avenida Professor Almeida Barreto,107,Avenida Professor Almeida Barreto,ALMEIDA BARRETO,4,primary,primary; residential; secondary; tertiary,30; 50,asphalt; unpaved,,5683.9
+107,Avenida Professor Almeida Barreto,107,Avenida Professor Almeida Barreto,ALMEIDA BARRETO,4,primary,primary; residential; secondary; tertiary,30; 50,asphalt; unpaved,,5466.5
 108,Rua Professor Doutor Almeida Júnior,108,Rua Professor Doutor Almeida Júnior,ALMEIDA JUNIOR,1,unclassified,residential,,,,325.5
-109,Travessa Almirante Alexandrino,109,Travessa Almirante Alexandrino,TRAVESSA ALEXANDRINO,1,unclassified,residential,,sett,,325.2
-110,Avenida Almirante Barroso,110,Avenida Almirante Barroso,BARROSO,4,primary,primary; residential; secondary,50,asphalt; paved,,6364.0
-111,Rua Almirante Tamandaré,111,Rua Almirante Tamandaré,TAMANDARE,1,unclassified,residential; service,,paved,,492.8
+109,Rua Almirante Alexandrino,109,Rua Almirante Alexandrino,ALEXANDRINO,1,unclassified,residential,,sett,,75.9
+110,Avenida Almirante Barroso,110,Avenida Almirante Barroso,BARROSO,4,primary,primary; residential; secondary,50,asphalt; paved,,6179.8
+111,Rua Almirante Tamandaré,111,Rua Almirante Tamandaré,TAMANDARE,1,unclassified,residential; service,,paved,,437.9
 112,Rua Aloisio Batista da Silva,112,Rua Aloisio Batista da Silva,ALOISIO BATISTA SILVA,1,unclassified,residential,30,paved,,172.0
 113,Rua Aloísio Cunha Lima,113,Rua Aloísio Cunha Lima,ALOISIO CUNHA LIMA,1,unclassified,residential,,,,187.4
 114,Rua Alta Leite,336,Rua Auta Leite,ALTA LEITE,1,unclassified,residential,,asphalt; paved,,302.5
@@ -163,7 +163,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 161,Rua Ana Paula Ramos de Medeiros,161,Rua Ana Paula Ramos de Medeiros,ANA PAULA RAMOS MEDEIROS,1,unclassified,residential,,,,484.6
 162,Rua Ana Silva Meira,162,Rua Ana Silva Meira,ANA SILVA MEIRA,1,unclassified,residential,,asphalt,,465.9
 163,Rua Ana Vilar,163,Rua Ana Vilar,ANA VILAR,1,unclassified,residential,,,,576.9
-164,Rua Anacleto Eloy,164,Rua Anacleto Eloy,ANACLETO ELOY,1,unclassified,residential,,,,825.1
+164,Rua Anacleto Eloy,164,Rua Anacleto Eloy,ANACLETO ELOY,1,unclassified,residential,,,,709.7
 165,Rua Analia Ribeiro Dias,165,Rua Analia Ribeiro Dias,ANALIA RIBEIRO DIAS,1,unclassified,residential,,,,293.0
 166,Rua Padre Anchieta,166,Rua Padre Anchieta,ANCHIETA,1,unclassified,residential,,,,335.5
 167,Travessa Padre Anchineta,167,Travessa Padre Anchineta,TRAVESSA ANCHINETA,1,unclassified,residential,,,,43.6
@@ -178,7 +178,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 176,Rua Antônieta de Araújo Lucena,176,Rua Antônieta de Araújo Lucena,ANTONIETA ARAUJO LUCENA,1,unclassified,residential,,,,318.5
 177,Rua Padre Antônio,177,Rua Padre Antônio,ANTONIO,1,unclassified,residential,,,,175.5
 178,Rua Antônio Almicar de Almeida,178,Rua Antônio Almicar de Almeida,ANTONIO ALMICAR ALMEIDA,1,unclassified,residential,,,,781.1
-179,Avenida Antônio Alves de Lima,179,Avenida Antônio Alves de Lima,ANTONIO ALVES LIMA,2,tertiary,residential; tertiary,,unpaved,,1690.9
+179,Avenida Antônio Alves de Lima,179,Avenida Antônio Alves de Lima,ANTONIO ALVES LIMA,2,tertiary,residential; tertiary,,unpaved,,1289.3
 180,Rua Antônio Alves Silva,180,Rua Antônio Alves Silva,ANTONIO ALVES SILVA,1,unclassified,residential,,,,168.3
 181,Rua Antônio Amorim,181,Rua Antônio Amorim,ANTONIO AMORIM,1,unclassified,residential,,,,116.4
 182,Rua Antônio Andrade,182,Rua Antônio Andrade,ANTONIO ANDRADE,1,unclassified,residential,,,,119.3
@@ -203,7 +203,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 201,Rua António Brito Lira,201,Rua António Brito Lira,ANTONIO BRITO LIRA,1,unclassified,residential,,,,251.4
 202,Rua Antônio Calixtode Sousa,202,Rua Antônio Calixtode Sousa,ANTONIO CALIXTODE SOUSA,1,unclassified,residential,,,,330.3
 203,Rua Antônio Campos,203,Rua Antônio Campos,ANTONIO CAMPOS,1,unclassified,residential,,asphalt; paved,,668.1
-204,Rua Antônio Campos de Meneses,204,Rua Antônio Campos de Meneses,ANTONIO CAMPOS MENESES,1,unclassified,residential,,,,1054.7
+204,Rua Antônio Campos de Meneses,204,Rua Antônio Campos de Meneses,ANTONIO CAMPOS MENESES,1,unclassified,residential,,,,962.4
 205,Rua Antônio Capoeira,205,Rua Antônio Capoeira,ANTONIO CAPOEIRA,1,unclassified,residential,,,,164.8
 206,Rua Professor Antônio Carlos da Costa,206,Rua Professor Antônio Carlos da Costa,ANTONIO CARLOS COSTA,1,unclassified,residential,,,,211.8
 207,Rua Professor Antônio Carlos Maranhão,207,Rua Professor Antônio Carlos Maranhão,ANTONIO CARLOS MARANHAO,1,unclassified,residential,,,,470.8
@@ -262,8 +262,8 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 260,Rua Antônio Sales de Almeida,260,Rua Antônio Sales de Almeida,ANTONIO SALES ALMEIDA,1,unclassified,residential,,paved,,243.5
 261,Rua Antônio Soares da Silva,261,Rua Antônio Soares da Silva,ANTONIO SOARES SILVA,1,unclassified,residential,,,,467.0
 262,Rua Antônio Soares Filho,262,Rua Antônio Soares Filho,ANTONIO SOARES FILHO,1,unclassified,residential,,,,593.8
-263,Rua Antônio Solano de Almeida Lyra,263,Rua Antônio Solano de Almeida Lyra,ANTONIO SOLANO ALMEIDA LYRA,1,unclassified,residential,,unpaved,,240.2
-264,Travessa Antônio Sousa Barbosa,264,Travessa Antônio Sousa Barbosa,TRAVESSA ANTONIO SOUSA BARBOSA,1,unclassified,residential,,,,362.9
+263,Rua Antônio Solano de Almeida Lyra,263,Rua Antônio Solano de Almeida Lyra,ANTONIO SOLANO ALMEIDA LYRA,1,unclassified,residential,,unpaved,,186.5
+264,Rua Antônio Sousa Barbosa,264,Rua Antônio Sousa Barbosa,ANTONIO SOUSA BARBOSA,1,unclassified,residential,,,,294.7
 265,Rua António Tavares,265,Rua António Tavares,ANTONIO TAVARES,1,unclassified,residential,,,,220.1
 266,Rua António Tavares da Silva,266,Rua António Tavares da Silva,ANTONIO TAVARES SILVA,1,unclassified,residential,,,,111.3
 267,Rua Doutor Antônio Telha,267,Rua Doutor Antônio Telha,ANTONIO TELHA,1,unclassified,residential,,,,512.8
@@ -278,7 +278,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 276,Rua Apolônia Amorim,276,Rua Apolônia Amorim,APOLONIA AMORIM,1,unclassified,residential,50,,,672.3
 277,Rua Apolonio Pereira Neto,277,Rua Apolonio Pereira Neto,APOLONIO PEREIRA NETO,1,unclassified,residential,,,,42.6
 278,Rua Aprígio Pereira Nepomuceno,278,Rua Aprígio Pereira Nepomuceno,APRIGIO PEREIRA NEPOMUCENO,3,secondary,secondary,,paved,,1706.6
-279,Travessa Aprigio Veloso,279,Travessa Aprigio Veloso,TRAVESSA APRIGIO VELOSO,4,primary,primary; residential,30,asphalt,,187.5
+279,Rua Aprígio Veloso,279,Rua Aprígio Veloso,APRIGIO VELOSO,4,primary,primary; residential,30,asphalt,,974.8
 280,Rua Aratuba,280,Rua Aratuba,ARATUBA,2,tertiary,tertiary,,,,486.5
 281,Arco Metropolitano de Campina Grande,281,Arco Metropolitano de Campina Grande,ARCO METROPOLITANO CAMPINA GRANDE,3,secondary,primary_link; secondary,40; 50,asphalt,PB-095,12230.9
 282,Rua Arcoverde,282,Rua Arcoverde,ARCOVERDE,1,unclassified,residential,,,,190.5
@@ -289,7 +289,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 287,Rua Padre Aristides Ferreira da Cruz,287,Rua Padre Aristides Ferreira da Cruz,ARISTIDES FERREIRA CRUZ,4,primary,primary,,,,324.8
 288,Rua Aristides Lobo,288,Rua Aristides Lobo,ARISTIDES LOBO,1,unclassified,residential,,asphalt,,416.2
 289,Rua Aristides Olimpio Maia,289,Rua Aristides Olimpio Maia,ARISTIDES OLIMPIO MAIA,3,secondary,residential; secondary; tertiary,,paved,,3454.7
-290,Rua Arius,290,Rua Arius,ARIUS,1,unclassified,residential,,paved,,643.3
+290,Rua Arius,290,Rua Arius,ARIUS,1,unclassified,residential,,paved,,479.4
 291,Rua Arlinda Gomes de Medeiros,291,Rua Arlinda Gomes de Medeiros,ARLINDA GOMES MEDEIROS,1,unclassified,residential,,asphalt,,420.2
 292,Rua Arlindo Silva Amorim,292,Rua Arlindo Silva Amorim,ARLINDO SILVA AMORIM,1,unclassified,residential,,,,184.4
 293,Rua Armando Amorim Pereira,293,Rua Armando Amorim Pereira,ARMANDO AMORIM PEREIRA,1,unclassified,residential,,,,339.7
@@ -299,7 +299,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 297,Rua Arnaldo Luís de Melo,297,Rua Arnaldo Luís de Melo,ARNALDO LUIS MELO,1,unclassified,residential,,,,169.2
 298,Rua Arnaldo Miguel Leão,298,Rua Arnaldo Miguel Leão,ARNALDO MIGUEL LEAO,1,unclassified,unclassified,,,,889.1
 299,Rua Arnobio Araujo,299,Rua Arnobio Araujo,ARNOBIO ARAUJO,1,unclassified,residential,,,,838.5
-300,Rua Arnobio Muniz de Albuquerque,300,Rua Arnobio Muniz de Albuquerque,ARNOBIO MUNIZ ALBUQUERQUE,1,unclassified,residential,,,,702.9
+300,Rua Arnobio Muniz de Albuquerque,300,Rua Arnobio Muniz de Albuquerque,ARNOBIO MUNIZ ALBUQUERQUE,1,unclassified,residential,,,,619.7
 301,Rua Arnóbio Pereira de Araújo Filho,301,Rua Arnóbio Pereira de Araújo Filho,ARNOBIO PEREIRA ARAUJO FILHO,1,unclassified,residential,,,,286.7
 302,Rua Arnoldo Santos,302,Rua Arnoldo Santos,ARNOLDO SANTOS,1,unclassified,residential,,,,140.9
 303,Rua Doutor Aroldo Cruz,303,Rua Doutor Aroldo Cruz,AROLDO CRUZ,1,unclassified,residential,,,,365.8
@@ -316,12 +316,12 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 314,Rua Artur Ferreira de Castro,314,Rua Artur Ferreira de Castro,ARTUR FERREIRA CASTRO,1,unclassified,residential,,,,111.4
 315,Rua Deputado Ascendino Moura,315,Rua Deputado Ascendino Moura,ASCENDINO MOURA,1,unclassified,residential,,asphalt,,767.5
 316,Rua Ascendino Toscano Brito,316,Rua Ascendino Toscano Brito,ASCENDINO TOSCANO BRITO,1,unclassified,residential,,,,286.0
-317,Rua Ascendino Toscano de Brito,316,Rua Ascendino Toscano Brito,ASCENDINO TOSCANO BRITO,1,unclassified,residential,,,,659.6
+317,Rua Ascendino Toscano de Brito,316,Rua Ascendino Toscano Brito,ASCENDINO TOSCANO BRITO,1,unclassified,residential,,,,602.2
 318,Rua Assembleia de Deus,318,Rua Assembleia de Deus,ASSEMBLEIA DEUS,3,secondary,secondary,,asphalt,,343.0
 319,Avenida Assis Chateaubriand,319,Avenida Assis Chateaubriand,ASSIS CHATEAUBRIAND,2,tertiary,residential; tertiary,50,,,2501.9
 320,Avenida Assis Chateubriand,319,Avenida Assis Chateaubriand,ASSIS CHATEUBRIAND,5,trunk,,,,,6263.1
 321,Rua Doutor Augusto Almeida,321,Rua Doutor Augusto Almeida,AUGUSTO ALMEIDA,1,unclassified,residential,,,,195.3
-322,Rua Augusto Borborema,322,Rua Augusto Borborema,AUGUSTO BORBOREMA,1,unclassified,residential,,,,987.2
+322,Rua Augusto Borborema,322,Rua Augusto Borborema,AUGUSTO BORBOREMA,1,unclassified,residential,,,,777.8
 323,Travessa Augusto Borborema Dois,323,Travessa Augusto Borborema Dois,TRAVESSA AUGUSTO BORBOREMA DOIS,1,unclassified,residential,,,,161.8
 324,Rua Doutor Augusto Caldas,324,Rua Doutor Augusto Caldas,AUGUSTO CALDAS,1,unclassified,residential,,,,223.2
 325,Rua Augusto dos Anjos,325,Rua Augusto dos Anjos,AUGUSTO ANJOS,1,unclassified,residential,,sett,,272.2
@@ -338,7 +338,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 336,Rua Auta Leite,336,Rua Auta Leite,AUTA LEITE,1,unclassified,residential,,unpaved,,795.6
 337,Rua Bacharel Afonso Henrique Cavalcante,337,Rua Bacharel Afonso Henrique Cavalcante,BACHAREL AFONSO HENRIQUE CAVALCANTE,1,unclassified,residential,,,,557.2
 338,Rua Bacharel Plinio Lúcio Souto Lima,338,Rua Bacharel Plinio Lúcio Souto Lima,BACHAREL PLINIO LUCIO SOUTO LIMA,1,unclassified,residential,,,,411.4
-339,Rua Bahia,339,Rua Bahia,BAHIA,1,unclassified,residential,,,,517.4
+339,Rua Bahia,339,Rua Bahia,BAHIA,1,unclassified,residential,,,,476.8
 340,Rua Professor Balbino,340,Rua Professor Balbino,BALBINO,3,secondary,secondary; tertiary,,asphalt,,662.8
 341,Rua Baltazar Rodrigues dos Anjos,341,Rua Baltazar Rodrigues dos Anjos,BALTAZAR RODRIGUES ANJOS,1,unclassified,residential,,,,121.0
 342,Rua Baltazar Silva Gomes,342,Rua Baltazar Silva Gomes,BALTAZAR SILVA GOMES,1,unclassified,residential,,,,192.6
@@ -352,9 +352,9 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 350,Beco 31,350,Beco 31,BECO,1,unclassified,residential,30,asphalt,,132.2
 351,Beco Lafayete Amorim 3,351,Beco Lafayete Amorim 3,BECO LAFAYETE AMORIM 3,1,unclassified,residential,,,,44.4
 352,Travessa Beira Rio,352,Travessa Beira Rio,TRAVESSA BEIRA RIO,1,unclassified,residential,,,,344.7
-353,Travessa Belarmino Barbosa,353,Travessa Belarmino Barbosa,TRAVESSA BELARMINO BARBOSA,1,unclassified,residential; unclassified,,,,1194.5
+353,Rua Belarmino Barbosa,353,Rua Belarmino Barbosa,BELARMINO BARBOSA,1,unclassified,residential; unclassified,,,,941.4
 354,Rua Belarmino da Silva Amorim,354,Rua Belarmino da Silva Amorim,BELARMINO SILVA AMORIM,1,unclassified,residential,,,,105.0
-355,Rua Belarmino Timoteo de Sousa,355,Rua Belarmino Timoteo de Sousa,BELARMINO TIMOTEO SOUSA,1,unclassified,residential,,,,458.7
+355,Rua Belarmino Timoteo de Sousa,355,Rua Belarmino Timoteo de Sousa,BELARMINO TIMOTEO SOUSA,1,unclassified,residential,,,,386.1
 356,Rua Belém,356,Rua Belém,BELEM,1,unclassified,residential,,unpaved,,267.9
 357,Avenida Belgica,357,Avenida Belgica,BELGICA,1,unclassified,residential,40,,,226.3
 358,Rua Belmira Maria dos Santos,358,Rua Belmira Maria dos Santos,BELMIRA MARIA SANTOS,1,unclassified,residential,,,,207.8
@@ -422,7 +422,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 420,Rua Capitão João Alves de Lira,420,Rua Capitão João Alves de Lira,JOAO ALVES LIRA,1,unclassified,residential,,asphalt,,1990.7
 421,Rua Capitão João de Sá,421,Rua Capitão João de Sá,JOAO SA,1,unclassified,residential,40,asphalt,,481.1
 422,Rua Capitão José Amâncio Barbosa,422,Rua Capitão José Amâncio Barbosa,JOSE AMANCIO BARBOSA,1,unclassified,residential,40,paved,,241.3
-423,Rua Capitão Manoel do O,423,Rua Capitão Manoel do O,MANOEL O,1,unclassified,residential; service,,paved,,343.4
+423,Rua Capitão Manoel do O,423,Rua Capitão Manoel do O,MANOEL O,1,unclassified,residential; service,,paved,,218.2
 424,Rua Capitão Severino Mário Costa,424,Rua Capitão Severino Mário Costa,SEVERINO MARIO COSTA,1,unclassified,residential,,,,149.8
 425,Rua Cardoso Vieira,425,Rua Cardoso Vieira,CARDOSO VIEIRA,1,unclassified,pedestrian; residential,,asphalt; paving_stones,,373.3
 426,Rua Doutor Carlos Agra,426,Rua Doutor Carlos Agra,CARLOS AGRA,1,unclassified,residential,30,,,337.7
@@ -433,14 +433,14 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 431,Rua Carlos de Melo,431,Rua Carlos de Melo,CARLOS MELO,1,unclassified,residential,,,,99.0
 432,Rua Carlos Formiga Pereira,432,Rua Carlos Formiga Pereira,CARLOS FORMIGA PEREIRA,1,unclassified,residential,50,,,687.0
 433,Rua Professor Carlos Francisco Medeiros de Almeida,433,Rua Professor Carlos Francisco Medeiros de Almeida,CARLOS FRANCISCO MEDEIROS ALMEIDA,2,tertiary,residential; tertiary,,,,1624.0
-434,Rua Carlos Gomes,434,Rua Carlos Gomes,CARLOS GOMES,1,unclassified,residential,,,,378.5
+434,Rua Carlos Gomes,434,Rua Carlos Gomes,CARLOS GOMES,1,unclassified,residential,,,,268.8
 435,Rua Carlos Maringhela,435,Rua Carlos Maringhela,CARLOS MARINGHELA,1,unclassified,residential,,,,114.0
-436,Rua Carlos Moura,436,Rua Carlos Moura,CARLOS MOURA,1,unclassified,residential; unclassified,,,,1402.0
+436,Rua Carlos Moura,436,Rua Carlos Moura,CARLOS MOURA,1,unclassified,residential; unclassified,,,,1361.3
 437,Rua Carmelita Silva Araújo,437,Rua Carmelita Silva Araújo,CARMELITA SILVA ARAUJO,1,unclassified,residential,50,asphalt,,731.7
 438,Rua Carmem Abreu Silveira,438,Rua Carmem Abreu Silveira,CARMEM ABREU SILVEIRA,1,unclassified,residential,,unpaved,,267.0
 439,Rua Carmem Lucia,439,Rua Carmem Lucia,CARMEM LUCIA,1,unclassified,residential,,,,248.3
 440,Rua Carmem Miranda,440,Rua Carmem Miranda,CARMEM MIRANDA,1,unclassified,residential,40,,,630.2
-441,Rua Carneiro da Cunha,441,Rua Carneiro da Cunha,CARNEIRO CUNHA,1,unclassified,residential,20,sett,,431.6
+441,Rua Carneiro da Cunha,441,Rua Carneiro da Cunha,CARNEIRO CUNHA,1,unclassified,residential,20,sett,,351.2
 442,Rua Caruaru,442,Rua Caruaru,CARUARU,1,unclassified,residential,,,,88.3
 443,Rua Caruás,443,Rua Caruás,CARUAS,1,unclassified,residential,,,,201.8
 444,Rua Cassemiro de Abreu,444,Rua Cassemiro de Abreu,CASSEMIRO ABREU,1,unclassified,residential,,paved; sett,,319.8
@@ -468,7 +468,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 466,Rua Chile,466,Rua Chile,CHILE,1,unclassified,residential,,,,1145.6
 467,Rua Cicera Cecilia Feitosa,467,Rua Cicera Cecilia Feitosa,CICERA CECILIA FEITOSA,1,unclassified,residential,,,,226.1
 468,Rua Cícera Diniz da SIlva,468,Rua Cícera Diniz da SIlva,CICERA DINIZ SILVA,1,unclassified,residential; service,,,,194.6
-469,Rua Cicero Alexandrino,469,Rua Cicero Alexandrino,CICERO ALEXANDRINO,1,unclassified,residential; unclassified,,,,881.8
+469,Rua Cicero Alexandrino,469,Rua Cicero Alexandrino,CICERO ALEXANDRINO,1,unclassified,residential; unclassified,,,,824.5
 470,Travessa Cicero Alexandrino 1,470,Travessa Cicero Alexandrino 1,TRAVESSA CICERO ALEXANDRINO 1,1,unclassified,residential,,,,48.2
 471,Rua Cícero Alves Brito,471,Rua Cícero Alves Brito,CICERO ALVES BRITO,1,unclassified,residential,,,,234.3
 472,Rua Cicero Jacinto,472,Rua Cicero Jacinto,CICERO JACINTO,1,unclassified,residential,,,,230.1
@@ -479,7 +479,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 477,Travessa Cinco de Agosto,477,Travessa Cinco de Agosto,TRAVESSA CINCO AGOSTO,0,cycleway,service,,,,108.5
 478,Rua Cirilo Rodrigues de Araújo,478,Rua Cirilo Rodrigues de Araújo,CIRILO RODRIGUES ARAUJO,1,unclassified,residential,,,,167.0
 479,Rua Claudino Cesar de Castro,479,Rua Claudino Cesar de Castro,CLAUDINO CESAR CASTRO,1,unclassified,residential,,,,665.1
-480,Travessa Claudino Gabino,480,Travessa Claudino Gabino,TRAVESSA CLAUDINO GABINO,1,unclassified,residential,,,,159.0
+480,Rua Claudino Gabino,480,Rua Claudino Gabino,CLAUDINO GABINO,1,unclassified,residential,,,,115.6
 481,Rua Claudino Gabino de Oliveira,481,Rua Claudino Gabino de Oliveira,CLAUDINO GABINO OLIVEIRA,1,unclassified,residential,,,,461.4
 482,Rua Claudino Gonçalves de Oliveira,482,Rua Claudino Gonçalves de Oliveira,CLAUDINO GONCALVES OLIVEIRA,1,unclassified,residential,,paved,,1264.3
 483,Rua Claúdio Bezerra de Lima,483,Rua Claúdio Bezerra de Lima,CLAUDIO BEZERRA LIMA,1,unclassified,residential,,,,738.2
@@ -516,8 +516,8 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 514,Rua Conde de Monte Cristo,514,Rua Conde de Monte Cristo,CONDE MONTE CRISTO,2,tertiary,tertiary,,asphalt,,333.9
 515,Rua Conde Deu,515,Rua Conde Deu,CONDE DEU,1,unclassified,residential,,,,206.7
 516,Travessa Conde Monte Cristo,516,Travessa Conde Monte Cristo,TRAVESSA CONDE MONTE CRISTO,1,unclassified,residential,,,,72.1
-517,Rua Conego João Borges,517,Rua Conego João Borges,CONEGO JOAO BORGES,1,unclassified,residential,,,,572.8
-518,Rua Cônego Pequeno,518,Rua Cônego Pequeno,CONEGO PEQUENO,1,unclassified,residential,,dirt,,1485.0
+517,Rua Conego João Borges,517,Rua Conego João Borges,CONEGO JOAO BORGES,1,unclassified,residential,,,,481.2
+518,Rua Cônego Pequeno,518,Rua Cônego Pequeno,CONEGO PEQUENO,1,unclassified,residential,,dirt,,1126.5
 519,Avenida Confederação Suica,519,Avenida Confederação Suica,CONFEDERACAO SUICA,1,unclassified,residential,,,,142.3
 520,Rua Congonhas,520,Rua Congonhas,CONGONHAS,2,tertiary,residential; tertiary,,,,340.3
 521,Rua Conso Joaquim Barbosa Silva,521,Rua Conso Joaquim Barbosa Silva,CONSO JOAQUIM BARBOSA SILVA,1,unclassified,residential,,,,286.1
@@ -537,8 +537,8 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 535,Rua Coronel José Andre,535,Rua Coronel José Andre,JOSE ANDRE,1,unclassified,residential,,asphalt,,219.0
 536,Rua Coronel José Vicente,536,Rua Coronel José Vicente,JOSE VICENTE,1,unclassified,residential,,,,427.6
 537,Rua Coronel Lindolfo Albiquerque,537,Rua Coronel Lindolfo Albiquerque,LINDOLFO ALBIQUERQUE,1,unclassified,residential,,,,218.7
-538,Travessa Coronel Lindolfo Albuquerque,538,Travessa Coronel Lindolfo Albuquerque,TRAVESSA LINDOLFO ALBUQUERQUE,1,unclassified,residential,,asphalt,,699.5
-539,Rua Coronel Lindolfo de Albuquerque,539,Rua Coronel Lindolfo de Albuquerque,LINDOLFO ALBUQUERQUE,1,unclassified,residential,,paved,,453.7
+538,Rua Coronel Lindolfo Albuquerque,538,Rua Coronel Lindolfo Albuquerque,LINDOLFO ALBUQUERQUE,1,unclassified,residential,,asphalt,,301.7
+539,Rua Coronel Lindolfo de Albuquerque,538,Rua Coronel Lindolfo Albuquerque,LINDOLFO ALBUQUERQUE,1,unclassified,residential,,paved,,453.7
 540,Rua Coronel Lindolfo de Albuquerque Montenegro,540,Rua Coronel Lindolfo de Albuquerque Montenegro,LINDOLFO ALBUQUERQUE MONTENEGRO,1,unclassified,residential,,,,711.3
 541,Rua Coronel Salvino Figueiredo,541,Rua Coronel Salvino Figueiredo,SALVINO FIGUEIREDO,1,unclassified,residential,50,asphalt,,490.5
 542,Rua Coronel Wilson Vasconcelos,542,Rua Coronel Wilson Vasconcelos,WILSON VASCONCELOS,1,unclassified,residential,,,,256.2
@@ -557,7 +557,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 555,Rua Crizelda de Menezes Rodrigues,555,Rua Crizelda de Menezes Rodrigues,CRIZELDA MENEZES RODRIGUES,1,unclassified,residential,,,,83.4
 556,Rua Crysostomo Lucena de Holanda,556,Rua Crysostomo Lucena de Holanda,CRYSOSTOMO LUCENA HOLANDA,2,tertiary,tertiary,,,,997.7
 557,Rua Cuba,557,Rua Cuba,CUBA,1,unclassified,residential,,paved,,258.6
-558,Rua Curemas,558,Rua Curemas,CUREMAS,1,unclassified,residential,,,,511.8
+558,Rua Curemas,558,Rua Curemas,CUREMAS,1,unclassified,residential,,,,362.5
 559,Travessa Curemas Segunda,559,Travessa Curemas Segunda,TRAVESSA CUREMAS SEGUNDA,1,unclassified,residential,,,,60.0
 560,Rua Curitiba,560,Rua Curitiba,CURITIBA,1,unclassified,residential,,,,177.1
 561,Rua da Estrada,561,Rua da Estrada,ESTRADA,1,unclassified,unclassified,,,,1047.4
@@ -569,7 +569,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 567,Travessa da Borborema III,567,Travessa da Borborema III,TRAVESSA BORBOREMA III,1,unclassified,residential,,,,34.9
 568,Rua da Cerâmica,568,Rua da Cerâmica,CERAMICA,1,unclassified,residential,,,,750.9
 569,Rua da Chá,569,Rua da Chá,CHA,2,tertiary,tertiary,,unpaved,,1443.8
-570,Travessa da Conceição,570,Travessa da Conceição,TRAVESSA CONCEICAO,1,unclassified,residential,,,,993.1
+570,Rua da Conceição,570,Rua da Conceição,CONCEICAO,1,unclassified,residential,,,,936.3
 571,Rua da Independecia,572,Rua da Independência,INDEPENDECIA,2,tertiary,tertiary,,asphalt,,605.1
 572,Rua da Independência,572,Rua da Independência,INDEPENDENCIA,1,unclassified,residential,,asphalt,,150.0
 573,Rua da Oiticicas,573,Rua da Oiticicas,OITICICAS,1,unclassified,residential,40,,,306.8
@@ -578,7 +578,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 576,Rua da Vitória,576,Rua da Vitória,VITORIA,1,unclassified,residential,,,,462.6
 577,Rua Dagoberto Renato Damião de Araujo,577,Rua Dagoberto Renato Damião de Araujo,DAGOBERTO RENATO DAMIAO ARAUJO,1,unclassified,residential,,unpaved,,300.2
 578,Rua Dalila Brito de Oliveira,578,Rua Dalila Brito de Oliveira,DALILA BRITO OLIVEIRA,1,unclassified,residential,,,,1588.1
-579,Rua Damasco,579,Rua Damasco,DAMASCO,2,tertiary,residential; tertiary,,,,3105.4
+579,Rua Damasco,579,Rua Damasco,DAMASCO,2,tertiary,residential; tertiary,,,,3063.0
 580,Rua Damião José Rodrigues,580,Rua Damião José Rodrigues,DAMIAO JOSE RODRIGUES,1,unclassified,residential,,paved,,1172.7
 581,Rua Daniel Barbosa Oliveira,581,Rua Daniel Barbosa Oliveira,DANIEL BARBOSA OLIVEIRA,1,unclassified,residential,,,,98.9
 582,Rua Daniel Luiz Rodrigues,582,Rua Daniel Luiz Rodrigues,DANIEL LUIZ RODRIGUES,1,unclassified,residential,,,,1039.9
@@ -589,7 +589,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 587,Rua das Cambebas,587,Rua das Cambebas,CAMBEBAS,1,unclassified,residential,,,,151.0
 588,Rua das Castanholas,588,Rua das Castanholas,CASTANHOLAS,1,unclassified,residential,,,,363.7
 589,Rua das Catingueiras,589,Rua das Catingueiras,CATINGUEIRAS,1,unclassified,residential,,,,235.6
-590,Rua das Coroas de Frade,590,Rua das Coroas de Frade,COROAS FRADE,1,unclassified,residential,,,,401.8
+590,Rua das Coroas de Frade,590,Rua das Coroas de Frade,COROAS FRADE,1,unclassified,residential,,,,359.2
 591,Rua das Craibeiras,591,Rua das Craibeiras,CRAIBEIRAS,1,unclassified,residential,,,,202.7
 592,Rua das Embiras,592,Rua das Embiras,EMBIRAS,1,unclassified,residential,,,,259.3
 593,Rua das Gogóias,593,Rua das Gogóias,GOGOIAS,1,unclassified,residential,,,,152.1
@@ -614,7 +614,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 612,Rua Denize Alves Medeiros,612,Rua Denize Alves Medeiros,DENIZE ALVES MEDEIROS,1,unclassified,residential,,asphalt,,478.2
 613,Rua Marechal Deodoro da Fonseca,613,Rua Marechal Deodoro da Fonseca,DEODORO FONSECA,1,unclassified,residential,,,,1277.3
 614,Rua Desembargador Arquimedes Souto Maior,614,Rua Desembargador Arquimedes Souto Maior,ARQUIMEDES SOUTO MAIOR,3,secondary,residential; secondary,30,asphalt; paving_stones; unpaved,,561.3
-615,Rua Desembargador Azevedo,615,Rua Desembargador Azevedo,AZEVEDO,1,unclassified,residential,50,asphalt; paved,,883.3
+615,Rua Desembargador Azevedo,615,Rua Desembargador Azevedo,AZEVEDO,1,unclassified,residential,50,asphalt; paved,,807.8
 616,Rua Desembargador Emílio de Farias,616,Rua Desembargador Emílio de Farias,EMILIO FARIAS,1,unclassified,residential,,unpaved,,274.4
 617,Rua Desembargador Souto Maior,617,Rua Desembargador Souto Maior,SOUTO MAIOR,3,secondary,residential; secondary,50,paved,,667.2
 618,Rua Desembargador Trindade,618,Rua Desembargador Trindade,TRINDADE,1,unclassified,residential,50,asphalt; paved,,849.7
@@ -638,7 +638,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 636,Rua do Cruzeiro,636,Rua do Cruzeiro,CRUZEIRO,1,unclassified,residential,,,,282.4
 637,Rua do Filho,637,Rua do Filho,FILHO,1,unclassified,residential,,,,423.2
 638,Travessa do Ja 3,638,Travessa do Ja 3,TRAVESSA JA 3,1,unclassified,residential,,paved,,120.8
-639,Travessa do Jua,639,Travessa do Jua,TRAVESSA JUA,1,unclassified,residential,40,paved,,836.2
+639,Rua do Jua,639,Rua do Jua,JUA,1,unclassified,residential,40,paved,,759.2
 640,Rua do Progresso,640,Rua do Progresso,PROGRESSO,1,unclassified,residential,30,paving_stones,,153.5
 641,Praça do Rosario,641,Praça do Rosario,PRACA ROSARIO,0,cycleway,service,,concrete:plates,,94.3
 642,Estrada do Sitio Lago João Gomes,642,Estrada do Sitio Lago João Gomes,ESTRADA SITIO LAGO JOAO GOMES,1,unclassified,residential,,,,193.7
@@ -680,7 +680,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 678,Rua Doutora Neuza Brilhante,678,Rua Doutora Neuza Brilhante,NEUZA BRILHANTE,1,unclassified,residential,,,,109.9
 679,Rua Doze,679,Rua Doze,DOZE,1,unclassified,residential,,,,133.9
 680,Rua Dublin,680,Rua Dublin,DUBLIN,1,unclassified,residential,,,,467.1
-681,Rua Dulce Amorim,681,Rua Dulce Amorim,DULCE AMORIM,1,unclassified,residential; service,,,,810.1
+681,Rua Dulce Amorim,681,Rua Dulce Amorim,DULCE AMORIM,1,unclassified,residential; service,,,,606.5
 682,Rua Dulce Escorel,682,Rua Dulce Escorel,DULCE ESCOREL,1,unclassified,residential,,,,205.7
 683,Rua Duque de Caxias,683,Rua Duque de Caxias,DUQUE CAXIAS,1,unclassified,residential,,paved,,1312.6
 684,Rua Edésio Silva,684,Rua Edésio Silva,EDESIO SILVA,1,unclassified,residential; service,,paved,,2047.4
@@ -712,7 +712,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 710,Rua Elias Asfora,710,Rua Elias Asfora,ELIAS ASFORA,1,unclassified,residential,,,,114.7
 711,Rua Elias Bezerra Melo,711,Rua Elias Bezerra Melo,ELIAS BEZERRA MELO,1,unclassified,residential,,,,283.3
 712,Rua Elias F Araujo,712,Rua Elias F Araujo,ELIAS F ARAUJO,1,unclassified,residential,,,,74.9
-713,Rua Elias Gomes de Moura,713,Rua Elias Gomes de Moura,ELIAS GOMES MOURA,1,unclassified,residential,20; 30,unpaved,,397.3
+713,Rua Elias Gomes de Moura,713,Rua Elias Gomes de Moura,ELIAS GOMES MOURA,1,unclassified,residential,20; 30,unpaved,,357.9
 714,Rua Elisa Ferreira Catao,714,Rua Elisa Ferreira Catao,ELISA FERREIRA CATAO,1,unclassified,residential,,,,242.4
 715,Rua Elisabeth Arruda,715,Rua Elisabeth Arruda,ELISABETH ARRUDA,1,unclassified,residential,,,,549.6
 716,Rua Elisio Bezerra de Melo,716,Rua Elisio Bezerra de Melo,ELISIO BEZERRA MELO,3,secondary,secondary,,asphalt,PB-100,53.2
@@ -722,7 +722,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 720,Rua Elizabete Buarque Borba Gusmão,720,Rua Elizabete Buarque Borba Gusmão,ELIZABETE BUARQUE BORBA GUSMAO,1,unclassified,residential,,,,108.5
 721,Rua Elizabete de Oliveira Braga,721,Rua Elizabete de Oliveira Braga,ELIZABETE OLIVEIRA BRAGA,1,unclassified,residential,,,,640.8
 722,Rua Elizabeth Arruda,722,Rua Elizabeth Arruda,ELIZABETH ARRUDA,1,unclassified,residential,,,,49.7
-723,Rua Doutor Elpídio de Almeida,723,Rua Doutor Elpídio de Almeida,ELPIDIO ALMEIDA,3,secondary,residential; secondary,40,asphalt; sett,,5115.2
+723,Rua Doutor Elpídio de Almeida,723,Rua Doutor Elpídio de Almeida,ELPIDIO ALMEIDA,3,secondary,residential; secondary,40,asphalt; sett,,4991.8
 724,Travessa Elpidio de Almeida 2,724,Travessa Elpidio de Almeida 2,TRAVESSA ELPIDIO ALMEIDA 2,1,unclassified,residential,,,,94.6
 725,Rua Elvira Almeida Castro,725,Rua Elvira Almeida Castro,ELVIRA ALMEIDA CASTRO,1,unclassified,residential,,,,394.3
 726,Rua Elvira Carmem Silva,726,Rua Elvira Carmem Silva,ELVIRA CARMEM SILVA,1,unclassified,residential,,,,125.0
@@ -768,7 +768,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 766,Rua Esmeralda de Paiva Maia,766,Rua Esmeralda de Paiva Maia,ESMERALDA PAIVA MAIA,1,unclassified,residential,,paved,,524.3
 767,Rua Esmeralda Viana da Silva,767,Rua Esmeralda Viana da Silva,ESMERALDA VIANA SILVA,1,unclassified,residential,20,paved,,404.4
 768,Rua Espírito Santo,768,Rua Espírito Santo,ESPIRITO SANTO,1,unclassified,residential,,paved,,2390.2
-769,Rua Estácio de Sá,769,Rua Estácio de Sá,ESTACIO SA,1,unclassified,residential,,sett,,750.7
+769,Rua Estácio de Sá,769,Rua Estácio de Sá,ESTACIO SA,1,unclassified,residential,,sett,,681.0
 770,Avenida Estados Unidos,770,Avenida Estados Unidos,ESTADOS UNIDOS,1,unclassified,residential,,,,497.3
 771,Rua Estela Costa,771,Rua Estela Costa,ESTELA COSTA,1,unclassified,residential,,,,83.7
 772,Rua Estelita Cruz,772,Rua Estelita Cruz,ESTELITA CRUZ,1,unclassified,residential,40,asphalt,,1393.1
@@ -780,7 +780,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 778,Rua Euclides Carolino Lima,778,Rua Euclides Carolino Lima,EUCLIDES CAROLINO LIMA,1,unclassified,residential,,,,283.4
 779,Rua Euclides de Vasconcelos Sousa,779,Rua Euclides de Vasconcelos Sousa,EUCLIDES VASCONCELOS SOUSA,1,unclassified,residential,,,,140.6
 780,Rua Euclides Lima,780,Rua Euclides Lima,EUCLIDES LIMA,1,unclassified,residential,,,,254.0
-781,Rua Euclides Severiano,781,Rua Euclides Severiano,EUCLIDES SEVERIANO,1,unclassified,residential,,sett,,565.3
+781,Rua Euclides Severiano,781,Rua Euclides Severiano,EUCLIDES SEVERIANO,1,unclassified,residential,,sett,,528.3
 782,Rua Euclides Vilar,782,Rua Euclides Vilar,EUCLIDES VILAR,1,unclassified,residential,,asphalt,,90.2
 783,Rua Eudes Rodrigues Chaves,783,Rua Eudes Rodrigues Chaves,EUDES RODRIGUES CHAVES,1,unclassified,residential,,,,202.5
 784,Rua Eufrazio de Almeida,784,Rua Eufrazio de Almeida,EUFRAZIO ALMEIDA,1,unclassified,residential,30,unpaved,,97.1
@@ -820,7 +820,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 818,Rua Fabricio Andrade de Queirós,818,Rua Fabricio Andrade de Queirós,FABRICIO ANDRADE QUEIROS,1,unclassified,residential,,paved,,372.4
 819,Rua Farid Abdala Rached,819,Rua Farid Abdala Rached,FARID ABDALA RACHED,1,unclassified,residential,,,,159.4
 820,Rua Farmacêutico João Dantas Nobrega,820,Rua Farmacêutico João Dantas Nobrega,FARMACEUTICO JOAO DANTAS NOBREGA,1,unclassified,residential,,,,1023.7
-821,Rua Farmacêutico João Nóbrega,821,Rua Farmacêutico João Nóbrega,FARMACEUTICO JOAO NOBREGA,1,unclassified,residential; service,,,,544.5
+821,Rua Farmacêutico João Nóbrega,821,Rua Farmacêutico João Nóbrega,FARMACEUTICO JOAO NOBREGA,1,unclassified,residential; service,,,,473.7
 822,Rua Faustina Lucia,822,Rua Faustina Lucia,FAUSTINA LUCIA,1,unclassified,residential,,,,248.6
 823,Rua Fausto da Costa Agra,823,Rua Fausto da Costa Agra,FAUSTO COSTA AGRA,1,unclassified,residential,,,,95.6
 824,Rua Felipe Camarão,824,Rua Felipe Camarão,FELIPE CAMARAO,1,unclassified,residential,,,,294.9
@@ -855,7 +855,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 853,Rua Florianópolis,853,Rua Florianópolis,FLORIANOPOLIS,1,unclassified,residential,,paved; unpaved,,965.7
 854,Avenida Florida,854,Avenida Florida,FLORIDA,1,unclassified,residential,,,,19.1
 855,Praça Florinda da Silva Colaco,855,Praça Florinda da Silva Colaco,PRACA FLORINDA SILVA COLACO,1,unclassified,residential,,,,78.5
-856,Rua Florípedes Coutinho,856,Rua Florípedes Coutinho,FLORIPEDES COUTINHO,1,unclassified,residential,,asphalt,,1577.8
+856,Rua Florípedes Coutinho,856,Rua Florípedes Coutinho,FLORIPEDES COUTINHO,1,unclassified,residential,,asphalt,,1474.3
 857,Rua Florípedes Pontes,857,Rua Florípedes Pontes,FLORIPEDES PONTES,1,unclassified,residential,,,,149.2
 858,Rua Fortaleza,858,Rua Fortaleza,FORTALEZA,1,unclassified,residential,,unpaved,,482.0
 859,Rua Francenilson Procopio dos Santos,859,Rua Francenilson Procopio dos Santos,FRANCENILSON PROCOPIO SANTOS,1,unclassified,residential,,,,328.2
@@ -864,7 +864,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 862,Rua Francinete Gomes Costa,862,Rua Francinete Gomes Costa,FRANCINETE GOMES COSTA,1,unclassified,residential,,,,126.8
 863,Rua Francisco Adelino de Melo,863,Rua Francisco Adelino de Melo,FRANCISCO ADELINO MELO,1,unclassified,residential,,,,219.4
 864,Rua Francisco Afonso,864,Rua Francisco Afonso,FRANCISCO AFONSO,2,tertiary,residential; tertiary,,asphalt,,848.6
-865,Travessa Francisco Afonso Albuquerque,865,Travessa Francisco Afonso Albuquerque,TRAVESSA FRANCISCO AFONSO ALBUQUERQUE,2,tertiary,residential; tertiary,,asphalt,,429.8
+865,Rua Francisco Afonso Albuquerque,865,Rua Francisco Afonso Albuquerque,FRANCISCO AFONSO ALBUQUERQUE,2,tertiary,residential; tertiary,,asphalt,,198.3
 866,Rua Francisco Afonso Albuquerque I,866,Rua Francisco Afonso Albuquerque I,FRANCISCO AFONSO ALBUQUERQUE I,1,unclassified,residential,,asphalt,,146.5
 867,Rua Francisco Afonso Albuquerque II,867,Rua Francisco Afonso Albuquerque II,FRANCISCO AFONSO ALBUQUERQUE II,1,unclassified,residential,,,,147.7
 868,Rua Francisco Alves,868,Rua Francisco Alves,FRANCISCO ALVES,1,unclassified,residential,50,,,1335.3
@@ -877,10 +877,10 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 875,Rua Francisco Assis Gouveia,875,Rua Francisco Assis Gouveia,FRANCISCO ASSIS GOUVEIA,1,unclassified,residential,20,paved,,1173.1
 876,Rua Francisco Bento Soares,876,Rua Francisco Bento Soares,FRANCISCO BENTO SOARES,1,unclassified,residential,,,,551.8
 877,Rua Francisco Borges da Costa,877,Rua Francisco Borges da Costa,FRANCISCO BORGES COSTA,2,tertiary,residential; tertiary,50,asphalt,,369.3
-878,Rua Doutor Francisco Brasileiro,878,Rua Doutor Francisco Brasileiro,FRANCISCO BRASILEIRO,1,unclassified,residential,40,,,596.4
+878,Rua Doutor Francisco Brasileiro,878,Rua Doutor Francisco Brasileiro,FRANCISCO BRASILEIRO,1,unclassified,residential,40,,,516.0
 879,Rua Francisco Caetano da Silva,879,Rua Francisco Caetano da Silva,FRANCISCO CAETANO SILVA,1,unclassified,residential,,sett,,232.5
 880,Rua Francisco Calixto,880,Rua Francisco Calixto,FRANCISCO CALIXTO,1,unclassified,residential,50,,,547.8
-881,Travessa Prefeito Francisco Camilo,881,Travessa Prefeito Francisco Camilo,TRAVESSA FRANCISCO CAMILO,1,unclassified,residential,,asphalt,,448.4
+881,Rua Prefeito Francisco Camilo,881,Rua Prefeito Francisco Camilo,FRANCISCO CAMILO,1,unclassified,residential,,asphalt,,387.6
 882,Rua Doutor Francisco Celestino FIlho,882,Rua Doutor Francisco Celestino FIlho,FRANCISCO CELESTINO FILHO,1,unclassified,residential,,,,343.5
 883,Rua Francisco Colares,883,Rua Francisco Colares,FRANCISCO COLARES,1,unclassified,residential,,,,66.9
 884,Rua Francisco da Nobrega,884,Rua Francisco da Nobrega,FRANCISCO NOBREGA,1,unclassified,residential,,,,74.2
@@ -911,7 +911,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 909,Rua Francisco Pereira Pinto,909,Rua Francisco Pereira Pinto,FRANCISCO PEREIRA PINTO,1,unclassified,residential,,,,285.4
 910,Rua Doutor Francisco Pinto de Oliveira,910,Rua Doutor Francisco Pinto de Oliveira,FRANCISCO PINTO OLIVEIRA,1,unclassified,residential,,,,172.9
 911,Avenida Doutor Francisco Pinto Oliveira,910,Rua Doutor Francisco Pinto de Oliveira,FRANCISCO PINTO OLIVEIRA,2,tertiary,residential; tertiary,50,,,930.7
-912,Rua Francisco Procópio dos Santos,912,Rua Francisco Procópio dos Santos,FRANCISCO PROCOPIO SANTOS,1,unclassified,residential,,,,190.5
+912,Rua Francisco Procópio dos Santos,912,Rua Francisco Procópio dos Santos,FRANCISCO PROCOPIO SANTOS,1,unclassified,residential,,,,141.8
 913,Rua Francisco Queiroga de Alencar,913,Rua Francisco Queiroga de Alencar,FRANCISCO QUEIROGA ALENCAR,1,unclassified,residential,,,,444.4
 914,Rua Francisco Rilton Nunes Gomes,914,Rua Francisco Rilton Nunes Gomes,FRANCISCO RILTON NUNES GOMES,1,unclassified,residential,,,,47.7
 915,Rua Francisco Roberto,915,Rua Francisco Roberto,FRANCISCO ROBERTO,1,unclassified,residential,,,,502.3
@@ -940,7 +940,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 938,Rua Gabriela Vitor de Vasconcelos,938,Rua Gabriela Vitor de Vasconcelos,GABRIELA VITOR VASCONCELOS,1,unclassified,residential,,,,810.6
 939,Rua Galdina Barbosa Silveira,939,Rua Galdina Barbosa Silveira,GALDINA BARBOSA SILVEIRA,1,unclassified,residential,,,,158.0
 940,Rua Garanhuns,940,Rua Garanhuns,GARANHUNS,1,unclassified,residential,,,,1296.8
-941,Rua Gasparino Barreto,941,Rua Gasparino Barreto,GASPARINO BARRETO,3,secondary,residential; secondary,,paved,,544.0
+941,Rua Gasparino Barreto,941,Rua Gasparino Barreto,GASPARINO BARRETO,3,secondary,residential; secondary,,paved,,402.8
 942,Rua Gaston de Oliveira Gonzaga,942,Rua Gaston de Oliveira Gonzaga,GASTON OLIVEIRA GONZAGA,1,unclassified,residential,,,,173.9
 943,Rua Genario Barbosa,943,Rua Genario Barbosa,GENARIO BARBOSA,1,unclassified,residential,,,,87.1
 944,Rua Genaro Cavalcante de Queiroz,944,Rua Genaro Cavalcante de Queiroz,GENARO CAVALCANTE QUEIROZ,1,unclassified,residential,,,,199.2
@@ -976,7 +976,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 974,Rua Germiniano Crispim de Farias,974,Rua Germiniano Crispim de Farias,GERMINIANO CRISPIM FARIAS,1,unclassified,residential,,,,119.0
 975,Rua Gerônimo Queiroz,975,Rua Gerônimo Queiroz,GERONIMO QUEIROZ,1,unclassified,residential,45,paved,,168.5
 976,Rua Gerson Genuino de Melo,976,Rua Gerson Genuino de Melo,GERSON GENUINO MELO,1,unclassified,residential,,,,76.0
-977,Rua Getúlio Cavalcante,977,Rua Getúlio Cavalcante,GETULIO CAVALCANTE,2,tertiary,residential; service; tertiary,,,,2355.5
+977,Rua Getúlio Cavalcante,977,Rua Getúlio Cavalcante,GETULIO CAVALCANTE,2,tertiary,residential; service; tertiary,,,,2299.5
 978,Avenida Presidente Getúlio Vargas,978,Avenida Presidente Getúlio Vargas,GETULIO VARGAS,4,primary,primary,50,asphalt,,1402.5
 979,Rua Professor Giberlan Monteiro,979,Rua Professor Giberlan Monteiro,GIBERLAN MONTEIRO,1,unclassified,residential,,,,234.6
 980,Rua Gilberto Pereira,980,Rua Gilberto Pereira,GILBERTO PEREIRA,3,secondary,residential; secondary,,paved,,518.1
@@ -988,7 +988,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 986,Rua Giló Guedes,986,Rua Giló Guedes,GILO GUEDES,4,primary,primary,40,asphalt,BR-104,1477.6
 987,Rua Gilson Bezerra de Souza,987,Rua Gilson Bezerra de Souza,GILSON BEZERRA SOUZA,1,unclassified,residential,40,,,393.9
 988,Rua Gilson Marinho da Silva,988,Rua Gilson Marinho da Silva,GILSON MARINHO SILVA,1,unclassified,residential,,paved,,294.9
-989,Rua Gilvan Barbosa,989,Rua Gilvan Barbosa,GILVAN BARBOSA,1,unclassified,residential,,,,470.4
+989,Rua Gilvan Barbosa,989,Rua Gilvan Barbosa,GILVAN BARBOSA,1,unclassified,residential,,,,403.2
 990,Rua Gilvan Patriota,990,Rua Gilvan Patriota,GILVAN PATRIOTA,1,unclassified,unclassified,,,,886.8
 991,Rua Gilvan Patriota da Silva,991,Rua Gilvan Patriota da Silva,GILVAN PATRIOTA SILVA,1,unclassified,residential,,,,635.1
 992,Rua Giocando Dias,992,Rua Giocando Dias,GIOCANDO DIAS,1,unclassified,residential,,,,110.5
@@ -1066,7 +1066,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1064,Rua Padre Ibiapina,1064,Rua Padre Ibiapina,IBIAPINA,1,unclassified,residential,,,,129.7
 1065,Rua Idelfonso Aires,1065,Rua Idelfonso Aires,IDELFONSO AIRES,1,unclassified,residential,50,asphalt; paved,,569.9
 1066,Rua Idelfonso Souto Maior,1066,Rua Idelfonso Souto Maior,IDELFONSO SOUTO MAIOR,1,unclassified,residential,,,,74.7
-1067,Travessa Igarassu,1067,Travessa Igarassu,TRAVESSA IGARASSU,1,unclassified,residential,,,,399.5
+1067,Rua Igarassu,1067,Rua Igarassu,IGARASSU,1,unclassified,residential,,,,283.8
 1068,Rua Ilheus,1068,Rua Ilheus,ILHEUS,1,unclassified,residential,,,,178.1
 1069,Rua Ilma Ramos Lúcio Pedrosa,1069,Rua Ilma Ramos Lúcio Pedrosa,ILMA RAMOS LUCIO PEDROSA,1,unclassified,residential,,,,225.4
 1070,Rua Inacia Ana de Souza,1070,Rua Inacia Ana de Souza,INACIA ANA SOUZA,1,unclassified,residential,,,,82.5
@@ -1128,13 +1128,13 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1126,Rua Itan Pereira,1126,Rua Itan Pereira,ITAN PEREIRA,1,unclassified,residential,,unpaved,,73.1
 1127,Avenida Iugoslavia,1127,Avenida Iugoslavia,IUGOSLAVIA,1,unclassified,residential,,,,140.9
 1128,Rua Ivaldo Marquês de Melo,1128,Rua Ivaldo Marquês de Melo,IVALDO MARQUES MELO,1,unclassified,residential,,,,189.3
-1129,Rua Ivan Gomes,1129,Rua Ivan Gomes,IVAN GOMES,1,unclassified,residential,,,,197.7
+1129,Rua Ivan Gomes,1129,Rua Ivan Gomes,IVAN GOMES,1,unclassified,residential,,,,130.1
 1130,Rua Ivan Sodre,1130,Rua Ivan Sodre,IVAN SODRE,1,unclassified,residential,,,,485.2
 1131,Rua Ivanildo Barbosa Pessoa,1131,Rua Ivanildo Barbosa Pessoa,IVANILDO BARBOSA PESSOA,1,unclassified,residential,,,,480.9
 1132,Rua Ivson Ribeiro Agra,1132,Rua Ivson Ribeiro Agra,IVSON RIBEIRO AGRA,1,unclassified,residential,,,,403.9
 1133,Rua Izabel Pereira da Silva,1133,Rua Izabel Pereira da Silva,IZABEL PEREIRA SILVA,1,unclassified,residential,,,,246.1
 1134,Rua Professor Jacinto Neves,1134,Rua Professor Jacinto Neves,JACINTO NEVES,1,unclassified,residential,,,,165.8
-1135,Travessa Deputado Jader Medeiros,1135,Travessa Deputado Jader Medeiros,TRAVESSA JADER MEDEIROS,1,unclassified,residential,,paved,,283.2
+1135,Rua Deputado Jader Medeiros,1135,Rua Deputado Jader Medeiros,JADER MEDEIROS,1,unclassified,residential,,paved,,211.8
 1136,Rua Deputado Jadermedeiros,1136,Rua Deputado Jadermedeiros,JADERMEDEIROS,1,unclassified,residential,,,,230.5
 1137,Rua Jafé Medeiros,1137,Rua Jafé Medeiros,JAFE MEDEIROS,1,unclassified,residential,,,,260.6
 1138,Rua Jaime Barbosa da Silva,1138,Rua Jaime Barbosa da Silva,JAIME BARBOSA SILVA,1,unclassified,residential,,,,159.0
@@ -1244,7 +1244,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1242,Rua João Martins Sobrinho,1242,Rua João Martins Sobrinho,JOAO MARTINS SOBRINHO,1,unclassified,residential,,,,338.2
 1243,Rua João Mauricio de Medeiros,1243,Rua João Mauricio de Medeiros,JOAO MAURICIO MEDEIROS,1,unclassified,residential,,asphalt,,452.2
 1244,Rua João Miguel,1244,Rua João Miguel,JOAO MIGUEL,1,unclassified,residential,,,,484.4
-1245,Rua João Miguel Leão,1245,Rua João Miguel Leão,JOAO MIGUEL LEAO,2,tertiary,residential; tertiary; unclassified,,,,4777.2
+1245,Rua João Miguel Leão,1245,Rua João Miguel Leão,JOAO MIGUEL LEAO,2,tertiary,residential; tertiary; unclassified,,,,4556.1
 1246,Rua João Monteiro,1246,Rua João Monteiro,JOAO MONTEIRO,1,unclassified,residential,,,,307.6
 1247,Rua Doutor João Moura,1247,Rua Doutor João Moura,JOAO MOURA,3,secondary,secondary,30,asphalt,,747.7
 1248,Rua João Noberto Silva,1248,Rua João Noberto Silva,JOAO NOBERTO SILVA,1,unclassified,residential,,,,69.9
@@ -1262,7 +1262,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1260,Rua João Pontes,1260,Rua João Pontes,JOAO PONTES,1,unclassified,residential,,,,101.8
 1261,Rua João Quirino,1261,Rua João Quirino,JOAO QUIRINO,3,secondary,secondary,40; 50,paved,,1935.5
 1262,Rua João Ribeiro,1262,Rua João Ribeiro,JOAO RIBEIRO,1,unclassified,residential,,,,1160.7
-1263,Rua Professor João Rodrigues,1263,Rua Professor João Rodrigues,JOAO RODRIGUES,1,unclassified,residential,,asphalt,,497.8
+1263,Rua Professor João Rodrigues,1263,Rua Professor João Rodrigues,JOAO RODRIGUES,1,unclassified,residential,,asphalt,,423.8
 1264,Rua João Rodrigues da Silva,1264,Rua João Rodrigues da Silva,JOAO RODRIGUES SILVA,1,unclassified,residential,,,,162.6
 1265,Rua João Rufino Ribeiro,1265,Rua João Rufino Ribeiro,JOAO RUFINO RIBEIRO,1,unclassified,residential,,,,204.1
 1266,Rua Doutor João Sales,1266,Rua Doutor João Sales,JOAO SALES,1,unclassified,residential,,,,415.4
@@ -1270,12 +1270,12 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1268,Rua João Severinho da Silva,1268,Rua João Severinho da Silva,JOAO SEVERINHO SILVA,1,unclassified,residential,,,,254.4
 1269,Rua João Silveira Guimaraes,1269,Rua João Silveira Guimaraes,JOAO SILVEIRA GUIMARAES,1,unclassified,residential,,unpaved,,185.5
 1270,Rua João Siqueira Luna,1270,Rua João Siqueira Luna,JOAO SIQUEIRA LUNA,1,unclassified,residential,,,,78.6
-1271,Travessa João Souto Maior,1271,Travessa João Souto Maior,TRAVESSA JOAO SOUTO MAIOR,1,unclassified,residential,30,,,1160.6
+1271,Rua João Souto Maior,1271,Rua João Souto Maior,JOAO SOUTO MAIOR,1,unclassified,residential,30,,,1038.2
 1272,Avenida João Suassuna,1272,Avenida João Suassuna,JOAO SUASSUNA,3,secondary,secondary,45; 50,asphalt; paved,,2511.0
 1273,Rua João Tamandua,1273,Rua João Tamandua,JOAO TAMANDUA,2,tertiary,residential; tertiary,,,,305.2
 1274,Rua Doutor João Tavares,1274,Rua Doutor João Tavares,JOAO TAVARES,2,tertiary,residential; tertiary,,asphalt,,914.2
 1275,Rua João Tavares de Brito,1275,Rua João Tavares de Brito,JOAO TAVARES BRITO,1,unclassified,residential,,,,377.5
-1276,Rua João Uchôa,1276,Rua João Uchôa,JOAO UCHOA,1,unclassified,residential,,paved; unpaved,,413.4
+1276,Rua João Uchôa,1276,Rua João Uchôa,JOAO UCHOA,1,unclassified,residential,,paved; unpaved,,385.6
 1277,Rua João Verissimo de Souza,1277,Rua João Verissimo de Souza,JOAO VERISSIMO SOUZA,1,unclassified,residential,,,,102.2
 1278,Rua João Viana Amorim Guedes,1278,Rua João Viana Amorim Guedes,JOAO VIANA AMORIM GUEDES,2,tertiary,residential; tertiary,,,,796.0
 1279,Rua João Viana Guedes,1278,Rua João Viana Amorim Guedes,JOAO VIANA GUEDES,1,unclassified,residential,,,,190.4
@@ -1297,13 +1297,13 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1295,Rua Joaquim Firmino de Almeida,1295,Rua Joaquim Firmino de Almeida,JOAQUIM FIRMINO ALMEIDA,1,unclassified,residential,,,,79.9
 1296,Rua Joaquim Francisco Passos,1296,Rua Joaquim Francisco Passos,JOAQUIM FRANCISCO PASSOS,1,unclassified,residential,,,,252.5
 1297,Rua Joaquim José do Vale,1297,Rua Joaquim José do Vale,JOAQUIM JOSE VALE,1,unclassified,residential,40,,,878.0
-1298,Travessa Joaquim Marquês Patricio,1298,Travessa Joaquim Marquês Patricio,TRAVESSA JOAQUIM MARQUES PATRICIO,1,unclassified,residential,,,,1121.2
+1298,Rua Joaquim Marquês Patricio,1298,Rua Joaquim Marquês Patricio,JOAQUIM MARQUES PATRICIO,1,unclassified,residential,,,,1049.7
 1299,Rua Joaquim Mendonça Costa,1299,Rua Joaquim Mendonça Costa,JOAQUIM MENDONCA COSTA,1,unclassified,residential,30,,,296.9
 1300,Rua Joaquim Monteiro da Silva,1300,Rua Joaquim Monteiro da Silva,JOAQUIM MONTEIRO SILVA,1,unclassified,residential,,,,414.6
 1301,Rua Joaquim Nabuco,1301,Rua Joaquim Nabuco,JOAQUIM NABUCO,1,unclassified,residential,,,,171.5
 1302,Rua Joaquim P Medeiros,1302,Rua Joaquim P Medeiros,JOAQUIM P MEDEIROS,1,unclassified,residential,,paved,,493.9
 1303,Rua Joaquim Tavares de Souza,1303,Rua Joaquim Tavares de Souza,JOAQUIM TAVARES SOUZA,1,unclassified,residential,,,,125.1
-1304,Rua Joaquim Vieira,1304,Rua Joaquim Vieira,JOAQUIM VIEIRA,1,unclassified,residential; unclassified,,,,462.3
+1304,Rua Joaquim Vieira,1304,Rua Joaquim Vieira,JOAQUIM VIEIRA,1,unclassified,residential; unclassified,,,,388.4
 1305,Rua Joaquim Vieira de Miranda,1305,Rua Joaquim Vieira de Miranda,JOAQUIM VIEIRA MIRANDA,1,unclassified,residential,,,,105.6
 1306,Rua Joaquim Zeca da Silva,1306,Rua Joaquim Zeca da Silva,JOAQUIM ZECA SILVA,1,unclassified,residential,50,,,648.2
 1307,Rua Jobedis Magno de Brito,1307,Rua Jobedis Magno de Brito,JOBEDIS MAGNO BRITO,1,unclassified,residential,,,,422.1
@@ -1324,7 +1324,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1322,Rua Jornalista Walter Mendonça,1322,Rua Jornalista Walter Mendonça,WALTER MENDONCA,1,unclassified,residential,,,,464.9
 1323,Rua Josafá César Falcão,1323,Rua Josafá César Falcão,JOSAFA CESAR FALCAO,1,unclassified,residential,,sett,,519.9
 1324,Rua José A Pimentel,1324,Rua José A Pimentel,JOSE A PIMENTEL,1,unclassified,residential,,paved,,274.4
-1325,Rua José Adelino de Melo,1325,Rua José Adelino de Melo,JOSE ADELINO MELO,1,unclassified,residential; service,,asphalt; paved; sett,,911.3
+1325,Rua José Adelino de Melo,1325,Rua José Adelino de Melo,JOSE ADELINO MELO,1,unclassified,residential; service,,asphalt; paved; sett,,830.3
 1326,Rua José Adnoeste Roberto,1326,Rua José Adnoeste Roberto,JOSE ADNOESTE ROBERTO,1,unclassified,residential,,,,283.7
 1327,Rodovia Engenheiro José Afonso Gonçalves Macedo,1327,Rodovia Engenheiro José Afonso Gonçalves Macedo,RODOVIA JOSE AFONSO GONCALVES MACEDO,3,secondary,secondary,,asphalt,PB-138,18647.1
 1328,Rua José Agostinho do Nascimento,1328,Rua José Agostinho do Nascimento,JOSE AGOSTINHO NASCIMENTO,1,unclassified,residential,40,,,965.8
@@ -1342,7 +1342,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1340,Rua José Antônio Eufrazino,1340,Rua José Antônio Eufrazino,JOSE ANTONIO EUFRAZINO,1,unclassified,residential,,,,30.6
 1341,Rua José Antônio Gouveia,1341,Rua José Antônio Gouveia,JOSE ANTONIO GOUVEIA,1,unclassified,residential,,,,328.2
 1342,Rua José Aprígio Carneiro,1342,Rua José Aprígio Carneiro,JOSE APRIGIO CARNEIRO,1,unclassified,residential,40,,,525.1
-1343,Rua José Aranha,1343,Rua José Aranha,JOSE ARANHA,1,unclassified,residential,,paved; unpaved,,834.6
+1343,Rua José Aranha,1343,Rua José Aranha,JOSE ARANHA,1,unclassified,residential,,paved; unpaved,,793.5
 1344,Rua José Aranha Fundos,1344,Rua José Aranha Fundos,JOSE ARANHA FUNDOS,1,unclassified,residential,,,,177.3
 1345,Rua José Araujo,1345,Rua José Araujo,JOSE ARAUJO,1,unclassified,residential,,,,77.1
 1346,Rua José Araújo Agra,1346,Rua José Araújo Agra,JOSE ARAUJO AGRA,1,unclassified,residential,,,,216.8
@@ -1386,7 +1386,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1384,Rua José Correia de Menezes,1384,Rua José Correia de Menezes,JOSE CORREIA MENEZES,1,unclassified,residential,,unpaved,,133.8
 1385,Rua José Costa e Silva,1385,Rua José Costa e Silva,JOSE COSTA SILVA,1,unclassified,residential,,unpaved,,206.3
 1386,Rua José Cursino de Siqueira,1386,Rua José Cursino de Siqueira,JOSE CURSINO SIQUEIRA,2,tertiary,tertiary,,,,740.7
-1387,Rua José da Guia Ferreira,1387,Rua José da Guia Ferreira,JOSE GUIA FERREIRA,1,unclassified,residential,20; 30,unpaved,,392.5
+1387,Rua José da Guia Ferreira,1387,Rua José da Guia Ferreira,JOSE GUIA FERREIRA,1,unclassified,residential,20; 30,unpaved,,350.6
 1388,Rua José da Guia Lessa Silveira,1388,Rua José da Guia Lessa Silveira,JOSE GUIA LESSA SILVEIRA,1,unclassified,residential,,,,182.2
 1389,Rua José da Silva Amorim,1389,Rua José da Silva Amorim,JOSE SILVA AMORIM,1,unclassified,residential,,,,167.7
 1390,Rua José da Silva Chaves,1390,Rua José da Silva Chaves,JOSE SILVA CHAVES,1,unclassified,residential,,,,316.6
@@ -1428,7 +1428,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1426,Rua José Ferreira Ramos,1426,Rua José Ferreira Ramos,JOSE FERREIRA RAMOS,1,unclassified,residential,,,,390.3
 1427,Rua José Ferreira Ramos Nascimento,1427,Rua José Ferreira Ramos Nascimento,JOSE FERREIRA RAMOS NASCIMENTO,1,unclassified,residential,,paved,,522.9
 1428,Rua José Firmino da Silva,1428,Rua José Firmino da Silva,JOSE FIRMINO SILVA,2,tertiary,residential; tertiary,,,,1812.1
-1429,Rua José Flor,1429,Rua José Flor,JOSE FLOR,1,unclassified,residential,,,,293.3
+1429,Rua José Flor,1429,Rua José Flor,JOSE FLOR,1,unclassified,residential,,,,260.6
 1430,Rua José florêncio Sobrinho,1430,Rua José florêncio Sobrinho,JOSE FLORENCIO SOBRINHO,1,unclassified,residential,,,,254.4
 1431,Rua José França Marcedo,1431,Rua José França Marcedo,JOSE FRANCA MARCEDO,2,tertiary,residential; tertiary,,paved,,599.0
 1432,Rua José Francisco da Silva Irmão,1432,Rua José Francisco da Silva Irmão,JOSE FRANCISCO SILVA IRMAO,1,unclassified,residential,,,,1164.0
@@ -1466,7 +1466,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1464,Rua José Jerônimo Albuquerque,1464,Rua José Jerônimo Albuquerque,JOSE JERONIMO ALBUQUERQUE,1,unclassified,residential,,,,218.8
 1465,Rua José Jesuino de Brito,1465,Rua José Jesuino de Brito,JOSE JESUINO BRITO,1,unclassified,residential,,,,453.4
 1466,Rua José João Damasceno,1466,Rua José João Damasceno,JOSE JOAO DAMASCENO,1,unclassified,residential,,,,480.9
-1467,Rua José Leonidas Batista,1467,Rua José Leonidas Batista,JOSE LEONIDAS BATISTA,1,unclassified,residential,,,,281.9
+1467,Rua José Leonidas Batista,1467,Rua José Leonidas Batista,JOSE LEONIDAS BATISTA,1,unclassified,residential,,,,138.4
 1468,Rua José Licariao,1468,Rua José Licariao,JOSE LICARIAO,1,unclassified,residential,,,,104.0
 1469,Rua José Lino da Costa,1469,Rua José Lino da Costa,JOSE LINO COSTA,1,unclassified,residential,30,,,155.3
 1470,Rua José Lins do Rego,1470,Rua José Lins do Rego,JOSE LINS REGO,1,unclassified,residential,50,asphalt,,1011.2
@@ -1490,7 +1490,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1488,Rua José Memede de Souza,1488,Rua José Memede de Souza,JOSE MEMEDE SOUZA,1,unclassified,residential,,,,212.6
 1489,Rua José Mendes,1489,Rua José Mendes,JOSE MENDES,1,unclassified,residential,,unpaved,,619.6
 1490,Rua José Mendes Filho,1490,Rua José Mendes Filho,JOSE MENDES FILHO,1,unclassified,residential,,,,130.3
-1491,Travessa José Menegildo Sousa,1491,Travessa José Menegildo Sousa,TRAVESSA JOSE MENEGILDO SOUSA,1,unclassified,unclassified,,,,315.5
+1491,Rua José Menegildo Sousa,1491,Rua José Menegildo Sousa,JOSE MENEGILDO SOUSA,1,unclassified,unclassified,,,,237.2
 1492,Rua José Miguel,1492,Rua José Miguel,JOSE MIGUEL,1,unclassified,residential,30,unpaved,,125.9
 1493,Rua José Moisés de Medeiros Neto,1493,Rua José Moisés de Medeiros Neto,JOSE MOISES MEDEIROS NETO,1,unclassified,residential,,asphalt,,699.4
 1494,Rua Doutor José Moisés Medeiros Neto,1493,Rua José Moisés de Medeiros Neto,JOSE MOISES MEDEIROS NETO,1,unclassified,residential,,,,3084.2
@@ -1516,17 +1516,17 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1514,Rua José Peixoto Alencar,1514,Rua José Peixoto Alencar,JOSE PEIXOTO ALENCAR,1,unclassified,residential,,,,279.6
 1515,Rua José Pequeno,1515,Rua José Pequeno,JOSE PEQUENO,1,unclassified,residential,,,,123.4
 1516,Rua José Pereira Araujo,1516,Rua José Pereira Araujo,JOSE PEREIRA ARAUJO,1,unclassified,residential,,,,305.9
-1517,Rua José Pereira de Araujo,1516,Rua José Pereira Araujo,JOSE PEREIRA ARAUJO,1,unclassified,residential,,,,337.2
+1517,Rua José Pereira de Araujo,1516,Rua José Pereira Araujo,JOSE PEREIRA ARAUJO,1,unclassified,residential,,,,168.6
 1518,Rua José Pereira de Lima,1518,Rua José Pereira de Lima,JOSE PEREIRA LIMA,1,unclassified,residential,,,,134.2
 1519,Rua José Pereira Neto Filho,1519,Rua José Pereira Neto Filho,JOSE PEREIRA NETO FILHO,1,unclassified,residential,,,,208.1
 1520,Rua José Pimentel Lima,1520,Rua José Pimentel Lima,JOSE PIMENTEL LIMA,1,unclassified,residential,,,,244.1
 1521,Rua José Pinto Sobrinho,1521,Rua José Pinto Sobrinho,JOSE PINTO SOBRINHO,1,unclassified,residential,,,,452.5
 1522,Rua José Por Deus Ramalho Filho,1522,Rua José Por Deus Ramalho Filho,JOSE POR DEUS RAMALHO FILHO,1,unclassified,residential,,,,107.2
-1523,Rua José Porto,1523,Rua José Porto,JOSE PORTO,1,unclassified,residential,,,,296.6
+1523,Rua José Porto,1523,Rua José Porto,JOSE PORTO,1,unclassified,residential,,,,246.2
 1524,Rua José Prairo dos Santos,1524,Rua José Prairo dos Santos,JOSE PRAIRO SANTOS,1,unclassified,residential,,,,200.0
 1525,Rua José Precipício,1525,Rua José Precipício,JOSE PRECIPICIO,1,unclassified,residential,,,,662.4
 1526,Rua José Quaresma de Mendonça,1526,Rua José Quaresma de Mendonça,JOSE QUARESMA MENDONCA,1,unclassified,residential,,,,184.5
-1527,Rua José Quirino Ribeiro,1527,Rua José Quirino Ribeiro,JOSE QUIRINO RIBEIRO,1,unclassified,residential,,,,609.8
+1527,Rua José Quirino Ribeiro,1527,Rua José Quirino Ribeiro,JOSE QUIRINO RIBEIRO,1,unclassified,residential,,,,396.1
 1528,Rua José Reinaldo de Miranda,1528,Rua José Reinaldo de Miranda,JOSE REINALDO MIRANDA,1,unclassified,residential,,,,138.9
 1529,Rua José Ribeiro de Souza,1529,Rua José Ribeiro de Souza,JOSE RIBEIRO SOUZA,1,unclassified,residential,50,,,406.0
 1530,Rua José Roberto Cabral,1530,Rua José Roberto Cabral,JOSE ROBERTO CABRAL,1,unclassified,residential,,,,312.5
@@ -1589,7 +1589,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1587,Rua Josilau de Araujo,1587,Rua Josilau de Araujo,JOSILAU ARAUJO,1,unclassified,unclassified,,,,913.7
 1588,Rua Josinaldo Justino Vasconcelos,1588,Rua Josinaldo Justino Vasconcelos,JOSINALDO JUSTINO VASCONCELOS,1,unclassified,residential,,,,253.2
 1589,Rua Josinete Oliveira Alves,1589,Rua Josinete Oliveira Alves,JOSINETE OLIVEIRA ALVES,1,unclassified,residential,,,,437.5
-1590,Rua Josino Agra,1590,Rua Josino Agra,JOSINO AGRA,2,tertiary,residential; tertiary,,,,618.4
+1590,Rua Josino Agra,1590,Rua Josino Agra,JOSINO AGRA,2,tertiary,residential; tertiary,,,,504.8
 1591,Rua Engenheiro Josival do Ó,1591,Rua Engenheiro Josival do Ó,JOSIVAL O,1,unclassified,residential,,,,43.6
 1592,Rua Jospe Gomes de Farias,1592,Rua Jospe Gomes de Farias,JOSPE GOMES FARIAS,1,unclassified,residential,40; 50,unpaved,,943.3
 1593,Rua Jovino O. sobrinho,1593,Rua Jovino O. sobrinho,JOVINO O SOBRINHO,1,unclassified,residential,,,,148.5
@@ -1605,7 +1605,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1603,Rua Júlio Ferreira Tavares,1603,Rua Júlio Ferreira Tavares,JULIO FERREIRA TAVARES,1,unclassified,residential,,unpaved,,600.8
 1604,Rua Júlio Gomes da Silva,1604,Rua Júlio Gomes da Silva,JULIO GOMES SILVA,1,unclassified,residential,,,,306.6
 1605,Rua Júlio Otaviano Campos,1605,Rua Júlio Otaviano Campos,JULIO OTAVIANO CAMPOS,1,unclassified,residential,,,,137.6
-1606,Avenida Juscelino Kubitschek,1606,Avenida Juscelino Kubitschek,JUSCELINO KUBITSCHEK,4,primary,primary; residential; tertiary,50,asphalt,,7427.2
+1606,Avenida Juscelino Kubitschek,1606,Avenida Juscelino Kubitschek,JUSCELINO KUBITSCHEK,4,primary,primary; residential; tertiary,50,asphalt,,7357.4
 1607,Rua Justo Marinho,1607,Rua Justo Marinho,JUSTO MARINHO,1,unclassified,residential,,,,67.2
 1608,Rua Juvenal Vieira da Rocha,1608,Rua Juvenal Vieira da Rocha,JUVENAL VIEIRA ROCHA,1,unclassified,residential,,,,94.3
 1609,Avenida Juvencio Arruda,1609,Avenida Juvencio Arruda,JUVENCIO ARRUDA,2,tertiary,residential; tertiary,30,asphalt,,499.8
@@ -1619,7 +1619,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1617,Rua Lafaiete Cavalcante,1617,Rua Lafaiete Cavalcante,LAFAIETE CAVALCANTE,1,unclassified,residential,,,,239.4
 1618,Rua Lafayete Amorim,1618,Rua Lafayete Amorim,LAFAYETE AMORIM,1,unclassified,residential,,,,310.7
 1619,Rua Laura de Sousa Mangueira,1619,Rua Laura de Sousa Mangueira,LAURA SOUSA MANGUEIRA,1,unclassified,residential,,unpaved,,432.6
-1620,Rua Laurindo Pereira,1620,Rua Laurindo Pereira,LAURINDO PEREIRA,2,tertiary,residential; tertiary,,,,459.8
+1620,Rua Laurindo Pereira,1620,Rua Laurindo Pereira,LAURINDO PEREIRA,2,tertiary,residential; tertiary,,,,337.7
 1621,Rua Prefeito Lauritzen,1621,Rua Prefeito Lauritzen,LAURITZEN,1,unclassified,residential,,asphalt,,170.9
 1622,Rua Lauro Corona,1622,Rua Lauro Corona,LAURO CORONA,1,unclassified,residential,40,unpaved,,69.1
 1623,Rua Padre Lavrada,1623,Rua Padre Lavrada,LAVRADA,1,unclassified,residential,,,,106.0
@@ -1661,7 +1661,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1659,Rua Lorival Leopodino de Oliveira,1659,Rua Lorival Leopodino de Oliveira,LORIVAL LEOPODINO OLIVEIRA,1,unclassified,residential,,,,276.8
 1660,Rua Engenheiro Lourival de Andrade,1660,Rua Engenheiro Lourival de Andrade,LOURIVAL ANDRADE,4,primary,primary,50,asphalt,,2462.1
 1661,Rua Luan Souza da Silva,1661,Rua Luan Souza da Silva,LUAN SOUZA SILVA,1,unclassified,residential,30,unpaved,,195.8
-1662,Travessa Lucas Arruda,1662,Travessa Lucas Arruda,TRAVESSA LUCAS ARRUDA,1,unclassified,residential,,,,433.9
+1662,Rua Lucas Arruda,1662,Rua Lucas Arruda,LUCAS ARRUDA,1,unclassified,residential,,,,228.5
 1663,Rua Lucas Mendes,1663,Rua Lucas Mendes,LUCAS MENDES,1,unclassified,residential; unclassified,,,,1622.4
 1664,Rua Lúcia Rangel,1664,Rua Lúcia Rangel,LUCIA RANGEL,1,unclassified,unclassified,,,,474.6
 1665,Rua Doutor Luciano de Franca Sodre,1665,Rua Doutor Luciano de Franca Sodre,LUCIANO FRANCA SODRE,1,unclassified,residential,,,,107.4
@@ -1690,10 +1690,10 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1688,Rua Luiz Carlos Viana Silva Bezerra Barbosa,1688,Rua Luiz Carlos Viana Silva Bezerra Barbosa,LUIZ CARLOS VIANA SILVA BEZERRA BARBOSA,1,unclassified,residential,,sett,,242.2
 1689,Rua Luiz Carlos Virgolino,1689,Rua Luiz Carlos Virgolino,LUIZ CARLOS VIRGOLINO,1,unclassified,residential,,,,185.5
 1690,Rua Deputado Luiz de Barros,1690,Rua Deputado Luiz de Barros,LUIZ BARROS,1,unclassified,residential,20,paved,,328.5
-1691,Rua Luiz Ferreira da Silva,1691,Rua Luiz Ferreira da Silva,LUIZ FERREIRA SILVA,1,unclassified,residential,,,,701.4
+1691,Rua Luiz Ferreira da Silva,1691,Rua Luiz Ferreira da Silva,LUIZ FERREIRA SILVA,1,unclassified,residential,,,,642.4
 1692,Rua Luiz Ferreira Neves Filho,1692,Rua Luiz Ferreira Neves Filho,LUIZ FERREIRA NEVES FILHO,1,unclassified,residential,,,,131.0
 1693,Rua Luiz Florentino de Souza,1693,Rua Luiz Florentino de Souza,LUIZ FLORENTINO SOUZA,1,unclassified,residential,,,,445.1
-1694,Rua Professor Luiz Gil,1694,Rua Professor Luiz Gil,LUIZ GIL,1,unclassified,residential,,,,309.6
+1694,Rua Professor Luiz Gil,1694,Rua Professor Luiz Gil,LUIZ GIL,1,unclassified,residential,,,,251.8
 1695,Rua Luiz Malheiros,1695,Rua Luiz Malheiros,LUIZ MALHEIROS,2,tertiary,residential; tertiary,,,,385.2
 1696,Rua Doutor Luiz Marcelino Oliveira,1677,Rua Doutor Luis Marcelino Oliveira,LUIZ MARCELINO OLIVEIRA,1,unclassified,residential,,unpaved,,570.4
 1697,Rua Luiz Mota,1697,Rua Luiz Mota,LUIZ MOTA,1,unclassified,residential,,,,1723.4
@@ -1715,7 +1715,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1713,Rua Maciel Malheiro,1713,Rua Maciel Malheiro,MACIEL MALHEIRO,1,unclassified,residential,,paved,,272.4
 1714,Rua Maciel Pinheiro,1714,Rua Maciel Pinheiro,MACIEL PINHEIRO,2,tertiary,tertiary,45,asphalt,,579.5
 1715,Rua Madrí,1715,Rua Madrí,MADRI,1,unclassified,residential,,,,594.3
-1716,Rua Maercio Alves de Oliveira,1716,Rua Maercio Alves de Oliveira,MAERCIO ALVES OLIVEIRA,1,unclassified,residential,,,,153.4
+1716,Rua Maercio Alves de Oliveira,1716,Rua Maercio Alves de Oliveira,MAERCIO ALVES OLIVEIRA,1,unclassified,residential,,,,70.6
 1717,Rua Maestro Amóbio Araújo,1717,Rua Maestro Amóbio Araújo,MAESTRO AMOBIO ARAUJO,1,unclassified,residential,,,,162.4
 1718,Rua Maestro Heitor Villa Lobos,1718,Rua Maestro Heitor Villa Lobos,MAESTRO HEITOR VILLA LOBOS,1,unclassified,residential,,,,156.9
 1719,Rua Maestro Nelson Ferreira,1719,Rua Maestro Nelson Ferreira,MAESTRO NELSON FERREIRA,2,tertiary,residential; tertiary,,,,577.7
@@ -1743,14 +1743,14 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1741,Rua Manoel Barque Gusmão,1741,Rua Manoel Barque Gusmão,MANOEL BARQUE GUSMAO,1,unclassified,residential,,,,159.0
 1742,Rua Manoel Barros de Oliveira,1742,Rua Manoel Barros de Oliveira,MANOEL BARROS OLIVEIRA,1,unclassified,residential,40,paving_stones,,818.9
 1743,Rua Manoel Barros Filho,1743,Rua Manoel Barros Filho,MANOEL BARROS FILHO,1,unclassified,residential,,paved,,281.4
-1744,Rua Manoel Batista,1744,Rua Manoel Batista,MANOEL BATISTA,1,unclassified,residential,,,,1114.4
+1744,Rua Manoel Batista,1744,Rua Manoel Batista,MANOEL BATISTA,1,unclassified,residential,,,,898.8
 1745,Rua Manoel Batista Z. Capim,1745,Rua Manoel Batista Z. Capim,MANOEL BATISTA Z CAPIM,1,unclassified,residential,,,,112.4
 1746,Rua Manoel Belo,1746,Rua Manoel Belo,MANOEL BELO,1,unclassified,residential,,,,136.1
 1747,Rua Manoel C de Lima,1747,Rua Manoel C de Lima,MANOEL C LIMA,1,unclassified,residential,,,,287.5
 1748,Rua Manoel C Farias,1748,Rua Manoel C Farias,MANOEL C FARIAS,1,unclassified,residential,,,,139.9
 1749,Rua Manoel Cardoso Palhano,1749,Rua Manoel Cardoso Palhano,MANOEL CARDOSO PALHANO,1,unclassified,residential; service,,asphalt; paved,,590.2
 1750,Rua Manoel Cavalcante,1750,Rua Manoel Cavalcante,MANOEL CAVALCANTE,2,tertiary,residential; service; tertiary,,,,688.1
-1751,Rua Manoel Chaves,1751,Rua Manoel Chaves,MANOEL CHAVES,1,unclassified,residential,,paved,,698.6
+1751,Rua Manoel Chaves,1751,Rua Manoel Chaves,MANOEL CHAVES,1,unclassified,residential,,paved,,75.1
 1752,Rua Manoel Costa Palmeira,1752,Rua Manoel Costa Palmeira,MANOEL COSTA PALMEIRA,1,unclassified,residential,,,,230.0
 1753,Rua Manoel da Silva,1753,Rua Manoel da Silva,MANOEL SILVA,1,unclassified,residential,,,,249.2
 1754,Rua Manoel David de Arruda,1754,Rua Manoel David de Arruda,MANOEL DAVID ARRUDA,2,tertiary,residential; tertiary,,,,470.9
@@ -1758,7 +1758,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1756,Rua Manoel de Freitas Ramos,1756,Rua Manoel de Freitas Ramos,MANOEL FREITAS RAMOS,1,unclassified,residential,,,,268.7
 1757,Rua Manoel Dias Lima,1757,Rua Manoel Dias Lima,MANOEL DIAS LIMA,1,unclassified,residential,,,,283.9
 1758,Rua Manoel do Canal,1758,Rua Manoel do Canal,MANOEL CANAL,1,unclassified,living_street; residential,,,,353.2
-1759,Rua Manoel do O. Júnior,1759,Rua Manoel do O. Júnior,MANOEL O JUNIOR,1,unclassified,residential,,,,868.3
+1759,Rua Manoel do O. Júnior,1759,Rua Manoel do O. Júnior,MANOEL O JUNIOR,1,unclassified,residential,,,,813.7
 1760,Rua Doutor Manoel Dom Abreu,1760,Rua Doutor Manoel Dom Abreu,MANOEL DOM ABREU,1,unclassified,residential,,,,592.6
 1761,Rua Manoel Duarte Dias,1761,Rua Manoel Duarte Dias,MANOEL DUARTE DIAS,1,unclassified,residential,,,,234.5
 1762,Rua Manoel Elias,1762,Rua Manoel Elias,MANOEL ELIAS,1,unclassified,residential,,sett,,157.7
@@ -1786,7 +1786,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1784,Rua Manoel Henrique Flor,1784,Rua Manoel Henrique Flor,MANOEL HENRIQUE FLOR,1,unclassified,residential,,,,108.9
 1785,Rua Manoel Henrique Franca,1785,Rua Manoel Henrique Franca,MANOEL HENRIQUE FRANCA,1,unclassified,residential,,,,216.3
 1786,Rua Manoel Hostio das Neves,1786,Rua Manoel Hostio das Neves,MANOEL HOSTIO NEVES,1,unclassified,residential,20,paved,,106.2
-1787,Rua Manoel Januário Barbosa,1787,Rua Manoel Januário Barbosa,MANOEL JANUARIO BARBOSA,1,unclassified,residential; unclassified,,,,610.8
+1787,Rua Manoel Januário Barbosa,1787,Rua Manoel Januário Barbosa,MANOEL JANUARIO BARBOSA,1,unclassified,residential; unclassified,,,,437.1
 1788,Rua Manoel Joaquim Ribeiro,1788,Rua Manoel Joaquim Ribeiro,MANOEL JOAQUIM RIBEIRO,1,unclassified,residential,,asphalt,,830.0
 1789,Rua Manoel José Bezerra,1789,Rua Manoel José Bezerra,MANOEL JOSE BEZERRA,1,unclassified,residential,,sett,,132.9
 1790,Rua Manoel José Evaristo,1790,Rua Manoel José Evaristo,MANOEL JOSE EVARISTO,1,unclassified,residential,,,,135.7
@@ -1800,7 +1800,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1798,Rua Manoel Martins de Oliveira,1798,Rua Manoel Martins de Oliveira,MANOEL MARTINS OLIVEIRA,1,unclassified,residential,,,,514.9
 1799,Rua Manoel Mendes de Aragio,1799,Rua Manoel Mendes de Aragio,MANOEL MENDES ARAGIO,1,unclassified,residential,,,,72.4
 1800,Rua Manoel Miguel,1800,Rua Manoel Miguel,MANOEL MIGUEL,1,unclassified,residential,,,,108.2
-1801,Rua Manoel Mota,1801,Rua Manoel Mota,MANOEL MOTA,4,primary,primary; residential,,asphalt; unpaved,,4228.9
+1801,Rua Manoel Mota,1801,Rua Manoel Mota,MANOEL MOTA,4,primary,primary; residential,,asphalt; unpaved,,4023.6
 1802,Rua Manoel Otacio,1802,Rua Manoel Otacio,MANOEL OTACIO,1,unclassified,residential,,,,194.5
 1803,Rua Manoel Pacifico Guedes,1803,Rua Manoel Pacifico Guedes,MANOEL PACIFICO GUEDES,1,unclassified,residential,,,,57.0
 1804,Rua Manoel Palú,1804,Rua Manoel Palú,MANOEL PALU,1,unclassified,residential,50,,,373.8
@@ -1834,7 +1834,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1832,Rua Marcílio Dias,1832,Rua Marcílio Dias,MARCILIO DIAS,3,secondary,pedestrian; residential; secondary,30,asphalt,,353.0
 1833,Rua Marcio Moreira Antunes,1833,Rua Marcio Moreira Antunes,MARCIO MOREIRA ANTUNES,1,unclassified,residential,,,,571.8
 1834,Rua Marclides Lino Costa,1834,Rua Marclides Lino Costa,MARCLIDES LINO COSTA,1,unclassified,residential; unclassified,40,unpaved,BR 230,836.5
-1835,Rua Marconi Lino da Costa,1835,Rua Marconi Lino da Costa,MARCONI LINO COSTA,1,unclassified,residential; service,,paved,,262.5
+1835,Rua Marconi Lino da Costa,1835,Rua Marconi Lino da Costa,MARCONI LINO COSTA,1,unclassified,residential; service,,paved,,118.1
 1836,Rua Marcos Aurélio Batista,1836,Rua Marcos Aurélio Batista,MARCOS AURELIO BATISTA,1,unclassified,residential,,,,390.8
 1837,Rua Marcos Silva Santos,1837,Rua Marcos Silva Santos,MARCOS SILVA SANTOS,1,unclassified,residential,,,,153.6
 1838,Rua Floriano,1838,Rua Floriano,FLORIANO,1,unclassified,residential,,,,197.6
@@ -1843,7 +1843,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1841,Rua Maria Adilis Azevedo,1841,Rua Maria Adilis Azevedo,MARIA ADILIS AZEVEDO,1,unclassified,residential,,,,119.5
 1842,Rua Maria Almeida de Souza,1842,Rua Maria Almeida de Souza,MARIA ALMEIDA SOUZA,1,unclassified,residential,,sett,,375.9
 1843,Rua Maria Amelia Mota Neves,1843,Rua Maria Amelia Mota Neves,MARIA AMELIA MOTA NEVES,1,unclassified,residential,,,,74.4
-1844,Rua Maria Amélia Sobrinho,1844,Rua Maria Amélia Sobrinho,MARIA AMELIA SOBRINHO,1,unclassified,residential,,,,533.7
+1844,Rua Maria Amélia Sobrinho,1844,Rua Maria Amélia Sobrinho,MARIA AMELIA SOBRINHO,1,unclassified,residential,,,,349.0
 1845,Rua Maria Anacleta Diniz,1845,Rua Maria Anacleta Diniz,MARIA ANACLETA DINIZ,1,unclassified,residential,,paved,,92.2
 1846,Rua Maria Andrade do Nascimento,1846,Rua Maria Andrade do Nascimento,MARIA ANDRADE NASCIMENTO,1,unclassified,residential,,,,1579.7
 1847,Rua Maria Anete Gomes Carneiro da Silva,1847,Rua Maria Anete Gomes Carneiro da Silva,MARIA ANETE GOMES CARNEIRO SILVA,1,unclassified,residential,,,,241.6
@@ -1861,7 +1861,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1859,Rua Maria Barbosa Albuquerque,1859,Rua Maria Barbosa Albuquerque,MARIA BARBOSA ALBUQUERQUE,1,unclassified,residential,,,,771.7
 1860,Rua Maria Beatriz Silveira S Soisa,1860,Rua Maria Beatriz Silveira S Soisa,MARIA BEATRIZ SILVEIRA S SOISA,1,unclassified,residential,50,paved,,414.6
 1861,Rua Maria Belmira dos Santos,1861,Rua Maria Belmira dos Santos,MARIA BELMIRA SANTOS,1,unclassified,residential,,,,325.5
-1862,Rua Maria Candida da Silva,1862,Rua Maria Candida da Silva,MARIA CANDIDA SILVA,1,unclassified,residential,,,,1837.6
+1862,Rua Maria Candida da Silva,1862,Rua Maria Candida da Silva,MARIA CANDIDA SILVA,1,unclassified,residential,,,,1660.2
 1863,Travessa Maria Candida Silva,1863,Travessa Maria Candida Silva,TRAVESSA MARIA CANDIDA SILVA,1,unclassified,residential,,,,96.8
 1864,Rua Maria Carolina Amorim Zilli,1864,Rua Maria Carolina Amorim Zilli,MARIA CAROLINA AMORIM ZILLI,1,unclassified,residential,,,,241.9
 1865,Rua Maria Carolina de A P Zili,1865,Rua Maria Carolina de A P Zili,MARIA CAROLINA A P ZILI,1,unclassified,residential,,,,151.6
@@ -1923,7 +1923,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1921,Rua Maria Gonçalves de Melo,1921,Rua Maria Gonçalves de Melo,MARIA GONCALVES MELO,1,unclassified,residential,,,,409.5
 1922,Rua Maria Guia Muniz Albuquerque,1922,Rua Maria Guia Muniz Albuquerque,MARIA GUIA MUNIZ ALBUQUERQUE,1,unclassified,residential,,,,1503.9
 1923,Rua Maria Hozana Lelis,1923,Rua Maria Hozana Lelis,MARIA HOZANA LELIS,1,unclassified,residential,,,,109.1
-1924,Rua Maria Hungria da Costa,1924,Rua Maria Hungria da Costa,MARIA HUNGRIA COSTA,1,unclassified,residential,,,,637.8
+1924,Rua Maria Hungria da Costa,1924,Rua Maria Hungria da Costa,MARIA HUNGRIA COSTA,1,unclassified,residential,,,,540.1
 1925,Rua Maria Ivete Pedrosa de Albuquerque,1925,Rua Maria Ivete Pedrosa de Albuquerque,MARIA IVETE PEDROSA ALBUQUERQUE,1,unclassified,residential,,,,213.6
 1926,Rua Maria Ivone de Queirós Costa,1926,Rua Maria Ivone de Queirós Costa,MARIA IVONE QUEIROS COSTA,1,unclassified,residential,,,,191.7
 1927,Rua Maria José Bezerra de Carvalho,1927,Rua Maria José Bezerra de Carvalho,MARIA JOSE BEZERRA CARVALHO,2,tertiary,residential; tertiary,50,,,1861.6
@@ -1932,7 +1932,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1930,Rua Maria José de Farias,1930,Rua Maria José de Farias,MARIA JOSE FARIAS,1,unclassified,residential,,,,644.9
 1931,Rua Maria José Taveira,1931,Rua Maria José Taveira,MARIA JOSE TAVEIRA,1,unclassified,residential,,,,91.2
 1932,Rua Maria Lopes Lira,1932,Rua Maria Lopes Lira,MARIA LOPES LIRA,1,unclassified,residential,,,,249.7
-1933,Rua Maria Lucena Barbosa,1933,Rua Maria Lucena Barbosa,MARIA LUCENA BARBOSA,1,unclassified,residential,,,,254.1
+1933,Rua Maria Lucena Barbosa,1933,Rua Maria Lucena Barbosa,MARIA LUCENA BARBOSA,1,unclassified,residential,,,,147.3
 1934,Rua Maria Luis da Conceição,1934,Rua Maria Luis da Conceição,MARIA LUIS CONCEICAO,1,unclassified,residential,,,,129.5
 1935,Rua Maria Luiza Alencar,1935,Rua Maria Luiza Alencar,MARIA LUIZA ALENCAR,1,unclassified,residential,,,,113.3
 1936,Rua Maria Luiza Nascimento Alencar,1936,Rua Maria Luiza Nascimento Alencar,MARIA LUIZA NASCIMENTO ALENCAR,1,unclassified,residential,,,,260.4
@@ -1944,12 +1944,12 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1942,Rua Maria Ouriques de Araujo,1942,Rua Maria Ouriques de Araujo,MARIA OURIQUES ARAUJO,1,unclassified,residential,,,,84.7
 1943,Rua Maria Pedro da Silva,1943,Rua Maria Pedro da Silva,MARIA PEDRO SILVA,1,unclassified,residential,,,,165.0
 1944,Rua Maria Pequeno de Lucena,1944,Rua Maria Pequeno de Lucena,MARIA PEQUENO LUCENA,1,unclassified,residential,,,,179.3
-1945,Travessa Maria Pereira Brandão,1945,Travessa Maria Pereira Brandão,TRAVESSA MARIA PEREIRA BRANDAO,1,unclassified,residential,,,,570.6
+1945,Rua Maria Pereira Brandão,1945,Rua Maria Pereira Brandão,MARIA PEREIRA BRANDAO,1,unclassified,residential,,,,491.5
 1946,Rua Maria Pereira de Sousa,1946,Rua Maria Pereira de Sousa,MARIA PEREIRA SOUSA,1,unclassified,residential,,,,226.1
 1947,Rua Maria Porto de Farias,1947,Rua Maria Porto de Farias,MARIA PORTO FARIAS,2,tertiary,tertiary,50,paved,,1214.0
 1948,Rua Maria Quiteria,1948,Rua Maria Quiteria,MARIA QUITERIA,1,unclassified,residential,,,,302.4
 1949,Rua Maria Ribeiro Machado,1949,Rua Maria Ribeiro Machado,MARIA RIBEIRO MACHADO,1,unclassified,residential,,,,377.9
-1950,Travessa Maria Rosa,1950,Travessa Maria Rosa,TRAVESSA MARIA ROSA,1,unclassified,residential,,,,252.2
+1950,Rua Maria Rosa,1950,Rua Maria Rosa,MARIA ROSA,1,unclassified,residential,,,,147.9
 1951,Rua Maria Socorro Farias,1951,Rua Maria Socorro Farias,MARIA SOCORRO FARIAS,1,unclassified,residential,,,,163.0
 1952,Rua Maria Sonia Leite,1952,Rua Maria Sonia Leite,MARIA SONIA LEITE,1,unclassified,residential,,,,87.5
 1953,Rua Maria Souza Ribeiro,1953,Rua Maria Souza Ribeiro,MARIA SOUZA RIBEIRO,2,tertiary,tertiary,,,,1123.9
@@ -1958,14 +1958,14 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1956,Rua Maria Vera Lúcia da Costa,1956,Rua Maria Vera Lúcia da Costa,MARIA VERA LUCIA COSTA,1,unclassified,residential,,,,292.8
 1957,Rua Maria Vieira César,1957,Rua Maria Vieira César,MARIA VIEIRA CESAR,1,unclassified,residential,40,,,963.2
 1958,Rua Maria Viginia da Conceição,1958,Rua Maria Viginia da Conceição,MARIA VIGINIA CONCEICAO,1,unclassified,residential,,,,160.0
-1959,Rua Mariana,1959,Rua Mariana,MARIANA,1,unclassified,residential,,,,538.3
+1959,Rua Mariana,1959,Rua Mariana,MARIANA,1,unclassified,residential,,,,471.4
 1960,Rua Marinaldo Batista Filho,1960,Rua Marinaldo Batista Filho,MARINALDO BATISTA FILHO,1,unclassified,residential,,,,813.5
-1961,Rua Marinheira Agra,1961,Rua Marinheira Agra,MARINHEIRA AGRA,1,unclassified,residential,,asphalt; sett,,1164.7
+1961,Rua Marinheira Agra,1961,Rua Marinheira Agra,MARINHEIRA AGRA,1,unclassified,residential,,asphalt; sett,,1012.7
 1962,Rua Mário da Costa Agra,1962,Rua Mário da Costa Agra,MARIO COSTA AGRA,1,unclassified,residential,,,,364.4
 1963,Rua Mário David Andreazza,1963,Rua Mário David Andreazza,MARIO DAVID ANDREAZZA,1,unclassified,residential,,,,414.2
 1964,Rua Mário Martins Raposo,1964,Rua Mário Martins Raposo,MARIO MARTINS RAPOSO,1,unclassified,residential,,,,146.0
 1965,Rua Mário Rodrigues Coura,1965,Rua Mário Rodrigues Coura,MARIO RODRIGUES COURA,1,unclassified,residential,,unpaved,,754.3
-1966,Rua Mário Vieira,1966,Rua Mário Vieira,MARIO VIEIRA,1,unclassified,residential,,,,383.3
+1966,Rua Mário Vieira,1966,Rua Mário Vieira,MARIO VIEIRA,1,unclassified,residential,,,,330.5
 1967,Rua Marisa Pereira Fernandes,1967,Rua Marisa Pereira Fernandes,MARISA PEREIRA FERNANDES,1,unclassified,residential,,,,470.2
 1968,Rua Marisia Ramos da Costa,1968,Rua Marisia Ramos da Costa,MARISIA RAMOS COSTA,1,unclassified,residential,,,,148.0
 1969,Rua Marivaldo Barbosa Alves,1969,Rua Marivaldo Barbosa Alves,MARIVALDO BARBOSA ALVES,1,unclassified,residential,,,,247.5
@@ -1986,12 +1986,12 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 1984,Rua Mauro Raposo,1984,Rua Mauro Raposo,MAURO RAPOSO,1,unclassified,residential,,,,85.9
 1985,Rua Maximiano Chaves,1985,Rua Maximiano Chaves,MAXIMIANO CHAVES,1,unclassified,residential,,,,119.2
 1986,Rua Maximiano Chavez,1986,Rua Maximiano Chavez,MAXIMIANO CHAVEZ,1,unclassified,residential,,,,317.7
-1987,Rua Maximiano Machado,1987,Rua Maximiano Machado,MAXIMIANO MACHADO,1,unclassified,residential; service,40,paved,,524.2
+1987,Rua Maximiano Machado,1987,Rua Maximiano Machado,MAXIMIANO MACHADO,1,unclassified,residential; service,40,paved,,430.7
 1988,Rua Me Dulce,1988,Rua Me Dulce,ME DULCE,1,unclassified,residential,,,,133.5
 1989,Rua Mecanico José Guedes,1989,Rua Mecanico José Guedes,MECANICO JOSE GUEDES,1,unclassified,residential,,,,49.1
 1990,Rua Melo Leitão,1990,Rua Melo Leitão,MELO LEITAO,4,primary,primary; tertiary,,asphalt; paved,,315.9
 1991,Rua Melquiades da Silva Viana,1991,Rua Melquiades da Silva Viana,MELQUIADES SILVA VIANA,1,unclassified,residential,,,,181.7
-1992,Rua Men de Sa,1992,Rua Men de Sa,MEN SA,1,unclassified,residential,,paved,,1337.9
+1992,Rua Men de Sa,1992,Rua Men de Sa,MEN SA,1,unclassified,residential,,paved,,1179.9
 1993,Rua Mestre Honorio,1993,Rua Mestre Honorio,MESTRE HONORIO,1,unclassified,residential,,unpaved,,131.4
 1994,Rua Mestro Antonio Carlos Jobim,1994,Rua Mestro Antonio Carlos Jobim,MESTRO ANTONIO CARLOS JOBIM,1,unclassified,residential,40,,,325.7
 1995,Rua Miguel Barreto,1995,Rua Miguel Barreto,MIGUEL BARRETO,1,unclassified,residential,,asphalt,,176.3
@@ -2003,7 +2003,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2001,Rua Miguel Vasconcelos,2001,Rua Miguel Vasconcelos,MIGUEL VASCONCELOS,1,unclassified,residential,,,,123.9
 2002,Rua Milton Xavier de Lima,2002,Rua Milton Xavier de Lima,MILTON XAVIER LIMA,1,unclassified,residential,,,,425.9
 2003,Rua Minas Gerais,2003,Rua Minas Gerais,MINAS GERAIS,1,unclassified,residential,,,,548.1
-2004,Avenida Ministro Alcides Carneiro,2004,Avenida Ministro Alcides Carneiro,MINISTRO ALCIDES CARNEIRO,1,unclassified,residential,30; 50,unpaved,,1862.4
+2004,Avenida Ministro Alcides Carneiro,2004,Avenida Ministro Alcides Carneiro,MINISTRO ALCIDES CARNEIRO,1,unclassified,residential,30; 50,unpaved,,1218.0
 2005,Rua Ministro Dilson Funaro,2005,Rua Ministro Dilson Funaro,MINISTRO DILSON FUNARO,1,unclassified,residential,,,,660.7
 2006,Avenida Ministro José Américo de Almeida,2006,Avenida Ministro José Américo de Almeida,MINISTRO JOSE AMERICO ALMEIDA,3,secondary,secondary; tertiary,,paved,,838.2
 2007,Rua Miriam Alves de Melo,2007,Rua Miriam Alves de Melo,MIRIAM ALVES MELO,1,unclassified,residential,40,,,411.5
@@ -2023,7 +2023,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2021,Rua Moises Rodrigues,2021,Rua Moises Rodrigues,MOISES RODRIGUES,1,unclassified,residential,,,,472.6
 2022,Rua Mônaco,2022,Rua Mônaco,MONACO,1,unclassified,residential,,,,609.1
 2023,Rua Monsenhor Inácio,2023,Rua Monsenhor Inácio,MONSENHOR INACIO,2,tertiary,residential; tertiary,,,,584.1
-2024,Rua Monsenhor José Coutinho,2024,Rua Monsenhor José Coutinho,MONSENHOR JOSE COUTINHO,1,unclassified,residential,,,,721.6
+2024,Rua Monsenhor José Coutinho,2024,Rua Monsenhor José Coutinho,MONSENHOR JOSE COUTINHO,1,unclassified,residential,,,,661.0
 2025,Rua Monteiro Lobato,2025,Rua Monteiro Lobato,MONTEIRO LOBATO,1,unclassified,residential,50,asphalt,,985.7
 2026,Rua Montevidéu,2026,Rua Montevidéu,MONTEVIDEU,1,unclassified,residential,,asphalt,,1116.6
 2027,Travessa Montivideu,2027,Travessa Montivideu,TRAVESSA MONTIVIDEU,0,cycleway,service,,,,132.7
@@ -2060,7 +2060,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2058,Rua Nicolau V. Rocha,2058,Rua Nicolau V. Rocha,NICOLAU V ROCHA,1,unclassified,residential,,,,1249.9
 2059,Rua Nicolau Verissimo Rocha,2059,Rua Nicolau Verissimo Rocha,NICOLAU VERISSIMO ROCHA,1,unclassified,residential,,,,107.6
 2060,Rua Nileide Martins Soares,2060,Rua Nileide Martins Soares,NILEIDE MARTINS SOARES,1,unclassified,residential,50,,,353.6
-2061,Rua Nilo Peçanha,2061,Rua Nilo Peçanha,NILO PECANHA,1,unclassified,residential,,asphalt; paved,,1626.4
+2061,Rua Nilo Peçanha,2061,Rua Nilo Peçanha,NILO PECANHA,1,unclassified,residential,,asphalt; paved,,1547.2
 2062,Rua Nilton Vitorino Correia,2062,Rua Nilton Vitorino Correia,NILTON VITORINO CORREIA,1,unclassified,residential,,,,72.6
 2063,Rua Nivaldo Henrique de Oliveira,2063,Rua Nivaldo Henrique de Oliveira,NIVALDO HENRIQUE OLIVEIRA,1,unclassified,residential,,,,214.3
 2064,Rua Nobelino Texeira Brito,2064,Rua Nobelino Texeira Brito,NOBELINO TEXEIRA BRITO,1,unclassified,residential,,,,304.2
@@ -2084,7 +2084,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2082,Rua Oficial de Justiça Antônio Gomes,2082,Rua Oficial de Justiça Antônio Gomes,OFICIAL JUSTICA ANTONIO GOMES,1,unclassified,residential,,,,332.7
 2083,Rua Oficial de Justicia Antônio Gomes,2083,Rua Oficial de Justicia Antônio Gomes,OFICIAL JUSTICIA ANTONIO GOMES,1,unclassified,residential,,,,69.9
 2084,Rua Oito,2084,Rua Oito,OITO,1,unclassified,residential,,paved,,320.6
-2085,Rua Oito de Dezembro,2085,Rua Oito de Dezembro,OITO DEZEMBRO,1,unclassified,residential,,,,300.7
+2085,Rua Oito de Dezembro,2085,Rua Oito de Dezembro,OITO DEZEMBRO,1,unclassified,residential,,,,147.3
 2086,Rua Professor Olavio Cruz,2086,Rua Professor Olavio Cruz,OLAVIO CRUZ,1,unclassified,residential,,,,115.8
 2087,Rua Olavo Bilac,2087,Rua Olavo Bilac,OLAVO BILAC,1,unclassified,residential,,asphalt,,186.4
 2088,Rua Olegario Azevedo,2088,Rua Olegario Azevedo,OLEGARIO AZEVEDO,1,unclassified,residential,,paved,,102.9
@@ -2116,7 +2116,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2114,Rua Osvaldo Antônio Raisa,2114,Rua Osvaldo Antônio Raisa,OSVALDO ANTONIO RAISA,1,unclassified,residential,,paved,,427.3
 2115,Rua Osvaldo Antônio Razia,2115,Rua Osvaldo Antônio Razia,OSVALDO ANTONIO RAZIA,1,unclassified,residential,50,,,150.2
 2116,Rua Osvaldo Ferreira da Silva,2116,Rua Osvaldo Ferreira da Silva,OSVALDO FERREIRA SILVA,1,unclassified,residential,,,,193.0
-2117,Travessa Oswaldo Cruz,2117,Travessa Oswaldo Cruz,TRAVESSA OSWALDO CRUZ,2,tertiary,residential; service; tertiary,,,,643.1
+2117,Rua Oswaldo Cruz,2117,Rua Oswaldo Cruz,OSWALDO CRUZ,2,tertiary,residential; service; tertiary,,,,444.9
 2118,Rua Otacílio Albuquerque,2118,Rua Otacílio Albuquerque,OTACILIO ALBUQUERQUE,1,unclassified,residential,,asphalt,,348.3
 2119,Rua Otacilio Colasso da Costa,2119,Rua Otacilio Colasso da Costa,OTACILIO COLASSO COSTA,1,unclassified,residential,,,,170.7
 2120,Rua Otacílio Nepomuceno,2120,Rua Otacílio Nepomuceno,OTACILIO NEPOMUCENO,2,tertiary,residential; tertiary,40,asphalt,,2893.6
@@ -2138,7 +2138,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2136,Rua Palestina,2136,Rua Palestina,PALESTINA,1,unclassified,residential,,,,859.3
 2137,Rua Palmares,2137,Rua Palmares,PALMARES,1,unclassified,residential,,,,250.4
 2138,Rua Palmira Cartaxo Leite,2138,Rua Palmira Cartaxo Leite,PALMIRA CARTAXO LEITE,1,unclassified,residential,,,,368.3
-2139,Rua Papa João Paulo Primeiro,2139,Rua Papa João Paulo Primeiro,PAPA JOAO PAULO PRIMEIRO,1,unclassified,residential,40,,,1006.7
+2139,Rua Papa João Paulo Primeiro,2139,Rua Papa João Paulo Primeiro,PAPA JOAO PAULO PRIMEIRO,1,unclassified,residential,40,,,940.9
 2140,Rua Papa João Vinte e Três,2140,Rua Papa João Vinte e Três,PAPA JOAO VINTE TRES,1,unclassified,residential,,,,2346.1
 2141,Rua Papa Paulo Sexto,2141,Rua Papa Paulo Sexto,PAPA PAULO SEXTO,1,unclassified,residential,,,,248.9
 2142,Rua Papa Pio X,2142,Rua Papa Pio X,PAPA PIO X,1,unclassified,residential,,paved,,235.0
@@ -2147,7 +2147,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2145,Estrada para Multirão Ramadinha,2145,Estrada para Multirão Ramadinha,ESTRADA PARA MULTIRAO RAMADINHA,1,unclassified,residential,,,,522.7
 2146,Rua para Mutirão Ramadinha,2146,Rua para Mutirão Ramadinha,PARA MUTIRAO RAMADINHA,1,unclassified,residential,,,,171.2
 2147,Rua Paraguai,2147,Rua Paraguai,PARAGUAI,1,unclassified,residential,,,,138.3
-2148,Rua Paraíba,2148,Rua Paraíba,PARAIBA,2,tertiary,residential; tertiary,,asphalt,,552.3
+2148,Rua Paraíba,2148,Rua Paraíba,PARAIBA,2,tertiary,residential; tertiary,,asphalt,,504.5
 2149,Rua Paraná,2149,Rua Paraná,PARANA,3,secondary,residential; secondary,40,paved,PB-100,1682.6
 2150,Avenida Paris,2150,Avenida Paris,PARIS,3,secondary,secondary,,asphalt,PB-113,1220.9
 2151,Rua Parnaíba,2151,Rua Parnaíba,PARNAIBA,1,unclassified,residential,,,,198.3
@@ -2165,14 +2165,14 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2163,Rua Paulino Maia de Sousa,2163,Rua Paulino Maia de Sousa,PAULINO MAIA SOUSA,1,unclassified,residential,,,,32.2
 2164,Rua Paulino Maia de Souza,2164,Rua Paulino Maia de Souza,PAULINO MAIA SOUZA,1,unclassified,residential,,,,133.4
 2165,Rua Paulino Raposo,2165,Rua Paulino Raposo,PAULINO RAPOSO,1,unclassified,residential,,asphalt; paved,,323.5
-2166,Travessa Paulista,2166,Travessa Paulista,TRAVESSA PAULISTA,1,unclassified,residential,,,,602.0
+2166,Rua Paulista,2166,Rua Paulista,PAULISTA,1,unclassified,residential,,,,424.3
 2167,Rua Doutor Paulo Acácio Galvão,2167,Rua Doutor Paulo Acácio Galvão,PAULO ACACIO GALVAO,1,unclassified,residential,,,,173.0
 2168,Rua Paulo Afonso,2168,Rua Paulo Afonso,PAULO AFONSO,1,unclassified,residential,,,,215.7
 2169,Rua Conselheiro Paulo Araújo Soares,2169,Rua Conselheiro Paulo Araújo Soares,PAULO ARAUJO SOARES,1,unclassified,residential,50,asphalt,,579.8
 2170,Rua Paulo Frontin,2170,Rua Paulo Frontin,PAULO FRONTIN,4,primary,primary; secondary; tertiary,,asphalt,BR-104,1446.5
 2171,Rua Doutor Paulo Francinete de Pinto,2171,Rua Doutor Paulo Francinete de Pinto,PAULO FRANCINETE PINTO,1,unclassified,residential,,,,257.3
 2172,Rua Paulo Luiz Oliveira,2172,Rua Paulo Luiz Oliveira,PAULO LUIZ OLIVEIRA,1,unclassified,residential,50,,,350.0
-2173,Rua Paulo Matias,2173,Rua Paulo Matias,PAULO MATIAS,1,unclassified,residential,,,,193.5
+2173,Rua Paulo Matias,2173,Rua Paulo Matias,PAULO MATIAS,1,unclassified,residential,,,,126.2
 2174,Rua Paulo Pontes,2174,Rua Paulo Pontes,PAULO PONTES,1,unclassified,residential,,,,503.6
 2175,Rua Doutor Paulo Ramos de Figueiredo,2175,Rua Doutor Paulo Ramos de Figueiredo,PAULO RAMOS FIGUEIREDO,1,unclassified,residential,,unpaved,,385.2
 2176,Rua Doutor Paulo Roberto Mayer,2176,Rua Doutor Paulo Roberto Mayer,PAULO ROBERTO MAYER,1,unclassified,residential,,,,662.2
@@ -2181,7 +2181,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2179,Rua Pedro Ambrosio I,2179,Rua Pedro Ambrosio I,PEDRO AMBROSIO I,1,unclassified,residential,,,,85.1
 2180,Rua Pedro Ambrosio II,2180,Rua Pedro Ambrosio II,PEDRO AMBROSIO II,1,unclassified,residential,,,,65.6
 2181,Rua Pedro Américo,2181,Rua Pedro Américo,PEDRO AMERICO,1,unclassified,residential,,asphalt,,107.8
-2182,Travessa Pedro Aragão,2182,Travessa Pedro Aragão,TRAVESSA PEDRO ARAGAO,1,unclassified,residential,,,,313.5
+2182,Rua Pedro Aragão,2182,Rua Pedro Aragão,PEDRO ARAGAO,1,unclassified,residential,,,,265.8
 2183,Rua Pedro Azevedo,2183,Rua Pedro Azevedo,PEDRO AZEVEDO,1,unclassified,residential,,,,178.4
 2184,Rua Pedro Barbosa,2184,Rua Pedro Barbosa,PEDRO BARBOSA,1,unclassified,residential,,paved,,277.0
 2185,Rua Pedro Belizário dos Santos,2185,Rua Pedro Belizário dos Santos,PEDRO BELIZARIO SANTOS,1,unclassified,residential,,paved,,158.5
@@ -2238,13 +2238,13 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2236,Rua Porfirio Catao,2236,Rua Porfirio Catao,PORFIRIO CATAO,1,unclassified,residential,,,,121.1
 2237,Rua Porteira da Pedra,2237,Rua Porteira da Pedra,PORTEIRA PEDRA,1,unclassified,residential,,,,1045.6
 2238,Rua Porto Alegre,2238,Rua Porto Alegre,PORTO ALEGRE,1,unclassified,residential,,paved,,574.9
-2239,Avenida Portugal,2239,Avenida Portugal,PORTUGAL,4,primary,primary; residential,30; 50,asphalt; sett,,3190.3
+2239,Avenida Portugal,2239,Avenida Portugal,PORTUGAL,4,primary,primary; residential,30; 50,asphalt; sett,,2980.4
 2240,Rua Posidonio Barbosa e Silva,2240,Rua Posidonio Barbosa e Silva,POSIDONIO BARBOSA SILVA,1,unclassified,residential,,,,207.7
 2241,Rua Potassio Pereira,2241,Rua Potassio Pereira,POTASSIO PEREIRA,1,unclassified,residential,,,,352.9
 2242,Rua Praga,2242,Rua Praga,PRAGA,1,unclassified,residential,,,,316.7
 2243,Primeira Travessa da Borborema,2243,Primeira Travessa da Borborema,PRIMEIRA TRAVESSA BORBOREMA,1,unclassified,unclassified,,,,31.4
 2244,Primeira Travessa José Trajano de Lima,2244,Primeira Travessa José Trajano de Lima,PRIMEIRA TRAVESSA JOSE TRAJANO LIMA,1,unclassified,residential,,,,214.2
-2245,Rua Princesa Isabel,2245,Rua Princesa Isabel,PRINCESA ISABEL,1,unclassified,residential,,,,223.7
+2245,Rua Princesa Isabel,2245,Rua Princesa Isabel,PRINCESA ISABEL,1,unclassified,residential,,,,113.3
 2246,Rua Principal,2246,Rua Principal,PRINCIPAL,1,unclassified,unclassified,,,,917.0
 2247,Rua Principal da Esquerda,2247,Rua Principal da Esquerda,PRINCIPAL ESQUERDA,1,unclassified,residential,,,,896.2
 2248,Rua Priscila de Souza Barbosa,2248,Rua Priscila de Souza Barbosa,PRISCILA SOUZA BARBOSA,1,unclassified,residential,,,,110.0
@@ -2276,7 +2276,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2274,Rua Professora Severina Lira de Gusmão,2274,Rua Professora Severina Lira de Gusmão,SEVERINA LIRA GUSMAO,1,unclassified,residential,,unpaved,,239.0
 2275,Rua Professora Severina R Silva,2275,Rua Professora Severina R Silva,SEVERINA R SILVA,1,unclassified,residential,,,,160.6
 2276,Rua Professora Severina Ramos Silva,2276,Rua Professora Severina Ramos Silva,SEVERINA RAMOS SILVA,1,unclassified,residential,,paved,,455.7
-2277,Rua Professora Yaya de Melo,2277,Rua Professora Yaya de Melo,YAYA MELO,1,unclassified,residential,,,,1368.1
+2277,Rua Professora Yaya de Melo,2277,Rua Professora Yaya de Melo,YAYA MELO,1,unclassified,residential,,,,1309.0
 2278,Rua Professr Oliveira,2278,Rua Professr Oliveira,PROFESSR OLIVEIRA,1,unclassified,residential,,,,77.4
 2279,Rua Projetada,2279,Rua Projetada,PROJETADA,1,unclassified,residential,30,,,249.0
 2280,Rua Projetada 10,2280,Rua Projetada 10,PROJETADA,1,unclassified,unclassified,,,,121.6
@@ -2284,7 +2284,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2282,Rua Projetada 14,2282,Rua Projetada 14,PROJETADA,1,unclassified,unclassified,,,,55.8
 2283,Rua Projetada 15,2283,Rua Projetada 15,PROJETADA,1,unclassified,unclassified,,,,349.6
 2284,Rua Promotor Wandilson Lopes de Lima,2284,Rua Promotor Wandilson Lopes de Lima,PROMOTOR WANDILSON LOPES LIMA,1,unclassified,residential,,,,302.2
-2285,Rua Prudente de Morais,2285,Rua Prudente de Morais,PRUDENTE MORAIS,2,tertiary,residential; tertiary,30,asphalt,,981.8
+2285,Rua Prudente de Morais,2285,Rua Prudente de Morais,PRUDENTE MORAIS,2,tertiary,residential; tertiary,30,asphalt,,704.1
 2286,Rua Quadrinhista Deodato Borges,2286,Rua Quadrinhista Deodato Borges,QUADRINHISTA DEODATO BORGES,1,unclassified,residential,,,,200.7
 2287,Rua Quatro,2287,Rua Quatro,QUATRO,1,unclassified,residential,,,,111.8
 2288,Rua Quebra Quilos,2288,Rua Quebra Quilos,QUEBRA QUILOS,2,tertiary,tertiary,,asphalt,,390.2
@@ -2293,7 +2293,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2291,Rua Quintino Bocaiuva,2291,Rua Quintino Bocaiuva,QUINTINO BOCAIUVA,1,unclassified,residential,,asphalt; paved,,669.3
 2292,Rua Quintino de Freitas,2292,Rua Quintino de Freitas,QUINTINO FREITAS,1,unclassified,residential,,,,430.0
 2293,Rua Quintino Paulino da Costa,2293,Rua Quintino Paulino da Costa,QUINTINO PAULINO COSTA,1,unclassified,residential,,,,441.2
-2294,Rua Quinze de Novembro,2294,Rua Quinze de Novembro,QUINZE NOVEMBRO,3,secondary,residential; secondary; tertiary,30; 50,asphalt; unpaved,PB-113,3765.2
+2294,Rua Quinze de Novembro,2294,Rua Quinze de Novembro,QUINZE NOVEMBRO,3,secondary,residential; secondary; tertiary,30; 50,asphalt; unpaved,PB-113,3732.9
 2295,Rua Quirino Leôncio de Castro,2295,Rua Quirino Leôncio de Castro,QUIRINO LEONCIO CASTRO,1,unclassified,residential,,,,205.4
 2296,Rua Quitéria Batista Sailva,2296,Rua Quitéria Batista Sailva,QUITERIA BATISTA SAILVA,1,unclassified,residential,,,,124.4
 2297,Rua Radialista Carlos Alberto Silva,2297,Rua Radialista Carlos Alberto Silva,RADIALISTA CARLOS ALBERTO SILVA,1,unclassified,residential,,paved,,105.5
@@ -2347,7 +2347,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2345,Rua Reverendo Inácio Cavalcante Ribeiro,2345,Rua Reverendo Inácio Cavalcante Ribeiro,REVERENDO INACIO CAVALCANTE RIBEIRO,1,unclassified,residential,,,,449.1
 2346,Ria José Moraes,2346,Ria José Moraes,RIA JOSE MORAES,1,unclassified,residential,,,,216.5
 2347,Rua Riacho Verde,2347,Rua Riacho Verde,RIACHO VERDE,1,unclassified,residential,30,,,694.7
-2348,Rua Riachuelo,2348,Rua Riachuelo,RIACHUELO,1,unclassified,residential; service,,paved,,2200.4
+2348,Rua Riachuelo,2348,Rua Riachuelo,RIACHUELO,1,unclassified,residential; service,,paved,,2133.8
 2349,Rua Ricardo A Silveira,2349,Rua Ricardo A Silveira,RICARDO A SILVEIRA,1,unclassified,residential,,,,64.2
 2350,Rua Ricardo Cavalcante Albuquerque,2350,Rua Ricardo Cavalcante Albuquerque,RICARDO CAVALCANTE ALBUQUERQUE,1,unclassified,residential,,,,507.7
 2351,Avenida Ricardo Wagner S Paz,2352,Avenida Ricardo Wagner Silva Paz,RICARDO WAGNER S PAZ,1,unclassified,residential,,,,331.1
@@ -2371,7 +2371,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2369,Rua Roberval Ribeiro Lima,2369,Rua Roberval Ribeiro Lima,ROBERVAL RIBEIRO LIMA,1,unclassified,residential,,,,402.0
 2370,Rua Robson Cunha,2370,Rua Robson Cunha,ROBSON CUNHA,1,unclassified,residential,,,,243.8
 2371,Rua Robson Pereira Lima,2371,Rua Robson Pereira Lima,ROBSON PEREIRA LIMA,1,unclassified,residential,,,,200.0
-2372,Rua Rodrigues Alves,2372,Rua Rodrigues Alves,RODRIGUES ALVES,4,primary,primary; residential,50,asphalt,,3068.8
+2372,Rua Rodrigues Alves,2372,Rua Rodrigues Alves,RODRIGUES ALVES,4,primary,primary; residential,50,asphalt,,2213.2
 2373,Rua Rodrigues de Farias,2373,Rua Rodrigues de Farias,RODRIGUES FARIAS,1,unclassified,residential,,,,408.3
 2374,Rua Rodrigues Farias,2373,Rua Rodrigues de Farias,RODRIGUES FARIAS,1,unclassified,residential,,,,130.4
 2375,Rua Rogerio Toledo,2375,Rua Rogerio Toledo,ROGERIO TOLEDO,2,tertiary,residential; tertiary,,,,726.9
@@ -2415,7 +2415,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2413,Rua Salviano da Costa Agra,2413,Rua Salviano da Costa Agra,SALVIANO COSTA AGRA,1,unclassified,residential,50,,,1098.0
 2414,Rua Salvino Araújo,2414,Rua Salvino Araújo,SALVINO ARAUJO,1,unclassified,residential,,paved,,129.3
 2415,Rua Salvino Araújo Sampaio,2415,Rua Salvino Araújo Sampaio,SALVINO ARAUJO SAMPAIO,1,unclassified,residential,,paved,,243.9
-2416,Rua Salvino de Oliveira Neto,2416,Rua Salvino de Oliveira Neto,SALVINO OLIVEIRA NETO,1,unclassified,residential,,,,254.3
+2416,Rua Salvino de Oliveira Neto,2416,Rua Salvino de Oliveira Neto,SALVINO OLIVEIRA NETO,1,unclassified,residential,,,,226.8
 2417,Rua Salvino Oliveira Neto,2416,Rua Salvino de Oliveira Neto,SALVINO OLIVEIRA NETO,1,unclassified,residential,40,,,875.2
 2418,Rua Samuel Araujo Diniz,2418,Rua Samuel Araujo Diniz,SAMUEL ARAUJO DINIZ,1,unclassified,residential,,,,721.4
 2419,Rua Samuel Simoes,2419,Rua Samuel Simoes,SAMUEL SIMOES,1,unclassified,residential,,,,259.1
@@ -2423,7 +2423,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2421,Rua Sandra Borborema,2421,Rua Sandra Borborema,SANDRA BORBOREMA,1,unclassified,residential,,,,59.5
 2422,Rua Sandra Vasconcelos P de Melo,2422,Rua Sandra Vasconcelos P de Melo,SANDRA VASCONCELOS P MELO,1,unclassified,residential,,asphalt,,367.4
 2423,Rua Santa Barbara,2423,Rua Santa Barbara,SANTA BARBARA,1,unclassified,residential,,,,487.4
-2424,Rua Santa Catarina,2424,Rua Santa Catarina,SANTA CATARINA,1,unclassified,residential,,paved,,2761.9
+2424,Rua Santa Catarina,2424,Rua Santa Catarina,SANTA CATARINA,1,unclassified,residential,,paved,,2687.5
 2425,Rua Santa Cecília,2425,Rua Santa Cecília,SANTA CECILIA,1,unclassified,residential,40; 50,paved,,776.4
 2426,Avenida Santa Clara,2426,Avenida Santa Clara,SANTA CLARA,4,primary,primary; residential,,asphalt,,1164.2
 2427,Rua Santa Fé,2427,Rua Santa Fé,SANTA FE,1,unclassified,residential,,,,268.3
@@ -2436,52 +2436,52 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2434,Rua Santa Luzia,2434,Rua Santa Luzia,SANTA LUZIA,1,unclassified,residential,,,,551.0
 2435,Santa Luzia Lane,2434,Rua Santa Luzia,SANTA LUZIA LANE,1,unclassified,residential,,,,55.0
 2436,Rua Santa Maria,2436,Rua Santa Maria,SANTA MARIA,1,unclassified,residential,,paved,,249.9
-2437,Rua Santa Rita,2437,Rua Santa Rita,SANTA RITA,1,unclassified,residential; service,,paved,,1126.0
+2437,Rua Santa Rita,2437,Rua Santa Rita,SANTA RITA,1,unclassified,residential; service,,paved,,945.6
 2438,Rua Santa Rosa,2438,Rua Santa Rosa,SANTA ROSA,1,unclassified,residential,,,,364.2
 2439,Rua Santa Rose,2439,Rua Santa Rose,SANTA ROSE,1,unclassified,residential,,,,37.6
 2440,Travessa Santa Teresinha,2440,Travessa Santa Teresinha,TRAVESSA SANTA TERESINHA,1,unclassified,residential,30,,,235.0
-2441,Travessa Santa Terezinha,2441,Travessa Santa Terezinha,TRAVESSA SANTA TEREZINHA,1,unclassified,residential,,,,1666.1
+2441,Rua Santa Terezinha,2441,Rua Santa Terezinha,SANTA TEREZINHA,1,unclassified,residential,,,,1043.5
 2442,Rua Santarém,2442,Rua Santarém,SANTAREM,1,unclassified,residential,,,,539.6
 2443,Rua Santiago da Nobrega Mota,2443,Rua Santiago da Nobrega Mota,SANTIAGO NOBREGA MOTA,1,unclassified,residential,,,,434.8
 2444,Rua Santiago do Chile,2444,Rua Santiago do Chile,SANTIAGO CHILE,1,unclassified,residential,,paved,,683.5
 2445,Rua Santina Leão,2445,Rua Santina Leão,SANTINA LEAO,1,unclassified,residential,,,,290.7
 2446,Rua Santina Maria da Conceição,2446,Rua Santina Maria da Conceição,SANTINA MARIA CONCEICAO,1,unclassified,residential,,,,210.3
 2447,Rua Santo Agostinho,2447,Rua Santo Agostinho,SANTO AGOSTINHO,1,unclassified,residential,,,,597.7
-2448,Rua Santo Antônio,2448,Rua Santo Antônio,SANTO ANTONIO,3,secondary,residential; secondary; service,30; 40; 50,asphalt,PB-095,3030.2
-2449,Rua Santo Inácio,2449,Rua Santo Inácio,SANTO INACIO,1,unclassified,residential,,,,455.1
+2448,Rua Santo Antônio,2448,Rua Santo Antônio,SANTO ANTONIO,3,secondary,residential; secondary; service,30; 40; 50,asphalt,PB-095,2798.1
+2449,Rua Santo Inácio,2449,Rua Santo Inácio,SANTO INACIO,1,unclassified,residential,,,,396.0
 2450,Rua Santos,2450,Rua Santos,SANTOS,1,unclassified,residential,,,,277.5
 2451,Rua São Benedito,2451,Rua São Benedito,SAO BENEDITO,1,unclassified,residential,,,,723.1
 2452,Rua São Bento,2452,Rua São Bento,SAO BENTO,1,unclassified,residential,,,,79.2
 2453,Rua São Braz,2453,Rua São Braz,SAO BRAZ,1,unclassified,residential,,,,102.4
 2454,Rua São Clemente,2454,Rua São Clemente,SAO CLEMENTE,1,unclassified,residential,,,,352.4
-2455,Rua São Cosme,2455,Rua São Cosme,SAO COSME,1,unclassified,residential,,,,537.4
-2456,Rua São Domingos,2456,Rua São Domingos,SAO DOMINGOS,1,unclassified,residential,,,,508.7
+2455,Rua São Cosme,2455,Rua São Cosme,SAO COSME,1,unclassified,residential,,,,484.7
+2456,Rua São Domingos,2456,Rua São Domingos,SAO DOMINGOS,1,unclassified,residential,,,,434.6
 2457,Rua São Francisco,2457,Rua São Francisco,SAO FRANCISCO,1,unclassified,residential,,,,773.2
 2458,Rua São Francisco de Assis,2458,Rua São Francisco de Assis,SAO FRANCISCO ASSIS,1,unclassified,residential,,asphalt,,496.6
-2459,Rua São Geraldo,2459,Rua São Geraldo,SAO GERALDO,5,trunk,primary; residential; trunk,60,asphalt,BR-230,620.0
+2459,Rua São Geraldo,2459,Rua São Geraldo,SAO GERALDO,5,trunk,primary; residential; trunk,60,asphalt,BR-230,486.6
 2460,Rua São Gerônimo,2460,Rua São Gerônimo,SAO GERONIMO,1,unclassified,residential,,,,228.3
-2461,Rua São Gonçalo,2461,Rua São Gonçalo,SAO GONCALO,1,unclassified,residential,,paved,,931.7
-2462,Rua São Jacinto,2462,Rua São Jacinto,SAO JACINTO,1,unclassified,residential,,,,225.8
+2461,Rua São Gonçalo,2461,Rua São Gonçalo,SAO GONCALO,1,unclassified,residential,,paved,,899.7
+2462,Rua São Jacinto,2462,Rua São Jacinto,SAO JACINTO,1,unclassified,residential,,,,148.1
 2463,Rua São Januario,2463,Rua São Januario,SAO JANUARIO,1,unclassified,residential,,,,223.8
 2464,Rua São João,2464,Rua São João,SAO JOAO,1,unclassified,residential,50,paved,,269.3
 2465,Rua São João Batista,2465,Rua São João Batista,SAO JOAO BATISTA,1,unclassified,residential,,,,105.7
 2466,Rua São João Del Rei,2466,Rua São João Del Rei,SAO JOAO DEL REI,1,unclassified,residential,,,,959.7
 2467,Rua São João do Cariri,2467,Rua São João do Cariri,SAO JOAO CARIRI,1,unclassified,residential,,,,239.5
-2468,Rua São Jorge,2468,Rua São Jorge,SAO JORGE,1,unclassified,residential,,,,581.0
-2469,Travessa São José,2469,Travessa São José,TRAVESSA SAO JOSE,1,unclassified,residential,,,,694.2
+2468,Rua São Jorge,2468,Rua São Jorge,SAO JORGE,1,unclassified,residential,,,,477.3
+2469,Rua São José,2469,Rua São José,SAO JOSE,1,unclassified,residential,,,,622.8
 2470,Rua São Judas Tadeu,2470,Rua São Judas Tadeu,SAO JUDAS TADEU,1,unclassified,residential,,,,117.7
 2471,Rua São Lucas,2471,Rua São Lucas,SAO LUCAS,1,unclassified,residential,,,,942.2
 2472,Travessa São Lucas I,2472,Travessa São Lucas I,TRAVESSA SAO LUCAS I,1,unclassified,residential,,,,81.2
 2473,Travessa São Lucas II,2473,Travessa São Lucas II,TRAVESSA SAO LUCAS II,1,unclassified,residential,,,,21.4
 2474,Rua São Luís,2474,Rua São Luís,SAO LUIS,1,unclassified,residential,40,,,1112.7
-2475,Travessa São Luiz,2475,Travessa São Luiz,TRAVESSA SAO LUIZ,1,unclassified,residential,,,,277.4
+2475,Rua São Luiz,2475,Rua São Luiz,SAO LUIZ,1,unclassified,residential,,,,142.9
 2476,Travessa São Luiz 2,2476,Travessa São Luiz 2,TRAVESSA SAO LUIZ 2,0,cycleway,service,,,,54.4
 2477,Rua São Malaquias,2477,Rua São Malaquias,SAO MALAQUIAS,1,unclassified,residential,,,,149.7
 2478,Rua São Mateus,2478,Rua São Mateus,SAO MATEUS,1,unclassified,residential,,,,116.6
 2479,Rua São Miguel,2479,Rua São Miguel,SAO MIGUEL,1,unclassified,residential,,,,524.5
 2480,Rua São Paulo,2480,Rua São Paulo,SAO PAULO,1,unclassified,residential,,,,787.6
-2481,Travessa São Pedro,2481,Travessa São Pedro,TRAVESSA SAO PEDRO,1,unclassified,residential; service,,paved,,1639.0
-2482,Rua São Rafael,2482,Rua São Rafael,SAO RAFAEL,2,tertiary,residential; tertiary,,asphalt,,643.2
+2481,Rua São Pedro,2481,Rua São Pedro,SAO PEDRO,1,unclassified,residential; service,,paved,,1364.2
+2482,Rua São Rafael,2482,Rua São Rafael,SAO RAFAEL,2,tertiary,residential; tertiary,,asphalt,,550.9
 2483,Rua São Sebastião,2483,Rua São Sebastião,SAO SEBASTIAO,1,unclassified,residential,,,,420.0
 2484,Rua São Severino,2484,Rua São Severino,SAO SEVERINO,1,unclassified,residential,,paved,,751.4
 2485,Rua São Vicente,2485,Rua São Vicente,SAO VICENTE,1,unclassified,residential,,,,396.8
@@ -2493,7 +2493,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2491,Rua Saulo Correira Meneses,2491,Rua Saulo Correira Meneses,SAULO CORREIRA MENESES,1,unclassified,residential,40,,,531.2
 2492,Rua Saulo de Tarso Ribeiro Garcia,2492,Rua Saulo de Tarso Ribeiro Garcia,SAULO TARSO RIBEIRO GARCIA,1,unclassified,residential,50,,,200.2
 2493,Rua Sebastiana Geni da Silva,2493,Rua Sebastiana Geni da Silva,SEBASTIANA GENI SILVA,1,unclassified,residential,,,,114.2
-2494,Travessa Sebastiana Pereira Brandão,2494,Travessa Sebastiana Pereira Brandão,TRAVESSA SEBASTIANA PEREIRA BRANDAO,1,unclassified,residential,,,,418.6
+2494,Rua Sebastiana Pereira Brandão,2494,Rua Sebastiana Pereira Brandão,SEBASTIANA PEREIRA BRANDAO,1,unclassified,residential,,,,341.8
 2495,Rua Sebastião Alexandrino de Melo,2495,Rua Sebastião Alexandrino de Melo,SEBASTIAO ALEXANDRINO MELO,1,unclassified,residential,,,,193.4
 2496,Rua Sebastião Atalde da Cunha,2496,Rua Sebastião Atalde da Cunha,SEBASTIAO ATALDE CUNHA,1,unclassified,residential,,,,178.6
 2497,Rua Sebastião Calixto,2497,Rua Sebastião Calixto,SEBASTIAO CALIXTO,1,unclassified,residential,,,,200.6
@@ -2537,7 +2537,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2535,Rua Severina Moreira Pinto,2535,Rua Severina Moreira Pinto,SEVERINA MOREIRA PINTO,1,unclassified,residential,,,,123.2
 2536,Rua Severina T. Conceição,2536,Rua Severina T. Conceição,SEVERINA T CONCEICAO,1,unclassified,residential,,,,207.1
 2537,Rua Severino Alves da Fonseca,2537,Rua Severino Alves da Fonseca,SEVERINO ALVES FONSECA,1,unclassified,residential,,,,148.7
-2538,Rua Severino Alves de Albuquerque,2538,Rua Severino Alves de Albuquerque,SEVERINO ALVES ALBUQUERQUE,1,unclassified,residential,,,,372.7
+2538,Rua Severino Alves de Albuquerque,2538,Rua Severino Alves de Albuquerque,SEVERINO ALVES ALBUQUERQUE,1,unclassified,residential,,,,334.9
 2539,Rua Severino Aurelio de Souza,2539,Rua Severino Aurelio de Souza,SEVERINO AURELIO SOUZA,1,unclassified,residential,,,,411.3
 2540,Rua Severino B. de Lima,2540,Rua Severino B. de Lima,SEVERINO B LIMA,1,unclassified,residential,,,,468.6
 2541,Rua Severino Barros e Silva,2541,Rua Severino Barros e Silva,SEVERINO BARROS SILVA,1,unclassified,residential,,,,642.0
@@ -2565,7 +2565,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2563,Rua Severino Francisco dos Santos,2563,Rua Severino Francisco dos Santos,SEVERINO FRANCISCO SANTOS,1,unclassified,residential,,,,442.2
 2564,Rua Severino Francisco Santos,2563,Rua Severino Francisco dos Santos,SEVERINO FRANCISCO SANTOS,1,unclassified,residential,,,,133.5
 2565,Rua Severino Galileu,2565,Rua Severino Galileu,SEVERINO GALILEU,1,unclassified,residential,,,,1099.9
-2566,Travessa Severino Gaudencio,2566,Travessa Severino Gaudencio,TRAVESSA SEVERINO GAUDENCIO,1,unclassified,residential,,,,689.3
+2566,Rua Severino Gaudêncio,2566,Rua Severino Gaudêncio,SEVERINO GAUDENCIO,1,unclassified,residential,,,,306.1
 2567,Rua Severino Gonçalves de Menezes,2567,Rua Severino Gonçalves de Menezes,SEVERINO GONCALVES MENEZES,1,unclassified,residential,,,,342.0
 2568,Rua Severino Granjeiro Maria,2568,Rua Severino Granjeiro Maria,SEVERINO GRANJEIRO MARIA,1,unclassified,residential,,,,302.9
 2569,Rua Severino Hermínio de Carvalho,2569,Rua Severino Hermínio de Carvalho,SEVERINO HERMINIO CARVALHO,1,unclassified,residential,,,,1055.8
@@ -2581,7 +2581,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2579,Rua Severino Pereira de Castro,2579,Rua Severino Pereira de Castro,SEVERINO PEREIRA CASTRO,1,unclassified,residential,,,,108.4
 2580,Rua Severino Pereira de Melo,2580,Rua Severino Pereira de Melo,SEVERINO PEREIRA MELO,1,unclassified,residential,,paved,,396.3
 2581,Rua Severino Pereira Rodrigues,2581,Rua Severino Pereira Rodrigues,SEVERINO PEREIRA RODRIGUES,1,unclassified,residential,,,,519.6
-2582,Rua Severino Pimentel,2582,Rua Severino Pimentel,SEVERINO PIMENTEL,1,unclassified,residential,,paved,,2000.6
+2582,Rua Severino Pimentel,2582,Rua Severino Pimentel,SEVERINO PIMENTEL,1,unclassified,residential,,paved,,1956.8
 2583,Rua Severino Procopio de Souto,2583,Rua Severino Procopio de Souto,SEVERINO PROCOPIO SOUTO,1,unclassified,residential,,unpaved,,390.4
 2584,Rua Severino R de Andrade,2584,Rua Severino R de Andrade,SEVERINO R ANDRADE,1,unclassified,residential,,,,200.7
 2585,Rua Severino Ramos,2585,Rua Severino Ramos,SEVERINO RAMOS,1,unclassified,residential,,,,105.7
@@ -2593,22 +2593,22 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2591,Rua Severino Sousa Sales,2590,Rua Severino Sousa de Sales,SEVERINO SOUSA SALES,1,unclassified,unclassified,50,,,285.0
 2592,Rua Severino Trindade,2592,Rua Severino Trindade,SEVERINO TRINDADE,1,unclassified,residential,,asphalt,,1090.2
 2593,Rua Severino Valeriano de Oliveira,2593,Rua Severino Valeriano de Oliveira,SEVERINO VALERIANO OLIVEIRA,1,unclassified,residential,50,,,715.7
-2594,Travessa Severino Verônica,2594,Travessa Severino Verônica,TRAVESSA SEVERINO VERONICA,2,tertiary,residential; service; tertiary,,paved; unpaved,,2235.4
+2594,Rua Severino Verônica,2594,Rua Severino Verônica,SEVERINO VERONICA,2,tertiary,residential; service; tertiary,,paved; unpaved,,2109.3
 2595,Rua Severino Vicente dos Santos,2595,Rua Severino Vicente dos Santos,SEVERINO VICENTE SANTOS,1,unclassified,residential,30,unpaved,,174.2
 2596,Rua Severino Victor de Lima,2596,Rua Severino Victor de Lima,SEVERINO VICTOR LIMA,1,unclassified,residential,,,,157.8
 2597,Shop Motel,2597,Shop Motel,SHOP MOTEL,0,cycleway,service,,paving_stones,,401.9
-2598,Travessa Silva Barbosa,2598,Travessa Silva Barbosa,TRAVESSA SILVA BARBOSA,4,primary,primary; residential,50,asphalt,,953.4
-2599,Rua Silva Jardim,2599,Rua Silva Jardim,SILVA JARDIM,3,secondary,residential; secondary; service; tertiary,50,asphalt; paved,,2766.0
+2598,Rua Silva Barbosa,2598,Rua Silva Barbosa,SILVA BARBOSA,4,primary,primary; residential,50,asphalt,,717.4
+2599,Rua Silva Jardim,2599,Rua Silva Jardim,SILVA JARDIM,3,secondary,residential; secondary; service; tertiary,50,asphalt; paved,,2483.5
 2600,Travessa Silva Jardim 2,2600,Travessa Silva Jardim 2,TRAVESSA SILVA JARDIM 2,1,unclassified,residential,,,,104.8
 2601,Rua Silvestre de Almeida Filho,2601,Rua Silvestre de Almeida Filho,SILVESTRE ALMEIDA FILHO,1,unclassified,residential,,,,220.8
 2602,Rua Silviano Costa Agra,2602,Rua Silviano Costa Agra,SILVIANO COSTA AGRA,1,unclassified,residential,,,,105.0
-2603,Rua Silvio Romero,2603,Rua Silvio Romero,SILVIO ROMERO,1,unclassified,residential,,,,969.1
+2603,Rua Silvio Romero,2603,Rua Silvio Romero,SILVIO ROMERO,1,unclassified,residential,,,,747.1
 2604,Rua Simão Bolivar,2604,Rua Simão Bolivar,SIMAO BOLIVAR,1,unclassified,residential,,,,546.7
 2605,Rua Sindicalista Maria Edinalva P Lima,2605,Rua Sindicalista Maria Edinalva P Lima,SINDICALISTA MARIA EDINALVA P LIMA,1,unclassified,residential,,,,97.8
 2606,Rua Sindicalista Moisés Lira Braga,2606,Rua Sindicalista Moisés Lira Braga,SINDICALISTA MOISES LIRA BRAGA,1,unclassified,residential,,,,160.2
 2607,Rua Sindicato Maria Ednalva Bezerra de Lima,2607,Rua Sindicato Maria Ednalva Bezerra de Lima,SINDICATO MARIA EDNALVA BEZERRA LIMA,1,unclassified,residential,,,,280.8
 2608,Travessa Sindofo Montenegro,2608,Travessa Sindofo Montenegro,TRAVESSA SINDOFO MONTENEGRO,0,cycleway,service,,,,117.4
-2609,Rua Sindolfo Montenegro,2609,Rua Sindolfo Montenegro,SINDOLFO MONTENEGRO,2,tertiary,residential; tertiary,,,,542.7
+2609,Rua Sindolfo Montenegro,2609,Rua Sindolfo Montenegro,SINDOLFO MONTENEGRO,2,tertiary,residential; tertiary,,,,463.1
 2610,Rua Sinha Alves,2610,Rua Sinha Alves,SINHA ALVES,1,unclassified,residential,,,,308.8
 2611,Rua Sinhazinha Celino,2611,Rua Sinhazinha Celino,SINHAZINHA CELINO,1,unclassified,residential,,,,90.8
 2612,Rua Sinhazinha Oliveira,2612,Rua Sinhazinha Oliveira,SINHAZINHA OLIVEIRA,1,unclassified,residential,50,paved,,931.1
@@ -2631,7 +2631,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2629,Rua Tabelião Severina Lucas Lacerda,2629,Rua Tabelião Severina Lucas Lacerda,TABELIAO SEVERINA LUCAS LACERDA,1,unclassified,residential,,,,178.3
 2630,Rua Tais Maria,2630,Rua Tais Maria,TAIS MARIA,1,unclassified,residential,,,,935.1
 2631,Rua Tania de Araujo,2631,Rua Tania de Araujo,TANIA ARAUJO,1,unclassified,residential,,,,365.6
-2632,Rua Tania Margarida Aires Maciel,2632,Rua Tania Margarida Aires Maciel,TANIA MARGARIDA AIRES MACIEL,1,unclassified,residential,,,,625.7
+2632,Rua Tania Margarida Aires Maciel,2632,Rua Tania Margarida Aires Maciel,TANIA MARGARIDA AIRES MACIEL,1,unclassified,residential,,,,472.7
 2633,Rua Tania Maria de Araujo,2633,Rua Tania Maria de Araujo,TANIA MARIA ARAUJO,2,tertiary,tertiary,,,,690.1
 2634,Rua Doutor Tarcisio Alves Tito,2634,Rua Doutor Tarcisio Alves Tito,TARCISIO ALVES TITO,1,unclassified,residential,,,,91.0
 2635,Avenida Tavares,2635,Avenida Tavares,TAVARES,1,unclassified,residential,,,,778.2
@@ -2657,7 +2657,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2655,Rua Terezina,2655,Rua Terezina,TEREZINA,1,unclassified,residential,50,,,332.8
 2656,Rua Terezinha Carla,2656,Rua Terezinha Carla,TEREZINHA CARLA,1,unclassified,residential,,,,58.6
 2657,Rua Terezinha de Farias,2657,Rua Terezinha de Farias,TEREZINHA FARIAS,1,unclassified,residential,,,,253.1
-2658,Travessa Terezinha Garcia Ribeiro,2658,Travessa Terezinha Garcia Ribeiro,TRAVESSA TEREZINHA GARCIA RIBEIRO,1,unclassified,residential,,paved,,184.8
+2658,Rua Terezinha Garcia Ribeiro,2658,Rua Terezinha Garcia Ribeiro,TEREZINHA GARCIA RIBEIRO,1,unclassified,residential,,paved,,86.0
 2659,Rua Terezinha Neuma P Pedrosa,2659,Rua Terezinha Neuma P Pedrosa,TEREZINHA NEUMA P PEDROSA,1,unclassified,residential,,,,95.7
 2660,Rua Terezinha Rodrigues de Menezes,2660,Rua Terezinha Rodrigues de Menezes,TEREZINHA RODRIGUES MENEZES,1,unclassified,residential,,,,275.9
 2661,Terminal de Integração Central,2661,Terminal de Integração Central,TERMINAL INTEGRACAO CENTRAL,0,cycleway,service,20,asphalt,,325.7
@@ -2666,22 +2666,22 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2664,Rua Tianguá,2664,Rua Tianguá,TIANGUA,1,unclassified,residential,,,,421.7
 2665,Rua Tibério Graco Pereira de Sá,2665,Rua Tibério Graco Pereira de Sá,TIBERIO GRACO PEREIRA SA,1,unclassified,residential,,,,75.4
 2666,Rua Tiburcio Batista da SIlva,2666,Rua Tiburcio Batista da SIlva,TIBURCIO BATISTA SILVA,1,unclassified,residential,,sett,,194.1
-2667,Rua Tiradentes,2667,Rua Tiradentes,TIRADENTES,1,unclassified,residential; unclassified,,asphalt,,456.9
+2667,Rua Tiradentes,2667,Rua Tiradentes,TIRADENTES,1,unclassified,residential; unclassified,,asphalt,,386.7
 2668,Rua Tito Capim,2668,Rua Tito Capim,TITO CAPIM,1,unclassified,residential,,,,208.3
-2669,Rua Tito Sodré,2669,Rua Tito Sodré,TITO SODRE,1,unclassified,residential,,paved; sett,,583.8
+2669,Rua Tito Sodré,2669,Rua Tito Sodré,TITO SODRE,1,unclassified,residential,,paved; sett,,533.9
 2670,Rua Tomas de Araujo,2670,Rua Tomas de Araujo,TOMAS ARAUJO,1,unclassified,residential,,asphalt,,302.9
 2671,Travessa Tomás Santa Rosa,2671,Travessa Tomás Santa Rosa,TRAVESSA TOMAS SANTA ROSA,1,unclassified,residential,,,,103.9
 2672,Rua Tomás Soares de Sousa,2672,Rua Tomás Soares de Sousa,TOMAS SOARES SOUSA,1,unclassified,residential,,,,265.2
 2673,Rua Tomás Soares de Souza,2673,Rua Tomás Soares de Souza,TOMAS SOARES SOUZA,2,tertiary,tertiary,,asphalt,,1628.7
 2674,Rua Tomaz Santa Rosa,2674,Rua Tomaz Santa Rosa,TOMAZ SANTA ROSA,1,unclassified,residential,,,,231.0
-2675,Rua Tomé de Souza,2675,Rua Tomé de Souza,TOME SOUZA,1,unclassified,residential,40,,,882.4
+2675,Rua Tomé de Souza,2675,Rua Tomé de Souza,TOME SOUZA,1,unclassified,residential,40,,,708.1
 2676,Traessa João Francisco de Melo,2676,Traessa João Francisco de Melo,TRAESSA JOAO FRANCISCO MELO,0,cycleway,service,,,,113.1
 2677,Tranquilino Coelho de Lemos,2677,Tranquilino Coelho de Lemos,TRANQUILINO COELHO LEMOS,1,unclassified,residential,50,,,1449.6
 2678,Travessia Belo Horizonte,2678,Travessia Belo Horizonte,TRAVESSIA BELO HORIZONTE,1,unclassified,residential,,,,94.7
 2679,Travessia Benedito Machado,2679,Travessia Benedito Machado,TRAVESSIA BENEDITO MACHADO,0,cycleway,service,,,,63.4
 2680,Rua Três,2680,Rua Três,TRES,1,unclassified,residential,30,,,327.9
 2681,Travessa Três Irma,2681,Travessa Três Irma,TRAVESSA TRES IRMA,1,unclassified,residential,,,,59.7
-2682,Rua Três Irmãs,2682,Rua Três Irmãs,TRES IRMAS,2,tertiary,residential; tertiary,50,,,5111.3
+2682,Rua Três Irmãs,2682,Rua Três Irmãs,TRES IRMAS,2,tertiary,residential; tertiary,50,,,4602.4
 2683,Rua Treze de Maio,2683,Rua Treze de Maio,TREZE MAIO,3,secondary,secondary,50,asphalt,,617.9
 2684,Rua Tubério Graco Pereira de Sá,2665,Rua Tibério Graco Pereira de Sá,TUBERIO GRACO PEREIRA SA,1,unclassified,residential,,,,76.1
 2685,Rua Tucuruí,2685,Rua Tucuruí,TUCURUI,1,unclassified,residential,,,,247.4
@@ -2694,7 +2694,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2692,Rua Universitário Alexandre Bezerra,2692,Rua Universitário Alexandre Bezerra,UNIVERSITARIO ALEXANDRE BEZERRA,1,unclassified,residential,,,,156.2
 2693,Rua Urbana Alves Gomes,2693,Rua Urbana Alves Gomes,URBANA ALVES GOMES,1,unclassified,residential,,,,135.8
 2694,Rua Valbergue Pereira Araujo,2694,Rua Valbergue Pereira Araujo,VALBERGUE PEREIRA ARAUJO,1,unclassified,residential,,,,148.4
-2695,Travessa Valdair Pequeno de Melo,2695,Travessa Valdair Pequeno de Melo,TRAVESSA VALDAIR PEQUENO MELO,1,unclassified,residential,50,,,1056.4
+2695,Rua Valdair Pequeno de Melo,2695,Rua Valdair Pequeno de Melo,VALDAIR PEQUENO MELO,1,unclassified,residential,50,,,809.2
 2696,Travessa Valdeci Bento da Silva,2696,Travessa Valdeci Bento da Silva,TRAVESSA VALDECI BENTO SILVA,1,unclassified,residential,,,,71.0
 2697,Rua Valdemar Correia,2697,Rua Valdemar Correia,VALDEMAR CORREIA,1,unclassified,residential,,,,316.4
 2698,Rua Valdemar Rufino Ribeiro,2698,Rua Valdemar Rufino Ribeiro,VALDEMAR RUFINO RIBEIRO,1,unclassified,residential,20,paved,,163.3
@@ -2706,7 +2706,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2704,Rua Doutor Valder Roberto Silva,2704,Rua Doutor Valder Roberto Silva,VALDER ROBERTO SILVA,1,unclassified,residential,,,,152.8
 2705,Rua Valdomiro Ferreira da Silva,2705,Rua Valdomiro Ferreira da Silva,VALDOMIRO FERREIRA SILVA,1,unclassified,residential,,,,176.0
 2706,Rua Valéria dos Anjos,2706,Rua Valéria dos Anjos,VALERIA ANJOS,1,unclassified,residential,,,,240.5
-2707,Rua Valeriano Ferreira de Melo,2707,Rua Valeriano Ferreira de Melo,VALERIANO FERREIRA MELO,1,unclassified,residential,,paved; unpaved,,818.3
+2707,Rua Valeriano Ferreira de Melo,2707,Rua Valeriano Ferreira de Melo,VALERIANO FERREIRA MELO,1,unclassified,residential,,paved; unpaved,,738.2
 2708,Rua Valerio Tito de Araujo,2708,Rua Valerio Tito de Araujo,VALERIO TITO ARAUJO,1,unclassified,residential,,,,75.0
 2709,Rua Valmir Alves Batista,2709,Rua Valmir Alves Batista,VALMIR ALVES BATISTA,1,unclassified,residential,20,paved,,352.8
 2710,Rua Valmir Araujo Costa,2710,Rua Valmir Araujo Costa,VALMIR ARAUJO COSTA,1,unclassified,residential,,,,471.0
@@ -2720,7 +2720,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2718,Rua Venâncio Nogueira Silva,2718,Rua Venâncio Nogueira Silva,VENANCIO NOGUEIRA SILVA,1,unclassified,residential,,,,618.4
 2719,Rua Venancio Sebastião da Silva,2719,Rua Venancio Sebastião da Silva,VENANCIO SEBASTIAO SILVA,1,unclassified,residential,,,,77.7
 2720,Rua Venelon Benevides,2720,Rua Venelon Benevides,VENELON BENEVIDES,1,unclassified,residential,,,,110.8
-2721,Travessa Venezuela,2721,Travessa Venezuela,TRAVESSA VENEZUELA,4,primary,primary; residential,,asphalt,,453.1
+2721,Rua Venezuela,2721,Rua Venezuela,VENEZUELA,4,primary,primary; residential,,asphalt,,345.4
 2722,Travessa Venezuela 2,2722,Travessa Venezuela 2,TRAVESSA VENEZUELA 2,1,unclassified,unclassified,,,,39.4
 2723,Rua Doutor Ventura,2723,Rua Doutor Ventura,VENTURA,1,unclassified,residential,,,,151.6
 2724,Rua Vereador Antônio Alves Pimentel,2724,Rua Vereador Antônio Alves Pimentel,ANTONIO ALVES PIMENTEL,2,tertiary,residential; tertiary,,,,1198.1
@@ -2729,7 +2729,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2727,Rua Vereador Artur Vilharim,2727,Rua Vereador Artur Vilharim,ARTUR VILHARIM,1,unclassified,residential,,paved,,363.5
 2728,Rua Vereador Ary Rodrigues,2728,Rua Vereador Ary Rodrigues,ARY RODRIGUES,1,unclassified,residential,,paved,,179.1
 2729,Rua Vereador Benedito Mota,2729,Rua Vereador Benedito Mota,BENEDITO MOTA,2,tertiary,residential; tertiary,50,asphalt; paved,,2010.9
-2730,Travessa Vereador Gumercindo Barbosa Dunda,2730,Travessa Vereador Gumercindo Barbosa Dunda,TRAVESSA GUMERCINDO BARBOSA DUNDA,2,tertiary,residential; tertiary,,unpaved,,1043.4
+2730,Rua Vereador Gumercindo Barbosa Dunda,2730,Rua Vereador Gumercindo Barbosa Dunda,GUMERCINDO BARBOSA DUNDA,2,tertiary,residential; tertiary,,unpaved,,977.3
 2731,Rua Vereador José Targino,2731,Rua Vereador José Targino,JOSE TARGINO,1,unclassified,residential,,,,170.8
 2732,Rua Vereador Manoel Figueiredo,2732,Rua Vereador Manoel Figueiredo,MANOEL FIGUEIREDO,1,unclassified,residential,,,,189.1
 2733,Rua Vereador Manoel Figueredo,2733,Rua Vereador Manoel Figueredo,MANOEL FIGUEREDO,1,unclassified,residential,,,,135.6
@@ -2739,14 +2739,14 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2737,Viaduto Elpídio de Almeida,2737,Viaduto Elpídio de Almeida,VIADUTO ELPIDIO ALMEIDA,4,primary,primary,,asphalt,,707.0
 2738,Viaduto Sobre Linha Férrea,2738,Viaduto Sobre Linha Férrea,VIADUTO SOBRE LINHA FERREA,5,trunk,trunk,80,asphalt,BR-230,63.3
 2739,Rua Vicente Barros Brandão,2739,Rua Vicente Barros Brandão,VICENTE BARROS BRANDAO,1,unclassified,residential,,,,328.4
-2740,Rua Vicente Correia,2740,Rua Vicente Correia,VICENTE CORREIA,1,unclassified,residential,,,,452.2
+2740,Rua Vicente Correia,2740,Rua Vicente Correia,VICENTE CORREIA,1,unclassified,residential,,,,382.1
 2741,Rua Vicente Gomes Almeida,2741,Rua Vicente Gomes Almeida,VICENTE GOMES ALMEIDA,1,unclassified,residential,,,,960.5
-2742,Travessa Vicente Gomes de Almeida,2742,Travessa Vicente Gomes de Almeida,TRAVESSA VICENTE GOMES ALMEIDA,1,unclassified,residential,,,,735.8
+2742,Rua Vicente Gomes de Almeida,2741,Rua Vicente Gomes Almeida,VICENTE GOMES ALMEIDA,1,unclassified,residential,,,,342.3
 2743,Rua Vicente Tertuliano Barbosa,2743,Rua Vicente Tertuliano Barbosa,VICENTE TERTULIANO BARBOSA,1,unclassified,residential,,,,205.8
 2744,Rua Vicosa,2744,Rua Vicosa,VICOSA,1,unclassified,residential,,,,332.4
 2745,Rua Vidal de Negreiros,2745,Rua Vidal de Negreiros,VIDAL NEGREIROS,3,secondary,secondary,,asphalt,,469.6
 2746,Rua Viena,2746,Rua Viena,VIENA,1,unclassified,residential,,,,1002.4
-2747,Rua Vigário Calixto,2747,Rua Vigário Calixto,VIGARIO CALIXTO,4,primary,primary; residential; secondary,40,asphalt; paved,,4980.0
+2747,Rua Vigário Calixto,2747,Rua Vigário Calixto,VIGARIO CALIXTO,4,primary,primary; residential; secondary,40,asphalt; paved,,4851.6
 2748,Rua Vigário Virgino,2748,Rua Vigário Virgino,VIGARIO VIRGINO,1,unclassified,residential,,paved,,825.9
 2749,Avenida Vigolvino Wanderley,2749,Avenida Vigolvino Wanderley,VIGOLVINO WANDERLEY,2,tertiary,tertiary,,asphalt,,463.6
 2750,Vila Doral,2750,Vila Doral,VILA DORAL,0,cycleway,service,,,,66.3
@@ -2758,7 +2758,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2756,Avenida Vila Santa Cruz,2756,Avenida Vila Santa Cruz,VILA SANTA CRUZ,1,unclassified,residential,,,,193.5
 2757,Rua Vila Velha,2757,Rua Vila Velha,VILA VELHA,1,unclassified,residential,,,,275.2
 2758,Rua Vinício Gonzaga de Araújo,2758,Rua Vinício Gonzaga de Araújo,VINICIO GONZAGA ARAUJO,1,unclassified,residential,,,,364.3
-2759,Rua Vinte de Abril,2759,Rua Vinte de Abril,VINTE ABRIL,1,unclassified,residential; service,,,,159.1
+2759,Rua Vinte de Abril,2759,Rua Vinte de Abril,VINTE ABRIL,1,unclassified,residential; service,,,,127.4
 2760,Rua Vinte e Dois,2760,Rua Vinte e Dois,VINTE DOIS,1,unclassified,unclassified,,,,940.6
 2761,Rua Vinte e Quatro de Maio,2761,Rua Vinte e Quatro de Maio,VINTE QUATRO MAIO,1,unclassified,residential,,,,1170.0
 2762,Rua Vinte e Quatro de Malo,2761,Rua Vinte e Quatro de Maio,VINTE QUATRO MALO,1,unclassified,residential,,,,289.5
@@ -2777,7 +2777,7 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2775,Rua Walter Soares de Andrade,2775,Rua Walter Soares de Andrade,WALTER SOARES ANDRADE,1,unclassified,residential,,,,189.2
 2776,Rua Wanda Elizabeth,2776,Rua Wanda Elizabeth,WANDA ELIZABETH,1,unclassified,residential,,,,107.7
 2777,Rua Washington Alves Gomes,2777,Rua Washington Alves Gomes,WASHINGTON ALVES GOMES,1,unclassified,residential,,,,344.2
-2778,Rua Doutor Washington de Andrade,2778,Rua Doutor Washington de Andrade,WASHINGTON ANDRADE,1,unclassified,residential; service,,,,208.8
+2778,Rua Doutor Washington de Andrade,2778,Rua Doutor Washington de Andrade,WASHINGTON ANDRADE,1,unclassified,residential; service,,,,135.1
 2779,Rua William Alves Gomes,2779,Rua William Alves Gomes,WILLIAM ALVES GOMES,1,unclassified,residential,,,,91.7
 2780,Rua Willian Alves Gomes,2780,Rua Willian Alves Gomes,WILLIAN ALVES GOMES,1,unclassified,residential,,,,296.6
 2781,Rua Willian Oliveira,2781,Rua Willian Oliveira,WILLIAN OLIVEIRA,1,unclassified,residential,30,unpaved,,346.4
@@ -2806,3 +2806,151 @@ via_id,nome,rua_id,nome_da_rua,chave,classe,tipo_osm,tipos_osm,velocidade_maxima
 2804,Rua Zorildo Elias,2804,Rua Zorildo Elias,ZORILDO ELIAS,1,unclassified,unclassified,,,,197.3
 2805,Rua Zuleide Silvério César,2805,Rua Zuleide Silvério César,ZULEIDE SILVERIO CESAR,1,unclassified,residential,,,,246.9
 2806,Rua Zumbá Monteiro,2806,Rua Zumbá Monteiro,ZUMBA MONTEIRO,1,unclassified,residential,,,,203.6
+2807,Travessa Doutor Acácio Figueiredo,2807,Travessa Doutor Acácio Figueiredo,TRAVESSA ACACIO FIGUEIREDO,1,unclassified,residential,,,,36.8
+2808,Travessa Acari,2808,Travessa Acari,TRAVESSA ACARI,1,unclassified,residential;unclassified,,,,113.7
+2809,Travessa Albuquerque,2809,Travessa Albuquerque,TRAVESSA ALBUQUERQUE,1,unclassified,residential,,,,53.1
+2810,Travessa Alderico Pessoa de Oliveira,2810,Travessa Alderico Pessoa de Oliveira,TRAVESSA ALDERICO PESSOA OLIVEIRA,1,unclassified,residential,,,,138.7
+2811,Travessa Almeida Barreto,2811,Travessa Almeida Barreto,TRAVESSA ALMEIDA BARRETO,1,unclassified,residential,,,,217.4
+2812,Travessa Almirante Alexandrino,2812,Travessa Almirante Alexandrino,TRAVESSA ALEXANDRINO,1,unclassified,residential,,,,249.3
+2813,Travessa Almirante Barroso,2813,Travessa Almirante Barroso,TRAVESSA BARROSO,1,unclassified,residential,,,,184.2
+2814,Travessa Almirante Tamandaré,2814,Travessa Almirante Tamandaré,TRAVESSA TAMANDARE,1,unclassified,service,,,,54.8
+2815,Travessa Anacleto Eloy,2815,Travessa Anacleto Eloy,TRAVESSA ANACLETO ELOY,1,unclassified,residential,,,,115.4
+2816,Travessa Antônio Alves de Lima,2816,Travessa Antônio Alves de Lima,TRAVESSA ANTONIO ALVES LIMA,1,unclassified,residential,,,,401.5
+2817,Travessa Antônio Campos de Meneses,2817,Travessa Antônio Campos de Meneses,TRAVESSA ANTONIO CAMPOS MENESES,1,unclassified,residential,,,,92.3
+2818,Travessa Antônio Solano de Almeida Lyra,2818,Travessa Antônio Solano de Almeida Lyra,TRAVESSA ANTONIO SOLANO ALMEIDA LYRA,1,unclassified,residential,,,,53.7
+2819,Travessa Antônio Sousa Barbosa,2819,Travessa Antônio Sousa Barbosa,TRAVESSA ANTONIO SOUSA BARBOSA,1,unclassified,residential,,,,68.2
+2820,Travessa Aprigio Veloso,2820,Travessa Aprigio Veloso,TRAVESSA APRIGIO VELOSO,1,unclassified,residential,,,,68.2
+2821,Travessa Arius,2821,Travessa Arius,TRAVESSA ARIUS,1,unclassified,residential,,,,163.9
+2822,Travessa Arnobio Muniz de Albuquerque,2822,Travessa Arnobio Muniz de Albuquerque,TRAVESSA ARNOBIO MUNIZ ALBUQUERQUE,1,unclassified,residential,,,,83.3
+2823,Travessa Ascendino Toscano de Brito,2823,Travessa Ascendino Toscano de Brito,TRAVESSA ASCENDINO TOSCANO BRITO,1,unclassified,residential,,,,57.4
+2824,Travessa Augusto Borborema,2824,Travessa Augusto Borborema,TRAVESSA AUGUSTO BORBOREMA,1,unclassified,residential,,,,209.3
+2825,Travessa Bahia,2825,Travessa Bahia,TRAVESSA BAHIA,1,unclassified,residential,,,,40.6
+2826,Travessa Belarmino Barbosa,2826,Travessa Belarmino Barbosa,TRAVESSA BELARMINO BARBOSA,1,unclassified,residential,,,,253.0
+2827,Travessa Belarmino Timoteo de Sousa,2827,Travessa Belarmino Timoteo de Sousa,TRAVESSA BELARMINO TIMOTEO SOUSA,1,unclassified,residential,,,,72.6
+2828,Travessa Capitão Manoel do O,2828,Travessa Capitão Manoel do O,TRAVESSA MANOEL O,1,unclassified,residential;service,,,,125.2
+2829,Travessa Carlos Gomes,2829,Travessa Carlos Gomes,TRAVESSA CARLOS GOMES,1,unclassified,residential,,,,109.7
+2830,Travessa Carlos Moura,2830,Travessa Carlos Moura,TRAVESSA CARLOS MOURA,1,unclassified,residential,,,,40.7
+2831,Travessa Carneiro da Cunha,2831,Travessa Carneiro da Cunha,TRAVESSA CARNEIRO CUNHA,1,unclassified,residential,,,,80.4
+2832,Travessa Cicero Alexandrino,2832,Travessa Cicero Alexandrino,TRAVESSA CICERO ALEXANDRINO,1,unclassified,residential,,,,57.3
+2833,Travessa Claudino Gabino,2833,Travessa Claudino Gabino,TRAVESSA CLAUDINO GABINO,1,unclassified,residential,,,,43.4
+2834,Travessa Conego João Borges,2834,Travessa Conego João Borges,TRAVESSA CONEGO JOAO BORGES,1,unclassified,residential,,,,91.5
+2835,Travessa Conego Pequeno,2835,Travessa Conego Pequeno,TRAVESSA CONEGO PEQUENO,1,unclassified,residential,,,,358.5
+2836,Travessa Coronel Lindolfo Albuquerque,2836,Travessa Coronel Lindolfo Albuquerque,TRAVESSA LINDOLFO ALBUQUERQUE,1,unclassified,residential,,,,397.7
+2837,Travessa Curemas,2837,Travessa Curemas,TRAVESSA CUREMAS,1,unclassified,residential,,,,149.3
+2838,Travessa da Conceição,2838,Travessa da Conceição,TRAVESSA CONCEICAO,1,unclassified,residential,,,,56.8
+2839,Travessa Damasco,2839,Travessa Damasco,TRAVESSA DAMASCO,1,unclassified,residential,,,,42.4
+2840,Travessa das Coroas de Frade,2840,Travessa das Coroas de Frade,TRAVESSA COROAS FRADE,1,unclassified,residential,,,,42.6
+2841,Travessa Desembargador Azevedo,2841,Travessa Desembargador Azevedo,TRAVESSA AZEVEDO,1,unclassified,residential,,,,75.5
+2842,Travessa do Jua,2842,Travessa do Jua,TRAVESSA JUA,1,unclassified,residential,,,,77.0
+2843,Travessa Dulce Amorim,2843,Travessa Dulce Amorim,TRAVESSA DULCE AMORIM,1,unclassified,residential,,,,203.6
+2844,Travessa Elias GOmes de Moura,2844,Travessa Elias GOmes de Moura,TRAVESSA ELIAS GOMES MOURA,1,unclassified,residential,,,,39.4
+2845,Travessa Elpidio de Almeida,2845,Travessa Elpidio de Almeida,TRAVESSA ELPIDIO ALMEIDA,1,unclassified,footway;residential,,,,123.4
+2846,Travessa Estacio de Sa,2846,Travessa Estacio de Sa,TRAVESSA ESTACIO SA,1,unclassified,residential,,,,69.7
+2847,Travessa Euclides Severiano,2847,Travessa Euclides Severiano,TRAVESSA EUCLIDES SEVERIANO,1,unclassified,residential,,,,37.0
+2848,Travessa Farmacêutico João Nóbrega,2848,Travessa Farmacêutico João Nóbrega,TRAVESSA FARMACEUTICO JOAO NOBREGA,1,unclassified,service,,,,70.8
+2849,Travessa Floripedes Coutinho,2849,Travessa Floripedes Coutinho,TRAVESSA FLORIPEDES COUTINHO,1,unclassified,residential,,,,103.6
+2850,Travessa Francisco Afonso Albuquerque,2850,Travessa Francisco Afonso Albuquerque,TRAVESSA FRANCISCO AFONSO ALBUQUERQUE,1,unclassified,residential,,,,231.5
+2851,Travessa Francisco Brasileiro,2851,Travessa Francisco Brasileiro,TRAVESSA FRANCISCO BRASILEIRO,1,unclassified,residential,,,,80.4
+2852,Travessa Prefeito Francisco Camilo,2852,Travessa Prefeito Francisco Camilo,TRAVESSA FRANCISCO CAMILO,1,unclassified,residential,,,,60.8
+2853,Travessa Francisco Procopio dos Santos,2853,Travessa Francisco Procopio dos Santos,TRAVESSA FRANCISCO PROCOPIO SANTOS,1,unclassified,residential,,,,48.7
+2854,Travessa Gasparino Barreto,2854,Travessa Gasparino Barreto,TRAVESSA GASPARINO BARRETO,1,unclassified,residential,,,,141.1
+2855,Travessa Getúlio Cavalcante,2855,Travessa Getúlio Cavalcante,TRAVESSA GETULIO CAVALCANTE,1,unclassified,service,,,,56.0
+2856,Travessa Doutor Gilvan Barbosa,2856,Travessa Doutor Gilvan Barbosa,TRAVESSA GILVAN BARBOSA,1,unclassified,residential,,,,67.2
+2857,Travessa Igarassu,2857,Travessa Igarassu,TRAVESSA IGARASSU,1,unclassified,residential,,,,115.7
+2858,Travessa Ivan Gomes,2858,Travessa Ivan Gomes,TRAVESSA IVAN GOMES,1,unclassified,residential,,,,67.6
+2859,Travessa Deputado Jader Medeiros,2859,Travessa Deputado Jader Medeiros,TRAVESSA JADER MEDEIROS,1,unclassified,residential,,,,71.5
+2860,Travessa João Miguel Leão,2860,Travessa João Miguel Leão,TRAVESSA JOAO MIGUEL LEAO,1,unclassified,residential,,,,221.1
+2861,Travessa Professor João Rodrigues,2861,Travessa Professor João Rodrigues,TRAVESSA JOAO RODRIGUES,1,unclassified,residential,,,,74.1
+2862,Travessa João Souto Maior,2862,Travessa João Souto Maior,TRAVESSA JOAO SOUTO MAIOR,1,unclassified,residential,,,,122.4
+2863,Travessa João Uchôa,2863,Travessa João Uchôa,TRAVESSA JOAO UCHOA,1,unclassified,residential,,,,27.7
+2864,Travessa Joaquim Marquês Patricio,2864,Travessa Joaquim Marquês Patricio,TRAVESSA JOAQUIM MARQUES PATRICIO,1,unclassified,residential,,,,71.5
+2865,Travessa Joaquim Vieira,2865,Travessa Joaquim Vieira,TRAVESSA JOAQUIM VIEIRA,1,unclassified,unclassified,,,,73.9
+2866,Travessa José Adelino de Melo,2866,Travessa José Adelino de Melo,TRAVESSA JOSE ADELINO MELO,1,unclassified,service,,,,81.1
+2867,Travessa José Aranha,2867,Travessa José Aranha,TRAVESSA JOSE ARANHA,1,unclassified,residential,,,,41.1
+2868,Travessa José da Guia Ferreira,2868,Travessa José da Guia Ferreira,TRAVESSA JOSE GUIA FERREIRA,1,unclassified,residential,,,,42.0
+2869,Travessa José Flor,2869,Travessa José Flor,TRAVESSA JOSE FLOR,1,unclassified,residential,,,,32.7
+2870,Travessa José Leônidas Batista,2870,Travessa José Leônidas Batista,TRAVESSA JOSE LEONIDAS BATISTA,1,unclassified,residential,,,,143.5
+2871,Travessa José Menegildo Sousa,2871,Travessa José Menegildo Sousa,TRAVESSA JOSE MENEGILDO SOUSA,1,unclassified,unclassified,,,,78.3
+2872,Travessa José Pereira de Araujo,2872,Travessa José Pereira de Araujo,TRAVESSA JOSE PEREIRA ARAUJO,1,unclassified,residential,,,,168.6
+2873,Travessa José Porto,2873,Travessa José Porto,TRAVESSA JOSE PORTO,1,unclassified,residential,,,,50.4
+2874,Travessa José Quirino Ribeiro,2874,Travessa José Quirino Ribeiro,TRAVESSA JOSE QUIRINO RIBEIRO,1,unclassified,residential,,,,213.7
+2875,Travessa Josino Agra,2875,Travessa Josino Agra,TRAVESSA JOSINO AGRA,1,unclassified,residential,,,,113.6
+2876,Travessa Juscelino Kubitschek,2876,Travessa Juscelino Kubitschek,TRAVESSA JUSCELINO KUBITSCHEK,1,unclassified,residential,,,,69.8
+2877,Travessa Laurindo Pereira,2877,Travessa Laurindo Pereira,TRAVESSA LAURINDO PEREIRA,1,unclassified,residential,,,,122.1
+2878,Travessa Lucas Arruda,2878,Travessa Lucas Arruda,TRAVESSA LUCAS ARRUDA,1,unclassified,residential,,,,205.3
+2879,Travessa Luiz Ferreira da Silva,2879,Travessa Luiz Ferreira da Silva,TRAVESSA LUIZ FERREIRA SILVA,1,unclassified,residential,,,,59.0
+2880,Travessa Professor Luiz Gil,2880,Travessa Professor Luiz Gil,TRAVESSA LUIZ GIL,1,unclassified,residential,,,,57.8
+2881,Travessa Maercio Alves de Oliveira,2881,Travessa Maercio Alves de Oliveira,TRAVESSA MAERCIO ALVES OLIVEIRA,1,unclassified,residential,,,,82.8
+2882,Travessa Manoel Batista,2882,Travessa Manoel Batista,TRAVESSA MANOEL BATISTA,1,unclassified,residential,,,,215.6
+2883,Travessa Manoel Chaves,2883,Travessa Manoel Chaves,TRAVESSA MANOEL CHAVES,1,unclassified,residential,,,,623.5
+2884,Travessa Manoel do O. Junior,2884,Travessa Manoel do O. Junior,TRAVESSA MANOEL O JUNIOR,1,unclassified,residential,,,,54.7
+2885,Travessa Manoel Januario Barbosa,2885,Travessa Manoel Januario Barbosa,TRAVESSA MANOEL JANUARIO BARBOSA,1,unclassified,residential,,,,173.8
+2886,Travessa Manoel Mota,2886,Travessa Manoel Mota,TRAVESSA MANOEL MOTA,1,unclassified,residential,,,,205.3
+2887,Travessa Marçoni Lino da Costa,2887,Travessa Marçoni Lino da Costa,TRAVESSA MARCONI LINO COSTA,1,unclassified,service,,,,144.4
+2888,Travessa Maria Amélia Sobrinho,2888,Travessa Maria Amélia Sobrinho,TRAVESSA MARIA AMELIA SOBRINHO,1,unclassified,residential,,,,184.7
+2889,Travessa Maria Candida da Silva,1863,Travessa Maria Candida Silva,TRAVESSA MARIA CANDIDA SILVA,1,unclassified,residential,,,,177.4
+2890,Travessa Maria Hungria da Costa,2890,Travessa Maria Hungria da Costa,TRAVESSA MARIA HUNGRIA COSTA,1,unclassified,residential,,,,97.7
+2891,Travessa Maria Lucena Barbosa,2891,Travessa Maria Lucena Barbosa,TRAVESSA MARIA LUCENA BARBOSA,1,unclassified,residential,,,,106.8
+2892,Travessa Maria Pereira Brandão,2892,Travessa Maria Pereira Brandão,TRAVESSA MARIA PEREIRA BRANDAO,1,unclassified,residential,,,,79.1
+2893,Travessa Maria Rosa,2893,Travessa Maria Rosa,TRAVESSA MARIA ROSA,1,unclassified,residential,,,,104.2
+2894,Travessa Mariana,2894,Travessa Mariana,TRAVESSA MARIANA,1,unclassified,residential,,,,66.9
+2895,Travessa Marinheira Agra,2895,Travessa Marinheira Agra,TRAVESSA MARINHEIRA AGRA,1,unclassified,residential,,,,152.0
+2896,Travessa Mário Vieira,2896,Travessa Mário Vieira,TRAVESSA MARIO VIEIRA,1,unclassified,residential,,,,52.8
+2897,Travessa Maximiano Machado,2897,Travessa Maximiano Machado,TRAVESSA MAXIMIANO MACHADO,1,unclassified,service,,,,93.5
+2898,Travessa Men de Sa,2898,Travessa Men de Sa,TRAVESSA MEN SA,1,unclassified,residential,,,,158.0
+2899,Travessa Ministro Alcides Carneiro,2899,Travessa Ministro Alcides Carneiro,TRAVESSA MINISTRO ALCIDES CARNEIRO,1,unclassified,residential,,,,644.4
+2900,Travessa Monsenhor José Coutinho,2900,Travessa Monsenhor José Coutinho,TRAVESSA MONSENHOR JOSE COUTINHO,1,unclassified,residential,,,,60.6
+2901,Travessa Nilo Peçanha,2901,Travessa Nilo Peçanha,TRAVESSA NILO PECANHA,1,unclassified,residential,,,,79.2
+2902,Travessa Oito de Dezembro,2902,Travessa Oito de Dezembro,TRAVESSA OITO DEZEMBRO,1,unclassified,residential,,,,153.4
+2903,Travessa Oswaldo Cruz,2903,Travessa Oswaldo Cruz,TRAVESSA OSWALDO CRUZ,1,unclassified,residential;service,,,,198.2
+2904,Travessa Papa João Paulo Primeiro,2904,Travessa Papa João Paulo Primeiro,TRAVESSA PAPA JOAO PAULO PRIMEIRO,1,unclassified,residential,,,,65.8
+2905,Travessa Paraiba,2905,Travessa Paraiba,TRAVESSA PARAIBA,1,unclassified,residential,,,,47.7
+2906,Travessa Paulista,2906,Travessa Paulista,TRAVESSA PAULISTA,1,unclassified,residential,,,,177.7
+2907,Travessa Paulo Matias,2907,Travessa Paulo Matias,TRAVESSA PAULO MATIAS,1,unclassified,residential,,,,67.3
+2908,Travessa Pedro Aragão,2908,Travessa Pedro Aragão,TRAVESSA PEDRO ARAGAO,1,unclassified,residential,,,,47.7
+2909,Travessa Portugal,2909,Travessa Portugal,TRAVESSA PORTUGAL,1,unclassified,residential,,,,210.0
+2910,Travessa Princesa Isabel,2910,Travessa Princesa Isabel,TRAVESSA PRINCESA ISABEL,1,unclassified,residential,,,,110.4
+2911,Travessa Professora Yaya de Melo,2911,Travessa Professora Yaya de Melo,TRAVESSA YAYA MELO,1,unclassified,residential,,,,59.2
+2912,Travessa Prudente de Morais,2912,Travessa Prudente de Morais,TRAVESSA PRUDENTE MORAIS,1,unclassified,residential,,,,277.7
+2913,Travessa Quinze de Novembro,2913,Travessa Quinze de Novembro,TRAVESSA QUINZE NOVEMBRO,1,unclassified,residential,,,,32.3
+2914,Travessa Riachuelo,2914,Travessa Riachuelo,TRAVESSA RIACHUELO,1,unclassified,residential,,,,66.6
+2915,Travessa Salvino de Oliveira Neto,2915,Travessa Salvino de Oliveira Neto,TRAVESSA SALVINO OLIVEIRA NETO,1,unclassified,residential,,,,27.5
+2916,Travessa Santa Catarina,2916,Travessa Santa Catarina,TRAVESSA SANTA CATARINA,1,unclassified,residential,,,,74.4
+2917,Travessa Santa Rita,2917,Travessa Santa Rita,TRAVESSA SANTA RITA,1,unclassified,service,,,,180.4
+2918,Travessa Santa Terezinha,2918,Travessa Santa Terezinha,TRAVESSA SANTA TEREZINHA,1,unclassified,residential,,,,622.6
+2919,Travessa Santo Antônio,2919,Travessa Santo Antônio,TRAVESSA SANTO ANTONIO,1,unclassified,residential;service,,,,232.2
+2920,Travessa Santo Inacio,2920,Travessa Santo Inacio,TRAVESSA SANTO INACIO,1,unclassified,residential,,,,59.2
+2921,Travessa São Cosme,2921,Travessa São Cosme,TRAVESSA SAO COSME,1,unclassified,residential,,,,52.7
+2922,Travessa São Domingos,2922,Travessa São Domingos,TRAVESSA SAO DOMINGOS,1,unclassified,residential,,,,74.2
+2923,Travessa São Geraldo,2923,Travessa São Geraldo,TRAVESSA SAO GERALDO,1,unclassified,residential,,,,133.4
+2924,Travessa São Goncalo,2924,Travessa São Goncalo,TRAVESSA SAO GONCALO,1,unclassified,residential,,,,32.1
+2925,Travessa São Jacinto,2925,Travessa São Jacinto,TRAVESSA SAO JACINTO,1,unclassified,residential,,,,77.7
+2926,Travessa São Jorge,2926,Travessa São Jorge,TRAVESSA SAO JORGE,1,unclassified,residential,,,,103.7
+2927,Travessa São José,2927,Travessa São José,TRAVESSA SAO JOSE,1,unclassified,residential,,,,71.4
+2928,Travessa São Luiz,2928,Travessa São Luiz,TRAVESSA SAO LUIZ,1,unclassified,residential,,,,134.5
+2929,Travessa São Pedro,2929,Travessa São Pedro,TRAVESSA SAO PEDRO,1,unclassified,residential;service,,,,274.8
+2930,Travessa São Rafael,2930,Travessa São Rafael,TRAVESSA SAO RAFAEL,1,unclassified,residential,,,,92.3
+2931,Travessa Sebastiana Pereira Brandão,2931,Travessa Sebastiana Pereira Brandão,TRAVESSA SEBASTIANA PEREIRA BRANDAO,1,unclassified,residential,,,,76.8
+2932,Travessa Severino Alves de Albuquerque,2932,Travessa Severino Alves de Albuquerque,TRAVESSA SEVERINO ALVES ALBUQUERQUE,1,unclassified,residential,,,,37.8
+2933,Travessa Severino Gaudêncio,2933,Travessa Severino Gaudêncio,TRAVESSA SEVERINO GAUDENCIO,1,unclassified,residential,,,,383.2
+2934,Travessa Severino Pimentel,2934,Travessa Severino Pimentel,TRAVESSA SEVERINO PIMENTEL,1,unclassified,residential,,,,43.8
+2935,Travessa Severino Verônica,2935,Travessa Severino Verônica,TRAVESSA SEVERINO VERONICA,1,unclassified,residential,,,,126.1
+2936,Travessa Silva Barbosa,2936,Travessa Silva Barbosa,TRAVESSA SILVA BARBOSA,1,unclassified,residential,,,,236.0
+2937,Travessa Silva Jardim,2937,Travessa Silva Jardim,TRAVESSA SILVA JARDIM,1,unclassified,residential;service,,,,282.5
+2938,Travessa Silvio Romero,2938,Travessa Silvio Romero,TRAVESSA SILVIO ROMERO,1,unclassified,residential,,,,222.1
+2939,Travessa Sindolfo Montenegro,2939,Travessa Sindolfo Montenegro,TRAVESSA SINDOLFO MONTENEGRO,1,unclassified,service,,,,79.6
+2940,Travessa Tania Margarida Aires Maciel,2940,Travessa Tania Margarida Aires Maciel,TRAVESSA TANIA MARGARIDA AIRES MACIEL,1,unclassified,residential,,,,153.0
+2941,Travessa Terezinha Garcia Ribeiro,2941,Travessa Terezinha Garcia Ribeiro,TRAVESSA TEREZINHA GARCIA RIBEIRO,1,unclassified,residential,,,,98.8
+2942,Travessa Tiradentes,2942,Travessa Tiradentes,TRAVESSA TIRADENTES,1,unclassified,unclassified,,,,70.2
+2943,Travessa Tito Sodre,2943,Travessa Tito Sodre,TRAVESSA TITO SODRE,1,unclassified,residential,,,,49.9
+2944,Travessa Tomé de Souza,2944,Travessa Tomé de Souza,TRAVESSA TOME SOUZA,1,unclassified,residential,,,,174.3
+2945,Travessa Três Irmãs,2945,Travessa Três Irmãs,TRAVESSA TRES IRMAS,1,unclassified,residential,,,,508.9
+2946,Travessa Valdair Pequeno de Melo,2946,Travessa Valdair Pequeno de Melo,TRAVESSA VALDAIR PEQUENO MELO,1,unclassified,residential,,,,247.2
+2947,Travessa Valeriano Ferreira de Melo,2947,Travessa Valeriano Ferreira de Melo,TRAVESSA VALERIANO FERREIRA MELO,1,unclassified,residential,,,,80.1
+2948,Travessa Venezuela,2948,Travessa Venezuela,TRAVESSA VENEZUELA,1,unclassified,residential,,,,107.6
+2949,Travessa Vereador Gumercindo Barbosa Dunda,2949,Travessa Vereador Gumercindo Barbosa Dunda,TRAVESSA GUMERCINDO BARBOSA DUNDA,1,unclassified,residential,,,,66.1
+2950,Travessa Vicente Correia,2950,Travessa Vicente Correia,TRAVESSA VICENTE CORREIA,1,unclassified,residential,,,,70.1
+2951,Travessa Vicente Gomes de Almeida,2951,Travessa Vicente Gomes de Almeida,TRAVESSA VICENTE GOMES ALMEIDA,1,unclassified,residential,,,,393.5
+2952,Travessa Vigario Calixto,2952,Travessa Vigario Calixto,TRAVESSA VIGARIO CALIXTO,1,unclassified,residential,,,,128.4
+2953,Travessa Vinte de Abril,2953,Travessa Vinte de Abril,TRAVESSA VINTE ABRIL,1,unclassified,residential,,,,31.7
+2954,Travessa Doutor Washington de Andrade,2954,Travessa Doutor Washington de Andrade,TRAVESSA WASHINGTON ANDRADE,1,unclassified,service,,,,73.8
