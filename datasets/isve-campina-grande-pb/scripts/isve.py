@@ -4,34 +4,24 @@ import csv
 import hashlib
 import json
 import math
-import sqlite3
 import sys
 from pathlib import Path
 
 from pyproj import Transformer
-from shapely import wkb
-from shapely.geometry import Point
+from shapely import transform
+from shapely.geometry import shape
 
 BASE = Path(__file__).resolve().parent.parent
 DATASETS = BASE.parent
 RAW = BASE / "data" / "raw"
 AUXILIARES = BASE / "data" / "auxiliares"
 EDICOES = BASE / "data" / "edicoes"
-COMPARACAO = BASE / "data" / "comparacao"
 ESCOLAS_CSV = (DATASETS / "escolas-municipais-campina-grande-pb" / "data"
                / "escolas-municipais-campina-grande.csv")
 SINISTROS_CSV = (DATASETS / "sinistros-campina-grande-pb" / "data" / "processed"
                  / "sinistros.csv")
-SITE_ESCOLAS = RAW / "escolas_isve_final.geojson"
-SITE_VIAS = RAW / "vias_isve.gpkg"
+VIAS = RAW / "vias.geojson"
 DECISOES = AUXILIARES / "decisoes_ruas.csv"
-
-# Arquivos copiados de novosurbanoscg/isve-campina-grande (iguais aos do commit
-# 1f5f6b1, de 15/03/2026). O processamento para se eles mudarem.
-SHA256_SITE = {
-    "escolas_isve_final.geojson": "9eb149ddd25c924e35d8ab7fdeb084732b68d266e73afb6cbde5bc9789f2b527",
-    "vias_isve.gpkg": "0efd2c59f0dd3e04a97bf94692ae8bfeb3b4156c838ae1ca331204ca9fcaa52f",
-}
 
 # A padronização dos nomes de rua é a mesma do dataset de sinistros.
 sys.path.append(str(DATASETS / "sinistros-campina-grande-pb" / "scripts"))
@@ -43,15 +33,11 @@ FAIXAS = [(20, "0 a 20"), (40, "20 a 40"), (60, "40 a 60"), (80, "60 a 80"), (10
 
 # SIRGAS 2000 em graus -> SIRGAS 2000 / UTM 25S em metros, a projeção do mapa.
 PARA_METROS = Transformer.from_crs(4674, 31985, always_xy=True)
-PARA_GRAUS = Transformer.from_crs(31985, 4674, always_xy=True)
 
 
 def sha256(caminho):
-    """Em arquivos de texto, ignora a quebra de linha, que o Git pode trocar no Windows."""
-    dados = Path(caminho).read_bytes()
-    if Path(caminho).suffix != ".gpkg":
-        dados = dados.replace(b"\r\n", b"\n")
-    return hashlib.sha256(dados).hexdigest()
+    """Ignora a quebra de linha, que o Git pode trocar no Windows."""
+    return hashlib.sha256(Path(caminho).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def ler(caminho):
@@ -77,23 +63,10 @@ def edicoes():
     return json.loads((BASE / "edicoes.json").read_text(encoding="utf-8"))
 
 
-def vias_do_site():
+def vias_do_mapa():
     """Ruas do mapa, com o traçado em metros."""
-    db = sqlite3.connect(f"file:{SITE_VIAS}?mode=ro", uri=True)
-    db.row_factory = sqlite3.Row
-    saida = []
-    for r in db.execute("select * from vias_isve order by via_id"):
-        b = r["geom"]
-        # Cabeçalho do GeoPackage: 8 bytes mais o envelope, cujo tamanho vem nas flags.
-        inicio = 8 + [0, 32, 48, 48, 64][(b[3] >> 1) & 7]
-        saida.append({**dict(r), "geom": wkb.loads(bytes(b[inicio:]))})
-    db.close()
-    return saida
-
-
-def escolas_do_site():
-    dados = json.loads(SITE_ESCOLAS.read_text(encoding="utf-8"))
-    return [{**f["properties"], "ponto": Point(f["geometry"]["coordinates"])}
+    dados = json.loads(VIAS.read_text(encoding="utf-8"))
+    return [{**f["properties"], "geom": transform(shape(f["geometry"]), PARA_METROS.transform, interleaved=False)}
             for f in dados["features"]]
 
 

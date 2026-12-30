@@ -3,8 +3,8 @@ sinistro,APRIGIO VELOSO,Travessa Aprigio Veloso,aceita,Avenida aparece no mapa c
 sinistro,APRIGIO VELOSO DA SILVEIRA,Travessa Aprigio Veloso,a_conferir,Nome completo da mesma avenida
 sinistro,VINTE E SETE DE JULHO,Avenida 27 de Julho,aceita,Número por extenso
 sinistro,SILVA BARBOSA,Travessa Silva Barbosa,aceita,Coordenadas dos sinistros caem na via do mapa
-sinistro,PEDRO DA COSTA AGRA,Rua Pedro da Costa Cunha,a_conferir,"3 de 3 coordenadas caem nela; o site usava Rua Doutor Agra, a 2,9 km"
-sinistro,DOUTOR FRANCISCO PINTO,Avenida Doutor Francisco Pinto Oliveira,a_conferir,"2 de 4 coordenadas caem nela; o site usava Rua Francisco Pereira Pinto, a 5,4 km"
+sinistro,PEDRO DA COSTA AGRA,Rua Pedro da Costa Cunha,a_conferir,"3 de 3 coordenadas caem nela; Rua Doutor Agra fica a 2,9 km"
+sinistro,DOUTOR FRANCISCO PINTO,Avenida Doutor Francisco Pinto Oliveira,a_conferir,"2 de 4 coordenadas caem nela; Rua Francisco Pereira Pinto fica a 5,4 km"
 sinistro,BENJAMIN CONSTANT,Rua Benjamim Constant,aceita,Grafia
 sinistro,DASUMBURANAS,Rua das Umburanas,aceita,Grafia
 sinistro,SEBASTIANA PEREIRA BRANDAO,Travessa Sebastiana Pereira Brandão,a_conferir,Só a travessa está no mapa
@@ -21,7 +21,7 @@ sinistro,AFONSO HENRIQUE CAVALCANTE,Rua Bacharel Afonso Henrique Cavalcante,acei
 sinistro,ENFERMEIRA MARIA DE LURDES SILVA,Rua Enfermeira Maria de Lourdes Silva,aceita,Grafia
 sinistro,ISABEL BARBOSA DE ARAUJO,Rua Isabel P Araujo,a_conferir,Sobrenome do meio diferente
 sinistro,JOAO ALVES DE ALMEIDA,Travessa João Alves de Almeida,a_conferir,Só a travessa está no mapa
-sinistro,HUMBERTO BATISTA LIMA,Rua Humberto Batista,a_conferir,"A coordenada cai nela; o site usava Rua Humberto, a 1,6 km"
+sinistro,HUMBERTO BATISTA LIMA,Rua Humberto Batista,a_conferir,"A coordenada cai nela; Rua Humberto fica a 1,6 km"
 sinistro,CAPITAO DOMINGOS CARIRIS,Rua Capitão Domingos Cariri,aceita,Grafia
 sinistro,LUZINALDA EDITE DE ARAUJO LEITE,Rua Luzinaldo Edite de Araújo Leite,aceita,Grafia
 sinistro,DO JUA,Travessa do Jua,a_conferir,Só a travessa está no mapa
@@ -154,18 +154,18 @@ sinistro,SIQUEIRA CAMPUS,Rua Siqueira Campos,aceita,Grafia
 sinistro,DOS CUMARUS,Rua dos Cumurus,aceita,Grafia
 sinistro,JOANA DARC ARRUDA,Rua Joana D'Arc Ferreira Arruda,a_conferir,Nome incompleto
 sinistro,JOANA D'ARC ARRUDA,Rua Joana D'Arc Ferreira Arruda,a_conferir,Nome incompleto
-sinistro,DA CONCEICAO,,rejeitada,"O site usava Rua Antônio Maria da Conceição, a 7,8 km da coordenada"
-sinistro,CARLOS ALBERTO DE SOUSA,,rejeitada,"O site usava Rua Sousa, sem relação além do sobrenome"
-sinistro,SEMEAO LEAL,,rejeitada,O site usava Rua Senador Leal; não está claro se é a mesma pessoa
-sinistro,RODOVIARIA NOVA,,rejeitada,O site usava Rua Nova; o registro cita a rodoviária
-sinistro,MARIA DO CARMO NOBREGA,,rejeitada,"O site usava Rua Padre Nobrega, outra pessoa"
-sinistro,OLINDA PEDRO SANTOS,,rejeitada,"O site usava Rua Olinda, outro nome"
-sinistro,CANAL DA RAMADINHA 2,,rejeitada,"O site usava Rua 2, outro local"
-sinistro,GEOGRAFO MILTON ALMEIRA DOS SANTOS,,rejeitada,"O site usava Rua Santos, outro nome"
-sinistro,SOUZA,,rejeitada,O site usava Rua Adão de Souza; o nome é curto demais para ligar
-sinistro,SANTA CRUZ,,rejeitada,O site usava Avenida Vila Santa Cruz; o registro é da zona rural
-sinistro,FRANCISCO DE ARAUJO,,rejeitada,"O site usava Rua João Francisco de Araujo, outra pessoa"
-sinistro,PRACA LAURITZEN,,rejeitada,O site usava Rua Prefeito Lauritzen; praça e rua são locais diferentes
+sinistro,DA CONCEICAO,,rejeitada,"Rua Antônio Maria da Conceição fica a 7,8 km da coordenada"
+sinistro,CARLOS ALBERTO DE SOUSA,,rejeitada,"A mais parecida é Rua Sousa, sem relação além do sobrenome"
+sinistro,SEMEAO LEAL,,rejeitada,A mais parecida é Rua Senador Leal; não está claro se é a mesma pessoa
+sinistro,RODOVIARIA NOVA,,rejeitada,A mais parecida é Rua Nova; o registro cita a rodoviária
+sinistro,MARIA DO CARMO NOBREGA,,rejeitada,"A mais parecida é Rua Padre Nobrega, outra pessoa"
+sinistro,OLINDA PEDRO SANTOS,,rejeitada,"A mais parecida é Rua Olinda, outro nome"
+sinistro,CANAL DA RAMADINHA 2,,rejeitada,"A mais parecida é Rua 2, outro local"
+sinistro,GEOGRAFO MILTON ALMEIRA DOS SANTOS,,rejeitada,"A mais parecida é Rua Santos, outro nome"
+sinistro,SOUZA,,rejeitada,A mais parecida é Rua Adão de Souza; o nome é curto demais para ligar
+sinistro,SANTA CRUZ,,rejeitada,A mais parecida é Avenida Vila Santa Cruz; o registro é da zona rural
+sinistro,FRANCISCO DE ARAUJO,,rejeitada,"A mais parecida é Rua João Francisco de Araujo, outra pessoa"
+sinistro,PRACA LAURITZEN,,rejeitada,A mais parecida é Rua Prefeito Lauritzen; praça e rua são locais diferentes
 sinistro,PROJETADA,,rejeitada,"Nome genérico, há várias no mapa"
 mapa,Rua Agamenom Magalhães,Rua Agamenon Magalhães,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
 mapa,Rua Senador Agemiro de Figueiredo,Avenida Senador Argemiro de Figueiredo,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"

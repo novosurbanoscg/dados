@@ -25,7 +25,7 @@ prioridade  = 100 × risco × (0,5 + 0,5 × alunos)
 
 Os maiores valores de cada edição estão em `edicao.json`.
 
-Os pesos e a fórmula foram **deduzidos dos dados do site**, que traz as parcelas de cada nota. Eles reproduzem as 147 notas e prioridades publicadas.
+A fórmula e os pesos são os do cálculo original do ISVE, de março de 2026. Os pesos foram deduzidos dos resultados daquele cálculo, que eles reproduzem.
 
 ## Classes de rua
 
@@ -38,18 +38,19 @@ Os pesos e a fórmula foram **deduzidos dos dados do site**, que traz as parcela
 | 4 | primary |
 | 5 | trunk |
 
-A classe veio pronta no arquivo do site.
+A classe já vinha definida na extração do mapa usada no cálculo original.
 
 ## Etapas
 
-1. **`01_auxiliares.py`** confere os arquivos do site, refaz as notas publicadas como controle e exporta as ruas. Se uma nota não bater, o processamento para.
+1. **`01_ruas.py`** prepara as ruas do mapa e junta as grafias diferentes da mesma rua.
 2. **`02_calcular.py`** liga os sinistros às ruas e calcula a edição.
-3. **`03_comparar.py`** compara a edição com o site.
-4. **`04_validar.py`** confere as tabelas e refaz as notas a partir das colunas publicadas.
+3. **`03_validar.py`** confere as tabelas e refaz as notas a partir das colunas publicadas.
+
+O script `comparar_site.py` é opcional e não faz parte do cálculo. O coletivo o usa para conferir a edição com o site do ISVE, e o resultado não é publicado aqui.
 
 ## Como os sinistros são ligados às ruas
 
-Usamos `corredor_padronizado`, a via principal do registro. A segunda via dos cruzamentos não entra, como no site.
+Usamos `corredor_padronizado`, a via principal do registro. A segunda via dos cruzamentos não entra.
 
 - **`nome_igual`**: o nome é o mesmo depois de tirar acento, tipo de via e título.
 - **`decisao`**: o nome difere, e a ligação foi decidida caso a caso, com o motivo registrado. As marcadas `a_conferir` são usadas no cálculo, mas ainda precisam de revisão de quem conhece as ruas.
@@ -58,12 +59,3 @@ Usamos `corredor_padronizado`, a via principal do registro. A segunda via dos cr
 O mapa também traz ruas com duas grafias, como "Assis Chateaubriand" e "Assis Chateubriand". Elas são juntadas em `rua_id`, e a escola próxima a qualquer uma recebe os sinistros uma única vez.
 
 As decisões foram propostas com apoio de inteligência artificial (Claude), pela comparação dos nomes, dos bairros e das coordenadas disponíveis.
-
-## Comparação com o site
-
-A diferença de sinistros de cada escola é separada em duas partes:
-
-- **`das_planilhas_fora_do_site`**: sinistros das planilhas de julho a dezembro de 2024 e de fevereiro a outubro de 2025.
-- **`de_ligacao_ou_limpeza`**: o restante.
-
-Que o site não incluiu essas duas planilhas é uma **dedução**: sem elas, ruas como Floriano Peixoto (282), Elpídio de Almeida (80) e Vigário Calixto (82) ficam com o mesmo total do site. Falta a confirmação de quem fez o cálculo original.

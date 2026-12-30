@@ -41,7 +41,7 @@ ligacao_ruas,nome_da_rua,string,Nome da rua no mapa,true,Avenida Marechal Floria
 ligacao_ruas,metodo,string,"nome_igual, decisao (veja decisoes_ruas.csv) ou sem_rua_no_mapa",false,nome_igual
 ligacao_ruas,conferencia,string,"automatica, aceita ou a_conferir; vazio quando não há ligação",true,automatica
 ligacao_ruas,motivo,string,Motivo da decisão,true,Avenida aparece no mapa como travessa; coordenadas dos sinistros caem nela
-vias,via_id,integer,Identificador da via no arquivo do site,false,0
+vias,via_id,integer,Identificador da via,false,0
 vias,nome,string,Nome da via no mapa,false,Rua 1
 vias,rua_id,integer,Via que representa a rua; junta grafias diferentes da mesma rua,false,0
 vias,nome_da_rua,string,Nome da via que representa a rua,false,Rua 1
@@ -53,35 +53,8 @@ vias,velocidade_maxima,string,"Velocidades cadastradas no OpenStreetMap, em km/h
 vias,superficie,string,Superfícies cadastradas no OpenStreetMap,true,asphalt
 vias,referencia,string,Código da rodovia,true,PB-095
 vias,metros,float,Extensão da via em metros,false,74.4
-vias,site_nome_ligado,string,Nome dos sinistros que o site ligou à via,true,RUA 1
-vias,site_sinistros,integer,Sinistros da via no site,false,1
 decisoes_ruas,tipo,string,sinistro: liga um nome dos sinistros ao mapa; mapa: junta duas grafias dentro do mapa,false,sinistro
 decisoes_ruas,nome_de_origem,string,Nome a ligar,false,APRIGIO VELOSO
 decisoes_ruas,via_do_mapa,string,Via de destino; vazio quando a ligação foi rejeitada,true,Travessa Aprigio Veloso
 decisoes_ruas,decisao,string,"aceita, a_conferir ou rejeitada",false,aceita
 decisoes_ruas,motivo,string,Motivo da decisão,false,Avenida aparece no mapa como travessa; coordenadas dos sinistros caem nela
-comparacao_escolas,ordem,integer,Número da unidade,false,1
-comparacao_escolas,unidade,string,Nome da unidade,false,CM CELIA MARCIA SANTOS CIRNE
-comparacao_escolas,situacao,string,Situação na edição,false,com_nota
-comparacao_escolas,isve_site,float,Nota publicada no site em março de 2026,true,35.2
-comparacao_escolas,isve_edicao,float,Nota oficial da edição,true,34.1
-comparacao_escolas,diferenca_isve,float,Nota da edição menos a do site,true,-1.1
-comparacao_escolas,faixa_site,string,Faixa no site,true,20 a 40
-comparacao_escolas,faixa_edicao,string,Faixa na edição,true,20 a 40
-comparacao_escolas,mudou_de_faixa,string,sim ou nao,true,nao
-comparacao_escolas,prioridade_site,float,Prioridade no site,true,56.4
-comparacao_escolas,prioridade_edicao,float,Prioridade na edição,true,57.4
-comparacao_escolas,sinistros_site,integer,Sinistros no site,true,36
-comparacao_escolas,sinistros_edicao,integer,Sinistros na edição,true,46
-comparacao_escolas,diferenca_sinistros,integer,Sinistros da edição menos os do site,true,10
-comparacao_escolas,das_planilhas_fora_do_site,integer,Parte que vem das planilhas de jul. a dez. de 2024 e fev. a out. de 2025,true,6
-comparacao_escolas,de_ligacao_ou_limpeza,integer,Restante da diferença: ligação de ruas ou limpeza dos dados,true,4
-comparacao_escolas,explicacao,string,Motivo provável da diferença,false,sinistros de planilhas que o site não incluiu e ligação de ruas ou limpeza dos dados
-comparacao_ruas,rua_id,integer,Identificador da rua,false,851
-comparacao_ruas,nome_da_rua,string,Nome da rua no mapa,false,Avenida Marechal Floriano Peixoto
-comparacao_ruas,nome_ligado_pelo_site,string,Nome dos sinistros que o site ligou à rua,true,FLORIANO PEIXOTO
-comparacao_ruas,sinistros_site,integer,Sinistros no site,false,282
-comparacao_ruas,sinistros_edicao,integer,Sinistros na edição,false,350
-comparacao_ruas,diferenca,integer,Edição menos site,false,68
-comparacao_ruas,das_planilhas_fora_do_site,integer,Parte que vem das planilhas que o site não incluiu,false,68
-comparacao_ruas,de_ligacao_ou_limpeza,integer,Restante da diferença,false,0

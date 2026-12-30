@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Etapa 4: conferências de uma edição. Termina com erro se alguma falhar.
+Etapa 3: conferências de uma edição. Termina com erro se alguma falhar.
 
-    python scripts/04_validar.py 2021-2025
+    python scripts/03_validar.py 2021-2025
 
 Saída: data/validated/<edição>.log
 """
@@ -13,7 +13,7 @@ import json
 import math
 import sys
 
-from isve import (AUXILIARES, BASE, COMPARACAO, DECISOES, EDICOES, ESCOLAS_CSV, PESOS, SINISTROS_CSV,
+from isve import (AUXILIARES, BASE, DECISOES, EDICOES, ESCOLAS_CSV, PESOS, SINISTROS_CSV,
                   edicoes, faixa, ler)
 
 
@@ -31,11 +31,7 @@ def main():
     L, S = ler(pasta / "ligacao_ruas.csv"), ler(pasta / "sinistros_por_rua.csv")
     V = ler(AUXILIARES / "vias.csv")
     ficha = json.loads((pasta / "edicao.json").read_text(encoding="utf-8"))
-    controle = json.loads((COMPARACAO / "controle.json").read_text(encoding="utf-8"))
     fonte = [s for s in ler(SINISTROS_CSV) if cfg["inicio"] <= s["data_sinistro"] <= cfg["fim"]]
-
-    for campo, n in controle["iguais_ao_site"].items():
-        conferir(f"controle, {campo} igual ao site", n, controle["escolas_no_site"])
 
     conferir("escolas na edição", len(E), len(ler(ESCOLAS_CSV)))
     conferir("escolas repetidas", len(E) - len({e["ordem"] for e in E}), 0)

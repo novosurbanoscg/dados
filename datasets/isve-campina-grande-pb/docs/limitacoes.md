@@ -18,7 +18,7 @@
 ## Dados de origem
 - Valem as limitações do [dataset de sinistros](../../sinistros-campina-grande-pb/docs/limitations.md). A cobertura muda de um ano para outro, e 26 linhas idênticas a outras foram mantidas.
 - Valem as pendências do [dataset de escolas](../../escolas-municipais-campina-grande-pb/README.md). A unidade 57 aparece com zero alunos, o que reduz sua prioridade.
-- O mapa é o que o site usava, preparado em março de 2026.
+- As ruas vêm de uma extração do OpenStreetMap preparada em março de 2026. Mudanças posteriores no mapa não aparecem.
 
 ## Comparar edições
 A nota é relativa: cada parcela é dividida pelo maior valor da rede naquela edição. Além disso, um período mais longo acumula mais sinistros. Uma nota pode mudar entre edições sem que a rua tenha mudado.

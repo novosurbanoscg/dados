@@ -1,7 +1,6 @@
 Este dataset reúne partes com licenças diferentes.
 
-1. Dados de vias: data/raw/vias_isve.gpkg, data/auxiliares/vias.csv e
-   data/auxiliares/vias.geojson.
+1. Dados de vias: data/raw/vias.geojson e data/auxiliares/vias.csv.
    Contêm dados do OpenStreetMap, © colaboradores do OpenStreetMap,
    disponíveis sob a Open Database License (ODbL) 1.0.
    https://www.openstreetmap.org/copyright

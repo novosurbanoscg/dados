@@ -1,6 +1,6 @@
 {
   "title": "Índice de Segurança Viária Escolar (ISVE) de Campina Grande, Paraíba",
-  "description": "Nota de 0 a 100 para a segurança viária no entorno das escolas municipais de Campina Grande (PB), calculada com os sinistros de trânsito registrados pela STTP, o tipo e a extensão das ruas a até 150 metros. Inclui os dados auxiliares e a comparação com as notas publicadas no site do ISVE.",
+  "description": "Nota de 0 a 100 para a segurança viária no entorno das escolas municipais de Campina Grande (PB), calculada com os sinistros de trânsito registrados pela STTP, o tipo e a extensão das ruas a até 150 metros. Inclui as ruas usadas no cálculo e os scripts.",
   "version": "1.0",
   "edition": "2021-2025",
   "date_published": "2026-12-30",
@@ -325,14 +325,14 @@
       "format": "CSV",
       "encoding": "UTF-8",
       "delimiter": ",",
-      "description": "Ruas do mapa usadas no cálculo, vindas do OpenStreetMap pelo site do ISVE",
+      "description": "Ruas do mapa usadas no cálculo, vindas do OpenStreetMap",
       "records": 2807,
       "schema": [
         {
           "name": "via_id",
           "type": "integer",
           "nullable": false,
-          "description": "Identificador da via no arquivo do site"
+          "description": "Identificador da via"
         },
         {
           "name": "nome",
@@ -399,18 +399,6 @@
           "type": "float",
           "nullable": false,
           "description": "Extensão da via em metros"
-        },
-        {
-          "name": "site_nome_ligado",
-          "type": "string",
-          "nullable": true,
-          "description": "Nome dos sinistros que o site ligou à via"
-        },
-        {
-          "name": "site_sinistros",
-          "type": "integer",
-          "nullable": false,
-          "description": "Sinistros da via no site"
         }
       ]
     },
@@ -455,218 +443,28 @@
       ]
     },
     {
-      "path": "data/comparacao/2021-2025/comparacao_escolas.csv",
-      "format": "CSV",
-      "encoding": "UTF-8",
-      "delimiter": ",",
-      "description": "Nota do site e nota da edição, por escola",
-      "records": 150,
-      "schema": [
-        {
-          "name": "ordem",
-          "type": "integer",
-          "nullable": false,
-          "description": "Número da unidade"
-        },
-        {
-          "name": "unidade",
-          "type": "string",
-          "nullable": false,
-          "description": "Nome da unidade"
-        },
-        {
-          "name": "situacao",
-          "type": "string",
-          "nullable": false,
-          "description": "Situação na edição"
-        },
-        {
-          "name": "isve_site",
-          "type": "float",
-          "nullable": true,
-          "description": "Nota publicada no site em março de 2026"
-        },
-        {
-          "name": "isve_edicao",
-          "type": "float",
-          "nullable": true,
-          "description": "Nota oficial da edição"
-        },
-        {
-          "name": "diferenca_isve",
-          "type": "float",
-          "nullable": true,
-          "description": "Nota da edição menos a do site"
-        },
-        {
-          "name": "faixa_site",
-          "type": "string",
-          "nullable": true,
-          "description": "Faixa no site"
-        },
-        {
-          "name": "faixa_edicao",
-          "type": "string",
-          "nullable": true,
-          "description": "Faixa na edição"
-        },
-        {
-          "name": "mudou_de_faixa",
-          "type": "string",
-          "nullable": true,
-          "description": "sim ou nao"
-        },
-        {
-          "name": "prioridade_site",
-          "type": "float",
-          "nullable": true,
-          "description": "Prioridade no site"
-        },
-        {
-          "name": "prioridade_edicao",
-          "type": "float",
-          "nullable": true,
-          "description": "Prioridade na edição"
-        },
-        {
-          "name": "sinistros_site",
-          "type": "integer",
-          "nullable": true,
-          "description": "Sinistros no site"
-        },
-        {
-          "name": "sinistros_edicao",
-          "type": "integer",
-          "nullable": true,
-          "description": "Sinistros na edição"
-        },
-        {
-          "name": "diferenca_sinistros",
-          "type": "integer",
-          "nullable": true,
-          "description": "Sinistros da edição menos os do site"
-        },
-        {
-          "name": "das_planilhas_fora_do_site",
-          "type": "integer",
-          "nullable": true,
-          "description": "Parte que vem das planilhas de jul. a dez. de 2024 e fev. a out. de 2025"
-        },
-        {
-          "name": "de_ligacao_ou_limpeza",
-          "type": "integer",
-          "nullable": true,
-          "description": "Restante da diferença: ligação de ruas ou limpeza dos dados"
-        },
-        {
-          "name": "explicacao",
-          "type": "string",
-          "nullable": false,
-          "description": "Motivo provável da diferença"
-        }
-      ]
-    },
-    {
-      "path": "data/comparacao/2021-2025/comparacao_ruas.csv",
-      "format": "CSV",
-      "encoding": "UTF-8",
-      "delimiter": ",",
-      "description": "Sinistros por rua no site e na edição",
-      "records": 629,
-      "schema": [
-        {
-          "name": "rua_id",
-          "type": "integer",
-          "nullable": false,
-          "description": "Identificador da rua"
-        },
-        {
-          "name": "nome_da_rua",
-          "type": "string",
-          "nullable": false,
-          "description": "Nome da rua no mapa"
-        },
-        {
-          "name": "nome_ligado_pelo_site",
-          "type": "string",
-          "nullable": true,
-          "description": "Nome dos sinistros que o site ligou à rua"
-        },
-        {
-          "name": "sinistros_site",
-          "type": "integer",
-          "nullable": false,
-          "description": "Sinistros no site"
-        },
-        {
-          "name": "sinistros_edicao",
-          "type": "integer",
-          "nullable": false,
-          "description": "Sinistros na edição"
-        },
-        {
-          "name": "diferenca",
-          "type": "integer",
-          "nullable": false,
-          "description": "Edição menos site"
-        },
-        {
-          "name": "das_planilhas_fora_do_site",
-          "type": "integer",
-          "nullable": false,
-          "description": "Parte que vem das planilhas que o site não incluiu"
-        },
-        {
-          "name": "de_ligacao_ou_limpeza",
-          "type": "integer",
-          "nullable": false,
-          "description": "Restante da diferença"
-        }
-      ]
-    },
-    {
-      "path": "data/auxiliares/vias.geojson",
+      "path": "data/raw/vias.geojson",
       "format": "GeoJSON",
       "encoding": "UTF-8",
       "crs": "SIRGAS 2000 (EPSG:4674), longitude e latitude",
-      "description": "Traçado das vias de vias.csv",
+      "description": "Vias do OpenStreetMap com o traçado; entrada do cálculo",
       "records": 2807
     },
     {
       "path": "data/edicoes/2021-2025/edicao.json",
       "format": "JSON",
       "description": "Período, versões, parâmetros e códigos SHA-256 das entradas da edição"
-    },
-    {
-      "path": "data/comparacao/controle.json",
-      "format": "JSON",
-      "description": "Resultado da conta refeita só com os dados do site"
-    },
-    {
-      "path": "data/comparacao/2021-2025/resumo.json",
-      "format": "JSON",
-      "description": "Resumo da comparação com o site"
-    },
-    {
-      "path": "data/raw/escolas_isve_final.geojson",
-      "format": "GeoJSON",
-      "description": "Cópia sem alteração das notas publicadas no site"
-    },
-    {
-      "path": "data/raw/vias_isve.gpkg",
-      "format": "GeoPackage",
-      "description": "Cópia sem alteração das vias usadas no site"
     }
   ],
   "source": {
     "origin": [
       "datasets/escolas-municipais-campina-grande-pb, versão 1.1 (Secretaria Municipal de Educação)",
       "datasets/sinistros-campina-grande-pb, versão 2.1 (STTP)",
-      "https://github.com/novosurbanoscg/isve-campina-grande (notas publicadas e vias; dados do OpenStreetMap)"
+      "OpenStreetMap, extração preparada em março de 2026 para o ISVE"
     ],
     "notes": "Contém dados do OpenStreetMap, © colaboradores do OpenStreetMap, sob a licença ODbL (https://www.openstreetmap.org/copyright)."
   },
-  "methods": "Veja docs/metodologia.md. Os pesos foram deduzidos dos dados do site e reproduzem as 147 notas publicadas.",
+  "methods": "Veja docs/metodologia.md. A fórmula e os pesos são os do cálculo original do ISVE, de março de 2026.",
   "contact": {
     "name": "Novos Urbanos",
     "email": "novosurbanoscg@gmail.com"

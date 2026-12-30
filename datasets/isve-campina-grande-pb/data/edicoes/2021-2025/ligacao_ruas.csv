@@ -98,7 +98,7 @@ JOAO DA SILVA PIMENTEL,11,1212,Rua João da Silva Pimentel,nome_igual,automatica
 MONTEVIDEU,11,2026,Rua Montevidéu,nome_igual,automatica,
 OLEGARIO MACIEL,11,2089,Rua Olegário Maciel,nome_igual,automatica,
 PAPA JOAO XXIII,11,2140,Rua Papa João Vinte e Três,decisao,aceita,Número por extenso
-PEDRO DA COSTA AGRA,11,2190,Rua Pedro da Costa Cunha,decisao,a_conferir,"3 de 3 coordenadas caem nela; o site usava Rua Doutor Agra, a 2,9 km"
+PEDRO DA COSTA AGRA,11,2190,Rua Pedro da Costa Cunha,decisao,a_conferir,"3 de 3 coordenadas caem nela; Rua Doutor Agra fica a 2,9 km"
 VICENTE GOMES DE ALMEIDA,11,2741,Rua Vicente Gomes Almeida,nome_igual,automatica,
 VIDAL DE NEGREIROS,11,2745,Rua Vidal de Negreiros,nome_igual,automatica,
 CAPITAO JOAO ALVES DE LIRA,10,420,Rua Capitão João Alves de Lira,nome_igual,automatica,
@@ -108,7 +108,7 @@ JOSE DE ALENCAR,10,1393,Rua José de Alencar,nome_igual,automatica,
 RIO DE JANEIRO,10,2355,Rua Rio de Janeiro,nome_igual,automatica,
 VEREADOR BENEDITO MOTA,10,2729,Rua Vereador Benedito Mota,nome_igual,automatica,
 AFONSO CAMPOS,9,55,Rua Afonso Campos,nome_igual,automatica,
-DOUTOR FRANCISCO PINTO,9,910,Rua Doutor Francisco Pinto de Oliveira,decisao,a_conferir,"2 de 4 coordenadas caem nela; o site usava Rua Francisco Pereira Pinto, a 5,4 km"
+DOUTOR FRANCISCO PINTO,9,910,Rua Doutor Francisco Pinto de Oliveira,decisao,a_conferir,"2 de 4 coordenadas caem nela; Rua Francisco Pereira Pinto fica a 5,4 km"
 INDIOS CARIRIS,9,1085,Rua Índios Cariris,nome_igual,automatica,
 JOSE MOISES MEDEIROS NETO,9,1493,Rua José Moisés de Medeiros Neto,nome_igual,automatica,
 MANOEL JOAQUIM RIBEIRO,9,1788,Rua Manoel Joaquim Ribeiro,nome_igual,automatica,
@@ -228,7 +228,7 @@ AMAZONAS,3,137,Avenida Amazonas,nome_igual,automatica,
 APOLONIA AMORIM,3,276,Rua Apolônia Amorim,nome_igual,automatica,
 APRIGIO FERREIRA LEITE,3,,,sem_rua_no_mapa,,
 CAJAZEIRAS,3,,,sem_rua_no_mapa,,
-CARLOS ALBERTO DE SOUSA,3,,,sem_rua_no_mapa,,"O site usava Rua Sousa, sem relação além do sobrenome"
+CARLOS ALBERTO DE SOUSA,3,,,sem_rua_no_mapa,,"A mais parecida é Rua Sousa, sem relação além do sobrenome"
 CARLOS ALBERTO SOUZA,3,427,Rua Carlos Alberto de Souza,nome_igual,automatica,
 CORONEL EUFRASIO CAMARA,3,530,Rua Coronel Eufrasio Camara,nome_igual,automatica,
 DA REPUBLICA,3,575,Rua da República,nome_igual,automatica,
@@ -305,7 +305,7 @@ COMPLEXO ALUISIO CAMPOS,2,,,sem_rua_no_mapa,,
 COMPOSITOR NOEL ROSA,2,509,Rua Compositor Noel Rosa,nome_igual,automatica,
 CONDE DE MONTE CRISTO,2,514,Rua Conde de Monte Cristo,nome_igual,automatica,
 CONSELHEIRO PAULO ARAUJO SOARES,2,2169,Rua Conselheiro Paulo Araújo Soares,nome_igual,automatica,
-DA CONCEICAO,2,,,sem_rua_no_mapa,,"O site usava Rua Antônio Maria da Conceição, a 7,8 km da coordenada"
+DA CONCEICAO,2,,,sem_rua_no_mapa,,"Rua Antônio Maria da Conceição fica a 7,8 km da coordenada"
 DAMIAO JOSE RODRIGUES,2,580,Rua Damião José Rodrigues,nome_igual,automatica,
 DAS JABUTICABEIRAS,2,668,Rua dos Jabuticabeiras,nome_igual,automatica,
 DEPUTADO ALVARO GAUDENCIO,2,120,Rua Alvaro Gaudêncio de Sousa,decisao,a_conferir,Nome incompleto
@@ -329,7 +329,7 @@ GALANTE,2,,,sem_rua_no_mapa,,
 GILBERTO PEREIRA,2,980,Rua Gilberto Pereira,nome_igual,automatica,
 GOVERNADOR FLAVIO RIBEIRO COUTINHO,2,1006,Rua Governador Flavio Ribeiro Coutinho,nome_igual,automatica,
 HENRIQUE MARTINS DE OLIVEIRA,2,1030,Rua Henrique Martins de Oliveira,nome_igual,automatica,
-HUMBERTO BATISTA LIMA,2,1060,Rua Humberto Batista,decisao,a_conferir,"A coordenada cai nela; o site usava Rua Humberto, a 1,6 km"
+HUMBERTO BATISTA LIMA,2,1060,Rua Humberto Batista,decisao,a_conferir,"A coordenada cai nela; Rua Humberto fica a 1,6 km"
 ISABEL BARBOSA DE ARAUJO,2,1113,Rua Isabel P Araujo,decisao,a_conferir,Sobrenome do meio diferente
 ISOLDA BARROS TORQUARTO,2,1122,Rua Isolda Barros Torquato,decisao,aceita,Grafia
 JAIME RODRIGUES DE MELO,2,1142,Rua Jaime Rodrigues de Melo,nome_igual,automatica,
@@ -387,7 +387,7 @@ SANTA CECILIA,2,2425,Rua Santa Cecília,nome_igual,automatica,
 SANTA ROSA,2,2438,Rua Santa Rosa,nome_igual,automatica,
 SAO MALAQUIAS,2,2477,Rua São Malaquias,nome_igual,automatica,
 SAO RAFAEL,2,2482,Rua São Rafael,nome_igual,automatica,
-SEMEAO LEAL,2,,,sem_rua_no_mapa,,O site usava Rua Senador Leal; não está claro se é a mesma pessoa
+SEMEAO LEAL,2,,,sem_rua_no_mapa,,A mais parecida é Rua Senador Leal; não está claro se é a mesma pessoa
 SEVERINA MONTEIRO VIANA,2,2577,Rua Severino Monteiro Viana,decisao,aceita,Grafia
 SIMAO BOLIVAR,2,2604,Rua Simão Bolivar,nome_igual,automatica,
 SOLON DE LUCENA,2,2620,Rua Solón de Lucena,nome_igual,automatica,
@@ -446,7 +446,7 @@ BRASILINA GERVASIA,1,384,Rua Brasiliana Gervasio Castro,decisao,a_conferir,Nome 
 BRAULIO ARAUJO DE GUSMAO,1,385,Rua Bráulio Araújo Gusmão,nome_igual,automatica,
 BRG EDUARDO GOMES,1,387,Rua Brigadeiro Eduardo Gomes,decisao,aceita,Abreviação
 BRUXELAS,1,390,Rua Bruxelas,nome_igual,automatica,
-CANAL DA RAMADINHA 2,1,,,sem_rua_no_mapa,,"O site usava Rua 2, outro local"
+CANAL DA RAMADINHA 2,1,,,sem_rua_no_mapa,,"A mais parecida é Rua 2, outro local"
 CAPITAO ADEMAR PAIVA,1,416,Rua Capitão Ademar Paiva,nome_igual,automatica,
 CARLOS ANTONIO DA COSTA,1,,,sem_rua_no_mapa,,
 CARLOS CHAGAS,1,430,Rua Carlos Chagas,nome_igual,automatica,
@@ -520,14 +520,14 @@ FERROVIARIO MOACIR BARBOSA DA VEIGA,1,,,sem_rua_no_mapa,,
 FRANCISCO AFONSO,1,864,Rua Francisco Afonso,nome_igual,automatica,
 FRANCISCO ALVES RAMALHO,1,870,Rua Francisco Alves Ramalho,nome_igual,automatica,
 FRANCISCO BORGES COSTA,1,877,Rua Francisco Borges da Costa,nome_igual,automatica,
-FRANCISCO DE ARAUJO,1,,,sem_rua_no_mapa,,"O site usava Rua João Francisco de Araujo, outra pessoa"
+FRANCISCO DE ARAUJO,1,,,sem_rua_no_mapa,,"A mais parecida é Rua João Francisco de Araujo, outra pessoa"
 FRANCISCO PEREIRA,1,907,Rua Francisco Pereira,nome_igual,automatica,
 FRANCISCO ROBERTO,1,915,Rua Francisco Roberto,nome_igual,automatica,
 FRANCISCO ROSA DE FARIAS,1,916,Rua Francisco Rosa Farias,nome_igual,automatica,
 FREI MARTINHO,1,927,Rua Frei Martinho,nome_igual,automatica,
 GENERAL NEWTON ESTILAC LEAL,1,949,Rua General Newton Estilac Real,decisao,aceita,Grafia
 GEOGRAFICO MILTON DE SOUZA,1,,,sem_rua_no_mapa,,
-GEOGRAFO MILTON ALMEIRA DOS SANTOS,1,,,sem_rua_no_mapa,,"O site usava Rua Santos, outro nome"
+GEOGRAFO MILTON ALMEIRA DOS SANTOS,1,,,sem_rua_no_mapa,,"A mais parecida é Rua Santos, outro nome"
 GERALDO NOGUEIRA,1,963,Rua Geraldo Nogueira,nome_igual,automatica,
 GERALDO PEREIRA DINIZ,1,965,Rua Geraldo Pereira Diniz,nome_igual,automatica,
 GRISBERT DE OLIVEIRA GONZAGA,1,1010,Rua Grisbert de Oliveira Gonzaga,nome_igual,automatica,
@@ -650,7 +650,7 @@ MARECHAL DEODORO,1,613,Rua Marechal Deodoro da Fonseca,decisao,aceita,Nome incom
 MARIA DA GUIA COSTA FIGUEIREDO,1,1872,Rua Maria da Guia Costa Figueiredo,nome_igual,automatica,
 MARIA DA PENHA,1,,,sem_rua_no_mapa,,
 MARIA DE BEZERRA DE CARVALHO,1,1927,Rua Maria José Bezerra de Carvalho,decisao,a_conferir,Nome incompleto
-MARIA DO CARMO NOBREGA,1,,,sem_rua_no_mapa,,"O site usava Rua Padre Nobrega, outra pessoa"
+MARIA DO CARMO NOBREGA,1,,,sem_rua_no_mapa,,"A mais parecida é Rua Padre Nobrega, outra pessoa"
 MARIA GONCALVES DE MELO,1,1921,Rua Maria Gonçalves de Melo,nome_igual,automatica,
 MARIA HONORATO,1,,,sem_rua_no_mapa,,
 MARIA JOSE HILDON BOA VENTURA,1,1459,Rua José Hildon Boaventura,decisao,a_conferir,Nome a mais
@@ -677,7 +677,7 @@ NOVA,1,2074,Rua Nova,nome_igual,automatica,
 NOVA BENTO FIGUEIREDO,1,,,sem_rua_no_mapa,,
 NOVO LOTEAMENTO DE BODOCONGO,1,,,sem_rua_no_mapa,,
 OLGAA AZEVEDO DE OLIVEIRA,1,2091,Rua OlgaAzevedo de Oliveira,decisao,aceita,Grafia
-OLINDA PEDRO SANTOS,1,,,sem_rua_no_mapa,,"O site usava Rua Olinda, outro nome"
+OLINDA PEDRO SANTOS,1,,,sem_rua_no_mapa,,"A mais parecida é Rua Olinda, outro nome"
 OLINDINA PEREIRA DOS SANTOS,1,2096,Rua Olindina Pereira dos Santos,nome_igual,automatica,
 OSVALDO TAVARES AGRA,1,,,sem_rua_no_mapa,,
 OTAVIO AMORIN,1,2122,Rua Otávio Amorim,decisao,aceita,Grafia
@@ -702,7 +702,7 @@ PORFIRIO CATAO,1,2236,Rua Porfirio Catao,nome_igual,automatica,
 PRACA CORONEL ANTONIO PESSOA,1,256,Praça Antônio Pessoa,nome_igual,automatica,
 PRACA DA BANDEIRA,1,564,Praça da Bandeira,nome_igual,automatica,
 PRACA DA BANDEIRA 71 ENTRADA PRINCIPAL,1,564,Praça da Bandeira,decisao,aceita,Mesmo local
-PRACA LAURITZEN,1,,,sem_rua_no_mapa,,O site usava Rua Prefeito Lauritzen; praça e rua são locais diferentes
+PRACA LAURITZEN,1,,,sem_rua_no_mapa,,A mais parecida é Rua Prefeito Lauritzen; praça e rua são locais diferentes
 PRACA SAGRADO CORACAO DE MARIA,1,,,sem_rua_no_mapa,,
 PRACA TENENTE ALFREDO DANTAS,1,,,sem_rua_no_mapa,,
 PREFEITO ERNANE LAURITZEN,1,759,Rua Prefeito Ernane Lauritzen,nome_igual,automatica,
@@ -728,7 +728,7 @@ RESENDE,1,2341,Rua Resende,nome_igual,automatica,
 REVE AUGUSTO SANTIAGO,1,2343,Rua Reve Augusto Santiago,nome_igual,automatica,
 RICARDO WAGNER DA SILVA PAZ,1,2352,Avenida Ricardo Wagner Silva Paz,nome_igual,automatica,
 RITA LIMA DE QUEIROZ,1,2361,Rua Rita Lima de Queiros,decisao,aceita,Grafia
-RODOVIARIA NOVA,1,,,sem_rua_no_mapa,,O site usava Rua Nova; o registro cita a rodoviária
+RODOVIARIA NOVA,1,,,sem_rua_no_mapa,,A mais parecida é Rua Nova; o registro cita a rodoviária
 ROGERIO TOLEDO,1,2375,Rua Rogerio Toledo,nome_igual,automatica,
 ROMULO JOSE DE GOUVEA,1,,,sem_rua_no_mapa,,
 ROSA FARIAS,1,,,sem_rua_no_mapa,,
@@ -739,7 +739,7 @@ ROTATORIA DO INSS,1,,,sem_rua_no_mapa,,
 ROTATORIA DO PARQUE DA CRIANCA,1,,,sem_rua_no_mapa,,
 ROTATORIA JC ROCHA,1,,,sem_rua_no_mapa,,
 RUALINO GOMES FILHO,1,,,sem_rua_no_mapa,,
-SANTA CRUZ,1,,,sem_rua_no_mapa,,O site usava Avenida Vila Santa Cruz; o registro é da zona rural
+SANTA CRUZ,1,,,sem_rua_no_mapa,,A mais parecida é Avenida Vila Santa Cruz; o registro é da zona rural
 SANTA LUZIA,1,2434,Rua Santa Luzia,nome_igual,automatica,
 SANTA TERESINHA,1,2440,Travessa Santa Teresinha,decisao,a_conferir,Só a travessa está no mapa
 SANTO AGOSTINHO,1,2447,Rua Santo Agostinho,nome_igual,automatica,
@@ -760,7 +760,7 @@ SINDOLF MONTENEGRO,1,2609,Rua Sindolfo Montenegro,decisao,aceita,Grafia
 SIQUEIRA CAMPUS,1,2613,Rua Siqueira Campos,decisao,aceita,Grafia
 SITIO CAPIM GRANDE,1,,,sem_rua_no_mapa,,
 SITIO JENIPAPO,1,,,sem_rua_no_mapa,,
-SOUZA,1,,,sem_rua_no_mapa,,O site usava Rua Adão de Souza; o nome é curto demais para ligar
+SOUZA,1,,,sem_rua_no_mapa,,A mais parecida é Rua Adão de Souza; o nome é curto demais para ligar
 SUENIA PEREIRA NEVES,1,2627,Rua Suena Pereira Neves,decisao,aceita,Grafia
 TANIA MARGARIDA AIRES MACIEL,1,2632,Rua Tania Margarida Aires Maciel,nome_igual,automatica,
 TAVARES,1,2635,Avenida Tavares,nome_igual,automatica,

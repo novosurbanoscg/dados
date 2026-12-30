@@ -1,30 +1,97 @@
 #!/usr/bin/env python3
 """
-Etapa 3: compara uma edição com as notas que o site publicou em março de 2026.
+Opcional: compara uma edição com as notas do site do ISVE, de março de 2026.
 
-    python scripts/03_comparar.py 2021-2025
+    python scripts/comparar_site.py 2021-2025
 
-As diferenças são registradas, não corrigidas: a nota oficial é a da edição.
-
-Saída: data/comparacao/<edição>/
+Conferência interna do coletivo, que não faz parte do cálculo. Baixa os arquivos
+do site, refaz com eles as notas publicadas, para conferir a fórmula, e compara
+com a edição. Tudo fica em data/comparacao_site/, que o Git ignora.
 """
 
 import argparse
+import json
+import sqlite3
+import sys
+import urllib.request
 from collections import Counter
 
-from isve import (AUXILIARES, COMPARACAO, EDICOES, SINISTROS_CSV, edicoes, escolas_do_site,
-                  faixa, gravar, gravar_json, ler)
+from shapely import wkb
+from shapely.geometry import Point
+
+from isve import (AUXILIARES, BASE, EDICOES, SINISTROS_CSV, calcular, edicoes, entorno, faixa,
+                  gravar, gravar_json, ler, sha256)
+
+PASTA = BASE / "data" / "comparacao_site"
+# Commit fixo: se o site mudar, a comparação continua sendo com as mesmas notas.
+ORIGEM = "https://raw.githubusercontent.com/novosurbanoscg/isve-campina-grande/16de1d4/public/dados/"
+ARQUIVOS = {
+    "escolas_isve_final.geojson": "9eb149ddd25c924e35d8ab7fdeb084732b68d266e73afb6cbde5bc9789f2b527",
+    "vias_isve.gpkg": "cd97f5bce461d91e47cd502bfa64b4dbfe49dcc6831d79d03ed017fb21a47798",
+}
 
 # As contagens por rua do site só batem com o dataset sem estas duas planilhas
 # da STTP. É uma dedução pelos números, sem confirmação de quem fez o cálculo.
 FORA_DO_SITE = {"BCO_JUL_DEZ", "BCO_FEV_27OUT_2025"}
 
 
+def baixar():
+    PASTA.mkdir(parents=True, exist_ok=True)
+    for nome, esperado in ARQUIVOS.items():
+        if not (PASTA / nome).exists():
+            with urllib.request.urlopen(ORIGEM + nome) as r:
+                (PASTA / nome).write_bytes(r.read())
+        if sha256(PASTA / nome) != esperado:
+            sys.exit(f"ERRO: {nome} não é o arquivo esperado. Apague-o e rode de novo.")
+
+
+def vias_do_site():
+    db = sqlite3.connect(PASTA / "vias_isve.gpkg")
+    db.row_factory = sqlite3.Row
+    saida = []
+    for r in db.execute("select * from vias_isve order by via_id"):
+        b = r["geom"]
+        # Cabeçalho do GeoPackage: 8 bytes mais o envelope, cujo tamanho vem nas flags.
+        inicio = 8 + [0, 32, 48, 48, 64][(b[3] >> 1) & 7]
+        saida.append({**dict(r), "geom": wkb.loads(bytes(b[inicio:]))})
+    db.close()
+    return saida
+
+
+def escolas_do_site():
+    dados = json.loads((PASTA / "escolas_isve_final.geojson").read_text(encoding="utf-8"))
+    return [{**f["properties"], "ponto": Point(f["geometry"]["coordinates"])} for f in dados["features"]]
+
+
+def controle(vias, site):
+    """Refaz as notas só com os dados do site. Para com erro se alguma não bater."""
+    contas = []
+    for e in site:
+        perto, metros = entorno(e["ponto"], vias)
+        # O site somou só as ruas com nome ligado (nome_canonico).
+        contas.append({"sinistros": sum(v["n_sinistros"] for v in perto if v["nome_canonico"]),
+                       "classe_maxima": max((v["rank"] for v in perto), default=0),
+                       "metros_de_rua": metros, "alunos": e["alunos"], "ruas": len(perto)})
+    calcular(contas)
+    pares = list(zip(contas, site))
+    iguais = {"isve": sum(abs(c["isve"] - e["isve_0_100"]) <= 0.0501 for c, e in pares),
+              "prioridade": sum(abs(c["prioridade"] - e["prioridade_0_100"]) <= 0.0501 for c, e in pares),
+              "sinistros": sum(c["sinistros"] == e["sinistros_150m"] for c, e in pares),
+              "ruas": sum(c["ruas"] == e["vias_150m"] for c, e in pares)}
+    gravar_json(PASTA / "controle.json", {"escolas_no_site": len(site), "iguais_ao_site": iguais})
+    print(f"controle: {iguais} de {len(site)}")
+    if any(n != len(site) for n in iguais.values()):
+        sys.exit("ERRO: a fórmula não reproduz as notas do site")
+
+
 def main():
     p = argparse.ArgumentParser(description="Compara uma edição com o site")
     p.add_argument("edicao", choices=edicoes())
     a = p.parse_args()
-    cfg, pasta, saida = edicoes()[a.edicao], EDICOES / a.edicao, COMPARACAO / a.edicao
+    cfg, pasta, saida = edicoes()[a.edicao], EDICOES / a.edicao, PASTA / a.edicao
+    baixar()
+    vias, escolas = vias_do_site(), escolas_do_site()
+    controle(vias, escolas)
 
     # ---------- sinistros por rua
     ligacao = {r["nome_nos_sinistros"]: r["rua_id"] for r in ler(pasta / "ligacao_ruas.csv")}
@@ -39,11 +106,13 @@ def main():
             total[r] += 1
             novas[r] += s["fonte_aba"] in FORA_DO_SITE
     site, nomes, ligado = Counter(), {}, {}
+    do_site = {str(v["via_id"]): v for v in vias}
     for v in ler(AUXILIARES / "vias.csv"):
         nomes[v["rua_id"]] = v["nome_da_rua"]
-        if v["site_nome_ligado"]:  # sem nome ligado, o site não somou a rua
-            site[v["rua_id"]] += int(v["site_sinistros"])
-            ligado.setdefault(v["rua_id"], []).append(v["site_nome_ligado"])
+        s = do_site[v["via_id"]]
+        if s["nome_canonico"]:  # sem nome ligado, o site não somou a rua
+            site[v["rua_id"]] += s["n_sinistros"]
+            ligado.setdefault(v["rua_id"], []).append(s["nome_canonico"])
     ruas = []
     for r in set(site) | set(total):
         resto = total[r] - novas[r] - site[r]
@@ -57,7 +126,7 @@ def main():
     novas_escola = Counter()
     for t in ler(pasta / "escolas_ruas.csv"):
         novas_escola[t["ordem"]] += novas[t["rua_id"]]
-    publicado = {str(e["ORDEM"]): e for e in escolas_do_site()}
+    publicado = {str(e["ORDEM"]): e for e in escolas}
     linhas = []
     for e in ler(pasta / "isve_escolas.csv"):
         s = publicado.get(e["ordem"])

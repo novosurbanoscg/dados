@@ -20,8 +20,8 @@ from collections import Counter, defaultdict
 from shapely.geometry import Point
 
 from isve import (AUXILIARES, DECISOES, EDICOES, ESCOLAS_CSV, PARA_METROS, PESOS, RAIO,
-                   SINISTROS_CSV, SITE_VIAS, calcular, edicoes, entorno, faixa, gravar,
-                   gravar_json, ler, sha256, vias_do_site)
+                   SINISTROS_CSV, VIAS, calcular, edicoes, entorno, faixa, gravar,
+                   gravar_json, ler, sha256, vias_do_mapa)
 from ruas import CONFERIDAS, chave  # do dataset de sinistros; caminho incluído em isve.py
 
 # Erro de digitação já registrado no README do dataset de escolas.
@@ -56,7 +56,7 @@ def main():
     a = p.parse_args()
     cfg, pasta = edicoes()[a.edicao], EDICOES / a.edicao
 
-    entradas = {c.name: sha256(c) for c in (ESCOLAS_CSV, SINISTROS_CSV, SITE_VIAS, DECISOES)}
+    entradas = {c.name: sha256(c) for c in (ESCOLAS_CSV, SINISTROS_CSV, VIAS, DECISOES)}
     if (pasta / "edicao.json").exists() and not a.refazer:
         antes = json.loads((pasta / "edicao.json").read_text(encoding="utf-8"))["entradas_sha256"]
         mudou = [n for n in entradas if antes.get(n) != entradas[n]]
@@ -65,7 +65,7 @@ def main():
                      "Crie uma edição nova em edicoes.json ou use --refazer.")
 
     vias = ler(AUXILIARES / "vias.csv")
-    geom = {str(v["via_id"]): v["geom"] for v in vias_do_site()}
+    geom = {str(v["via_id"]): v["geom"] for v in vias_do_mapa()}
     for v in vias:
         v["geom"], v["classe"] = geom[v["via_id"]], int(v["classe"])
     nome_da_rua = {v["rua_id"]: v["nome_da_rua"] for v in vias}
