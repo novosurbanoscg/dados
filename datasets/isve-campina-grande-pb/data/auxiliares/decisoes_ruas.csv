@@ -1,0 +1,207 @@
+tipo,nome_de_origem,via_do_mapa,decisao,motivo
+sinistro,APRIGIO VELOSO,Travessa Aprigio Veloso,aceita,Avenida aparece no mapa como travessa; coordenadas dos sinistros caem nela
+sinistro,APRIGIO VELOSO DA SILVEIRA,Travessa Aprigio Veloso,a_conferir,Nome completo da mesma avenida
+sinistro,VINTE E SETE DE JULHO,Avenida 27 de Julho,aceita,Número por extenso
+sinistro,SILVA BARBOSA,Travessa Silva Barbosa,aceita,Coordenadas dos sinistros caem na via do mapa
+sinistro,PEDRO DA COSTA AGRA,Rua Pedro da Costa Cunha,a_conferir,"3 de 3 coordenadas caem nela; o site usava Rua Doutor Agra, a 2,9 km"
+sinistro,DOUTOR FRANCISCO PINTO,Avenida Doutor Francisco Pinto Oliveira,a_conferir,"2 de 4 coordenadas caem nela; o site usava Rua Francisco Pereira Pinto, a 5,4 km"
+sinistro,BENJAMIN CONSTANT,Rua Benjamim Constant,aceita,Grafia
+sinistro,DASUMBURANAS,Rua das Umburanas,aceita,Grafia
+sinistro,SEBASTIANA PEREIRA BRANDAO,Travessa Sebastiana Pereira Brandão,a_conferir,Só a travessa está no mapa
+sinistro,OSWALDO CRUZ,Travessa Oswaldo Cruz,a_conferir,Só a travessa está no mapa
+sinistro,OSVALDO CRUZ,Travessa Oswaldo Cruz,a_conferir,Só a travessa está no mapa
+sinistro,FELIX CAROLINO BARBOSA,Rua Félix Caroilino Barbosa,aceita,Grafia
+sinistro,POETA AUGUSTO DOS ANJOS,Rua Augusto dos Anjos,aceita,Título
+sinistro,PREFEITO FRANCISCO CAMILO,Travessa Prefeito Francisco Camilo,a_conferir,Só a travessa está no mapa
+sinistro,ALCIDES CARNEIRO,Avenida Ministro Alcides Carneiro,aceita,Título
+sinistro,MIN ALCIDES CARNEIRO,Avenida Ministro Alcides Carneiro,aceita,Título
+sinistro,VENEZUELA,Travessa Venezuela,aceita,Coordenadas dos sinistros caem na via do mapa
+sinistro,BACHAREL AFONSO HENRIQUE CALCANTE,Rua Bacharel Afonso Henrique Cavalcante,aceita,Grafia
+sinistro,AFONSO HENRIQUE CAVALCANTE,Rua Bacharel Afonso Henrique Cavalcante,aceita,Título
+sinistro,ENFERMEIRA MARIA DE LURDES SILVA,Rua Enfermeira Maria de Lourdes Silva,aceita,Grafia
+sinistro,ISABEL BARBOSA DE ARAUJO,Rua Isabel P Araujo,a_conferir,Sobrenome do meio diferente
+sinistro,JOAO ALVES DE ALMEIDA,Travessa João Alves de Almeida,a_conferir,Só a travessa está no mapa
+sinistro,HUMBERTO BATISTA LIMA,Rua Humberto Batista,a_conferir,"A coordenada cai nela; o site usava Rua Humberto, a 1,6 km"
+sinistro,CAPITAO DOMINGOS CARIRIS,Rua Capitão Domingos Cariri,aceita,Grafia
+sinistro,LUZINALDA EDITE DE ARAUJO LEITE,Rua Luzinaldo Edite de Araújo Leite,aceita,Grafia
+sinistro,DO JUA,Travessa do Jua,a_conferir,Só a travessa está no mapa
+sinistro,DEPUTADO ALVARO GAUDENCIO,Rua Alvaro Gaudêncio de Sousa,a_conferir,Nome incompleto
+sinistro,LENIEL SUCUPIRA M DEAJMEIRA,Rua Leniel Sucupira,aceita,Grafia
+sinistro,SEVERINA MONTEIRO VIANA,Rua Severino Monteiro Viana,aceita,Grafia
+sinistro,BELTRANDO DE FARIAS CASTRO,Rua Beltrano Farias de Castro,aceita,Grafia
+sinistro,BELTRANO DE FARIAS,Rua Beltrano Farias de Castro,aceita,Nome incompleto
+sinistro,SATAREM,Rua Santarém,aceita,Grafia
+sinistro,EULALIA QUINTANS MEIRA,Rua Eulalia Quitans Meira,aceita,Grafia
+sinistro,FABRICIO DE ANDRADE QUEIROZ,Rua Fabricio Andrade de Queirós,aceita,Grafia
+sinistro,RITA LIMA DE QUEIROZ,Rua Rita Lima de Queiros,aceita,Grafia
+sinistro,SEVERINO HERCULANO DE MELO,Rua Herculano de Melo,a_conferir,Nome incompleto
+sinistro,SEVERINO VERONICA,Travessa Severino Verônica,a_conferir,Só a travessa está no mapa
+sinistro,TRAVESSA ALDERICO PESSOA DE OLIVEIRA,Rua Alderico Pessoa de Oliveira,a_conferir,Só a rua está no mapa
+sinistro,AUDERICO PESSOA DE OLIVEIRA,Rua Alderico Pessoa de Oliveira,aceita,Grafia
+sinistro,JOSE CARLOS TEJO,Rua Doutor José Carlos Ramos Tejó,aceita,Nome incompleto
+sinistro,CONSTANCIA FRANCISCAURTIGA,Rua Constancia Francisco Urtiga,aceita,Grafia
+sinistro,CLAVACIO RODRIGUES VIANA,Rua Clavaciorodrigues Viana,aceita,Grafia
+sinistro,CECILIA NUNES DE OLIVEIRA,Travessa Cecilia Nunes de Oliveira,a_conferir,Só a travessa está no mapa
+sinistro,CONDE D`EU,Rua Conde Deu,aceita,Grafia
+sinistro,JOSE AMERICO DE ALMEIDA,Avenida Ministro José Américo de Almeida,aceita,Título
+sinistro,JOSE AMILTON NEVES,Rua José Hamilton Neves,aceita,Grafia
+sinistro,CEU DO NASCIMENTO BARBOREMA,Rua Céu do Nascimento Borborema,aceita,Grafia
+sinistro,LUIZ MOTTA,Rua Luiz Mota,aceita,Grafia
+sinistro,LUIS MOTA,Rua Luiz Mota,aceita,Grafia
+sinistro,GUILHERMINO BARBOSA,Rua Pedro Guilhermino Barbosa,a_conferir,Nome incompleto
+sinistro,JOAO GONCALVES LUCENA,Rua João Lucena,a_conferir,Nome incompleto
+sinistro,MANUEL BATISTA,Rua Manoel Batista,aceita,Grafia
+sinistro,MARINALDO VITORINO BATISTA FILHO,Rua Marinaldo Batista Filho,aceita,Nome incompleto
+sinistro,JOAO BASILIO SILVA FILHO,Rua João Basilio Siva Filho,aceita,Grafia
+sinistro,JOSE BASILIO SILVA FILHO,Rua João Basilio Siva Filho,a_conferir,"Primeiro nome diferente, mesmo bairro"
+sinistro,ISABEL ALEXANDRINO BERNADINO,Rua Isabel Alexandre Bernadino,aceita,Grafia
+sinistro,IZABEL ALEXANDRINO BERNARDINO,Rua Isabel Alexandre Bernadino,aceita,Grafia
+sinistro,CORONEL DIAS,Rua Coronel Dias Novo,a_conferir,Nome incompleto
+sinistro,NAPOLEAO F COUTINHO,Rua Napoleão Fernando Coutinho,aceita,Abreviação
+sinistro,NEUZA BORBOREMA,Rua Neuza Borborema de Souza,aceita,Nome incompleto
+sinistro,PAULINO RAPOUSO,Rua Paulino Raposo,aceita,Grafia
+sinistro,PAPA JOAO PAULO I,Rua Papa João Paulo Primeiro,aceita,Número por extenso
+sinistro,OTAVIO AMORIN,Rua Otávio Amorim,aceita,Grafia
+sinistro,CREUZA OLIVEIRA ARRUDA,Rua Creyza Oliveira Arruda,aceita,Grafia
+sinistro,BANDEIRA,Praça da Bandeira,aceita,Mesmo local
+sinistro,PRACA DA BANDEIRA 71 ENTRADA PRINCIPAL,Praça da Bandeira,aceita,Mesmo local
+sinistro,ARCO METROPOLITANO,Arco Metropolitano de Campina Grande,aceita,Nome incompleto
+sinistro,SANTA TERESINHA,Travessa Santa Teresinha,a_conferir,Só a travessa está no mapa
+sinistro,QUINTINO LEONCIO DE CASTRO,Rua Quirino Leôncio de Castro,aceita,Grafia
+sinistro,CASEMIRO DE ABREU,Rua Cassemiro de Abreu,aceita,Grafia
+sinistro,PROFESSORA LUIZA CASTRO,Travessa Professora Luiza Cabral de Castro,a_conferir,Só a travessa está no mapa
+sinistro,PROFESSORA LUISA CASTRO,Travessa Professora Luiza Cabral de Castro,a_conferir,Só a travessa está no mapa
+sinistro,POETA MANOEL CAMILO DOS SANTOS,Rua Camilo dos Santos,aceita,Nome incompleto
+sinistro,POE MANOEL CAMILO DOS SANTOS,Rua Camilo dos Santos,aceita,A coordenada cai nela
+sinistro,CAVALCANTE ARRUDA,Rua Senador João Cavalcante Arruda,aceita,Nome incompleto
+sinistro,FELIZARDO SEZEFREDO DE ALMEIDA,Rua Felizardo Almeida,aceita,Nome incompleto
+sinistro,DEPUTADO JOSE GALDENCIO,Rua Deputado José Gaudencio,aceita,Grafia
+sinistro,SAO PEDRO,Travessa São Pedro,a_conferir,Só a travessa está no mapa
+sinistro,ANTONIETA CAVALCANTE,Rua Antonela Cavalcante,aceita,A coordenada cai nela
+sinistro,ANTONIETA CAVALCANTI,Rua Antonela Cavalcante,aceita,Mesma rua do registro anterior
+sinistro,DOUTOR JOAO HONORIO DE MELO,Rua Honório de Melo,aceita,A coordenada cai nela
+sinistro,DOUTOR JOSE MEDEIROS NETO,Rua José Moisés de Medeiros Neto,aceita,Nome incompleto
+sinistro,ALAIDE DE ARAUJO MEDEIROS,Rua Alaíde Medeiros,aceita,Nome incompleto
+sinistro,SUENIA PEREIRA NEVES,Rua Suena Pereira Neves,aceita,Grafia
+sinistro,TEXEIRA DE FREITAS,Rua Teixeira de Freitas,aceita,Grafia
+sinistro,SINDOLF MONTENEGRO,Rua Sindolfo Montenegro,aceita,Grafia
+sinistro,IRINEU JOFFILY,Rua Irineu Jofili,aceita,Grafia
+sinistro,ENGENHEIRO SATURNINO DE BRITO FILHO,Rua Satumino de Brito,aceita,Grafia; coordenadas caem nela
+sinistro,ENGENHEIRO SATURNINO DE BRITO,Rua Satumino de Brito,aceita,Grafia
+sinistro,CORONEL JOAO LOURENCO PORTO,Rua João Loureiro Porto,a_conferir,Sobrenome diferente; a coordenada cai nela
+sinistro,MEM DE SA,Rua Men de Sa,aceita,Grafia
+sinistro,OLGA AZEVEDO DE OLIVEIRA,Rua OlgaAzevedo de Oliveira,aceita,Grafia
+sinistro,OLGAA AZEVEDO DE OLIVEIRA,Rua OlgaAzevedo de Oliveira,aceita,Grafia
+sinistro,DOUTOR SEVERINO RIBEIRO CRUZ,Rua Doutor Severino Cruz,a_conferir,Nome completo
+sinistro,PRUDENTE DE MORAES,Rua Prudente de Morais,aceita,Grafia
+sinistro,FRANCISCO AFONSO DE ALBUQUERQUE,Travessa Francisco Afonso Albuquerque,a_conferir,2 de 3 coordenadas caem nela
+sinistro,VIGOLVINO VANDERLEI,Avenida Vigolvino Wanderley,aceita,Grafia
+sinistro,JOAQUIM AMORIM JR,Rua Joaquim Amorim Júnior,aceita,Abreviação
+sinistro,JO OAQU8M AMORIM JUNIOR,Rua Joaquim Amorim Júnior,aceita,Grafia
+sinistro,DEPUTADO NORBERTO LEAL,Rua Noberto Leal,aceita,Grafia
+sinistro,PROFESSOR LUIS GIL,Rua Professor Luiz Gil,aceita,Grafia
+sinistro,DOS UMBUZEIROS,Rua Umbuzeiro,a_conferir,Plural
+sinistro,ANTONIO DE CARVALHO SOUSA,Rua Prefeito Antônio Carvalho de Souza,aceita,Grafia
+sinistro,VICE PREFEITO ANTONIO DE CARVALHO SOUSA,Rua Prefeito Antônio Carvalho de Souza,aceita,Grafia
+sinistro,ISOLDA BARROS TORQUARTO,Rua Isolda Barros Torquato,aceita,Grafia
+sinistro,MANOEL UCHO,Rua Vereador Manoel Uchoa,aceita,Grafia
+sinistro,MANOELUCHOA,Rua Vereador Manoel Uchoa,aceita,Grafia
+sinistro,VIG CALIXTO,Rua Vigário Calixto,aceita,Abreviação
+sinistro,VEREADOR BENEDITO BEZERRA MOTA,Rua Vereador Benedito Mota,aceita,Nome completo
+sinistro,SAO GONSALO,Rua São Gonçalo,aceita,Grafia
+sinistro,TOME DE SOUSA,Rua Tomé de Souza,aceita,Grafia
+sinistro,PAPA JOAO XXIII,Rua Papa João Vinte e Três,aceita,Número por extenso
+sinistro,PAPA JOAO 23,Rua Papa João Vinte e Três,aceita,Número por extenso
+sinistro,LEOMAR QUIRINO DE ARAUJO,Rua Leonam Quirino de Araujo,a_conferir,Primeiro nome diferente
+sinistro,LEVI FERREIRA DA COSTA,Rua Levi Ferreira de Castro,a_conferir,"Sobrenome diferente, mesmo bairro"
+sinistro,JOVINO NEPOMUCENO,Rua Juvino Nepomuceno,aceita,Grafia
+sinistro,CONDOMINIO DO EDIFICIO SOLAR DA PRATA R JOSE DE ALENCAR,Rua José de Alencar,aceita,Rua citada no texto; a coordenada cai nela
+sinistro,JOSE QUIRINO EIBEIRO,Rua José Quirino Ribeiro,aceita,Grafia
+sinistro,JOSE HILTON BOAVENTURA,Rua José Hildon Boaventura,aceita,Grafia
+sinistro,MARIA JOSE HILDON BOA VENTURA,Rua José Hildon Boaventura,a_conferir,Nome a mais
+sinistro,JOSE LUIS DE SOUZA,Rua José Luiz de Souza,aceita,Grafia
+sinistro,JOSEPH SHAFER,Rua Josef Schafer,aceita,Grafia
+sinistro,JOSE BE GONCALVES LUCENA,Rua José Gonçalves Lucena,aceita,Grafia
+sinistro,JOSE BERNARDINO,Rua José Bernadino,aceita,Grafia
+sinistro,LUIZ DE MELO,Rua Luís de Melo,aceita,Grafia
+sinistro,MANUEL GONCALVES GUIMARAES,Rua Manoel Gonçalves Guimaraes,aceita,Grafia
+sinistro,MARECHAL DEODORO,Rua Marechal Deodoro da Fonseca,aceita,Nome incompleto
+sinistro,LUIZA GONCALVES PEREIRA,Rua Luzia Gonçalves Pereira,aceita,Grafia; a coordenada cai nela
+sinistro,MANOEL MOTTA,Rua Manoel Mota,aceita,Grafia
+sinistro,MARINHEIRA DA COSTA AGRA,Rua Marinheira Agra,aceita,Nome completo
+sinistro,MECIEL PINHEIRO,Rua Maciel Pinheiro,aceita,Grafia
+sinistro,MARIA DE BEZERRA DE CARVALHO,Rua Maria José Bezerra de Carvalho,a_conferir,Nome incompleto
+sinistro,MARIA LUIZA BEZZERA MOTTA,Rua Luiza Bezerra Motta,a_conferir,Nome a mais
+sinistro,INDIO FELIPE CAMARAO,Rua Felipe Camarão,aceita,Título
+sinistro,BRG EDUARDO GOMES,Rua Brigadeiro Eduardo Gomes,aceita,Abreviação
+sinistro,HENRIQUE SALES MONTEIRO,Rua Henrique de S Monteiro,aceita,Abreviação
+sinistro,HERIMAR CASTRO OLIVEIRA,Rua Henrimar Castro de Oliveira,aceita,Grafia
+sinistro,BRASILINA GERVASIA,Rua Brasiliana Gervasio Castro,a_conferir,Nome incompleto
+sinistro,CONSUL JOSEPH NOUJUAIN HABIB NACAD,Avenida Conselheiro Joseph Noujaim Habib Mouacad,aceita,Grafia
+sinistro,CORONEL ANTONIO RODEMBUCER,Rua Coronel Antônio Rodembuche,aceita,Grafia
+sinistro,ELIZABETE ARRUDA,Rua Elizabeth Arruda,aceita,Grafia
+sinistro,PASTO JOSE LOPES DE ALBUQUERQUE,Rua Pastor José Lopes de Albuquerque,aceita,Grafia
+sinistro,PAU D'ARCOS,Rua dos Paus D´Arcos,aceita,Grafia
+sinistro,PROFESSOR CARLOS MEDEIROS DE ALMEIDA,Rua Professor Carlos Francisco Medeiros de Almeida,aceita,Nome incompleto
+sinistro,EDVIRGENS PEREIRA DE ARAUJO,Rua Edvirges Pereira de Araujo,aceita,Grafia
+sinistro,ERNANI LAURITZEN,Rua Prefeito Ernane Lauritzen,aceita,Grafia
+sinistro,GENERAL NEWTON ESTILAC LEAL,Rua General Newton Estilac Real,aceita,Grafia
+sinistro,A REPUBLICA,Rua da República,aceita,Grafia
+sinistro,ALUISIO SALVIANO DE FARIAS,Rua Aluzio Silviano de Farias,aceita,Grafia; a coordenada cai nela
+sinistro,ABSALAO EMERENCIANO,Rua Absalão Emerecindo,a_conferir,Grafia
+sinistro,ALMEIDA BARRETO RUA DA REPUBLICA,Avenida Professor Almeida Barreto,aceita,Primeira rua citada
+sinistro,SIQUEIRA CAMPUS,Rua Siqueira Campos,aceita,Grafia
+sinistro,DOS CUMARUS,Rua dos Cumurus,aceita,Grafia
+sinistro,JOANA DARC ARRUDA,Rua Joana D'Arc Ferreira Arruda,a_conferir,Nome incompleto
+sinistro,JOANA D'ARC ARRUDA,Rua Joana D'Arc Ferreira Arruda,a_conferir,Nome incompleto
+sinistro,DA CONCEICAO,,rejeitada,"O site usava Rua Antônio Maria da Conceição, a 7,8 km da coordenada"
+sinistro,CARLOS ALBERTO DE SOUSA,,rejeitada,"O site usava Rua Sousa, sem relação além do sobrenome"
+sinistro,SEMEAO LEAL,,rejeitada,O site usava Rua Senador Leal; não está claro se é a mesma pessoa
+sinistro,RODOVIARIA NOVA,,rejeitada,O site usava Rua Nova; o registro cita a rodoviária
+sinistro,MARIA DO CARMO NOBREGA,,rejeitada,"O site usava Rua Padre Nobrega, outra pessoa"
+sinistro,OLINDA PEDRO SANTOS,,rejeitada,"O site usava Rua Olinda, outro nome"
+sinistro,CANAL DA RAMADINHA 2,,rejeitada,"O site usava Rua 2, outro local"
+sinistro,GEOGRAFO MILTON ALMEIRA DOS SANTOS,,rejeitada,"O site usava Rua Santos, outro nome"
+sinistro,SOUZA,,rejeitada,O site usava Rua Adão de Souza; o nome é curto demais para ligar
+sinistro,SANTA CRUZ,,rejeitada,O site usava Avenida Vila Santa Cruz; o registro é da zona rural
+sinistro,FRANCISCO DE ARAUJO,,rejeitada,"O site usava Rua João Francisco de Araujo, outra pessoa"
+sinistro,PRACA LAURITZEN,,rejeitada,O site usava Rua Prefeito Lauritzen; praça e rua são locais diferentes
+sinistro,PROJETADA,,rejeitada,"Nome genérico, há várias no mapa"
+mapa,Rua Agamenom Magalhães,Rua Agamenon Magalhães,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Senador Agemiro de Figueiredo,Avenida Senador Argemiro de Figueiredo,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Alta Leite,Rua Auta Leite,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Antônio Cavalcanti,Rua Antônio Cavalcante,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Antônio José Saniago,Rua António José Santiago,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Avenida Assis Chateubriand,Avenida Assis Chateaubriand,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Brigadeiro Luís Eduardo Gomes,Rua Brigadeiro Eduardo Gomes,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Campos Salles,Rua Campos Sales,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Capitão Adhemar Maia Paiva,Rua Capitão Ademar Maia Paiva,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Claudio Cesar de Castro,Rua Claudino Cesar de Castro,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua da Independecia,Rua da Independência,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua das Jaboticabeira,Rua das Jaboticabeiras,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua dos Xique Xiques,Rua Xique Xique,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Edgard Vilarim Meira,Rua Edgar Vilarim Meira,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Avenida Industrial Ademar Veloso Silveira,Rua Ademar Veloso Silveira,a_conferir,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Jamila Abraão Borges,Rua Jamila Abraão Jorge,a_conferir,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua João Arruda,Rua Senador João Cavalcante Arruda,a_conferir,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua João Viana Guedes,Rua João Viana Amorim Guedes,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua João Walig,Avenida João Wallig,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua José Amilton Alves,Rua José Hamilton Alves,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua José Gonalves de Lucena,Rua José Gonçalves Lucena,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua José Moisesde Medeiros Neto,Rua José Moisés de Medeiros Neto,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Doutor Luiz Marcelino Oliveira,Rua Doutor Luis Marcelino Oliveira,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Luiz Sodre Filho,Rua Luís Sodré Filho,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Manoel Tenorio,Rua Manoel Tenorio de Souza,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Manoel Tenorio de Sousa,Rua Manoel Tenorio de Souza,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Marecham Deodoro da Fonseca,Rua Marechal Deodoro da Fonseca,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Avenida Consul Oseph Noujaim Habid Nacad,Avenida Conselheiro Joseph Noujaim Habib Mouacad,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Otávio Batisra Cabral,Rua Otávio Batista Cabral,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Pastor João Noberto da Silva,Rua João Noberto Silva,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Paula Luiz Oliveira,Rua Paulo Luiz Oliveira,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Avenida Pinho Lemos,Rua Plinio Lemos,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Avenida Ricardo Wagner S Paz,Avenida Ricardo Wagner Silva Paz,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Santa Luiza,Rua Santa Luzia,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Santa Luzia Lane,Rua Santa Luzia,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Serverino Pereira Rodrigues,Rua Severino Pereira Rodrigues,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Tubério Graco Pereira de Sá,Rua Tibério Graco Pereira de Sá,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"
+mapa,Rua Vinte e Quatro de Malo,Rua Vinte e Quatro de Maio,aceita,"Duas grafias da mesma rua no mapa, com traçados próximos"

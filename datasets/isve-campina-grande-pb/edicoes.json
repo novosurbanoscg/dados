@@ -1,0 +1,10 @@
+{
+  "2021-2025": {
+    "versao": "1.0",
+    "inicio": "2021-06-21",
+    "fim": "2025-10-27",
+    "escolas": "escolas-municipais-campina-grande-pb 1.1",
+    "sinistros": "sinistros-campina-grande-pb 2.1",
+    "mapa": "vias_isve.gpkg (OpenStreetMap, preparado em março de 2026)"
+  }
+}

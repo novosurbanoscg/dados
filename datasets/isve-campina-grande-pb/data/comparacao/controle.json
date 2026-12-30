@@ -1,0 +1,10 @@
+{
+  "descricao": "Conta refeita só com os dados do site. Todos os valores devem ser iguais ao total.",
+  "escolas_no_site": 147,
+  "iguais_ao_site": {
+    "isve": 147,
+    "prioridade": 147,
+    "sinistros": 147,
+    "ruas": 147
+  }
+}
